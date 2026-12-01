@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Outbound from '../../components/Outbound.astro';
 import { loadSite } from '../../lib/integrity';
-import { formatDate } from '../../lib/site';
+import { formatDate, getLink } from '../../lib/site';
 
 export async function getStaticPaths() {
   const { brands, products, niches } = await loadSite();
@@ -20,6 +20,10 @@ export async function getStaticPaths() {
 const { brand, products } = Astro.props;
 const { Content } = await render(brand);
 const b = brand.data;
+
+// A conflict cites two sources by id; show the readable label, never the slug.
+const sourceLabel = (id: string) => getLink(id)?.label ?? id;
+const sourceUrl = (id: string) => getLink(id)?.url;
 ---
 
 <Base title={b.name} description={`${b.name}: warranty scope, claim steps, exclusions and known conflicts.`}>
@@ -37,11 +41,25 @@ const b = brand.data;
         <p>
           <strong>Statement A:</strong> {b.conflict.statementA}
         </p>
-        <p class="muted">Source: {b.conflict.sourceIdA}</p>
+        <p class="note">
+          Source:{' '}
+          {sourceUrl(b.conflict.sourceIdA) ? (
+            <a href={sourceUrl(b.conflict.sourceIdA)} rel="noopener">{sourceLabel(b.conflict.sourceIdA)}</a>
+          ) : (
+            sourceLabel(b.conflict.sourceIdA)
+          )}
+        </p>
         <p>
           <strong>Statement B:</strong> {b.conflict.statementB}
         </p>
-        <p class="muted">Source: {b.conflict.sourceIdB}</p>
+        <p class="note">
+          Source:{' '}
+          {sourceUrl(b.conflict.sourceIdB) ? (
+            <a href={sourceUrl(b.conflict.sourceIdB)} rel="noopener">{sourceLabel(b.conflict.sourceIdB)}</a>
+          ) : (
+            sourceLabel(b.conflict.sourceIdB)
+          )}
+        </p>
         <p>
           <strong>How this page treats it:</strong> {b.conflict.resolution}
         </p>

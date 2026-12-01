@@ -1,9 +1,10 @@
 ---
 // The verdict box: best pick, best cheaper pick if one exists, who should skip.
-// Everything here is a link into the comparison below — nothing is hidden behind
-// a sort control or a hover state.
+// Everything here links into the comparison below — nothing is hidden behind a
+// sort control or a hover state.
 interface Pick {
   name: string;
+  variant?: string;
   slug: string;
   why: string;
 }
@@ -25,14 +26,14 @@ const { best, cheaper, skipIf, orderSentence } = Astro.props;
       {
         best ? (
           <>
-            <a class="pick" href={`/products/${best.slug}/`}>{best.name}</a><br />
-            <span class="muted">{best.why}</span>
+            <a class="pick" href={`/products/${best.slug}/`}>{best.name}</a>
+            {best.variant && <span class="variant">{best.variant}</span>}
+            <span class="why">{best.why}</span>
           </>
         ) : (
-          <span class="muted">
-            No ranked pick yet. Nothing in this niche has been compared against a second product,
-            so an order would be invented. Anything sourced is listed below as an unranked
-            reference.
+          <span class="why">
+            No ranked pick yet. Nothing here has been compared against a second product, so an
+            order would be invented. Anything sourced is listed below as an unranked reference.
           </span>
         )
       }
@@ -43,13 +44,14 @@ const { best, cheaper, skipIf, orderSentence } = Astro.props;
       {
         cheaper ? (
           <>
-            <a class="pick" href={`/products/${cheaper.slug}/`}>{cheaper.name}</a><br />
-            <span class="muted">{cheaper.why}</span>
+            <a class="pick" href={`/products/${cheaper.slug}/`}>{cheaper.name}</a>
+            {cheaper.variant && <span class="variant">{cheaper.variant}</span>}
+            <span class="why">{cheaper.why}</span>
           </>
         ) : (
-          <span class="muted">
-            None published yet. One product is sourced for this job, so a cheaper comparison
-            would be invented.
+          <span class="why">
+            None published. One product is sourced for this job, so a cheaper comparison would be
+            invented rather than found.
           </span>
         )
       }

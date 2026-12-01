@@ -1,7 +1,10 @@
 ---
-// The comparison table. Wide screens: a real table. Narrow screens: the same
-// rows become one card per product, with the same fields — no field is dropped,
-// and the verdict is not moved behind a sort control.
+// Two layers, on purpose:
+//   1. a compact matrix of numbers — this is what people scan
+//   2. one block per product with the axis, the number and the sentence behind it
+// Putting the sentence inside the matrix cells is what made the old table
+// unreadable: seven columns of prose. On narrow screens the matrix is hidden and
+// the blocks below are the card view, carrying every field.
 import { axisLabel, currentPrice, money, formatDate } from '../lib/site';
 
 interface ProductLike {
@@ -13,6 +16,7 @@ interface ProductLike {
     rank?: number;
     scores: Record<string, { score: number | 'n/a'; basis: string }>;
     priceId: string;
+    lastReviewed: Date;
   };
 }
 
@@ -23,78 +27,91 @@ interface Props {
 }
 
 const { axes, products, caption } = Astro.props;
+
+const priceFor = (id: string) => {
+  const record = currentPrice(id);
+  return record?.latest;
+};
 ---
 
-<div class="table-wrap">
-  <table class="compare">
-    <caption>{caption}</caption>
-    <thead>
-      <tr>
-        <th scope="col">Rank</th>
-        <th scope="col">Product</th>
-        {axes.map((axis) => <th scope="col">{axisLabel(axis)}</th>)}
-        <th scope="col">Price</th>
-      </tr>
-    </thead>
-    <tbody>
-      {
-        products.map((p) => {
-          const price = currentPrice(p.data.priceId);
-          const latest = price?.latest;
-          return (
-            <tr>
-              <td class="num" data-label="Rank">
-                {p.data.rankStatus === 'ranked' ? `#${p.data.rank}` : 'unranked'}
-              </td>
-              <th scope="row">
-                <a href={`/products/${p.id}/`}>{p.data.model}</a>
-                {p.data.variant && (
-                  <>
-                    <br />
-                    <span class="muted">{p.data.variant}</span>
-                  </>
-                )}
-              </th>
-              {axes.map((axis) => {
-                const s = p.data.scores[axis];
-                return (
-                  <td data-label={axisLabel(axis)}>
-                    {s ? (
-                      <span class="score">
-                        <span class:list={['n', { na: s.score === 'n/a' }]}>
-                          {s.score === 'n/a' ? 'n/a' : s.score}
-                        </span>
-                        <span class="basis">{s.basis}</span>
-                      </span>
-                    ) : (
-                      <span class="score">
-                        <span class="n na">n/a</span>
-                        <span class="basis">Not scored on this axis.</span>
-                      </span>
-                    )}
-                  </td>
-                );
-              })}
-              <td class="num" data-label="Price">
-                {latest ? (
-                  <>
-                    {money(latest.amount, price!.entry.currency)}
-                    {latest.amountHigh && latest.amountHigh > latest.amount
-                      ? `–${money(latest.amountHigh, price!.entry.currency)}`
-                      : ''}
-                    <br />
-                    <span class="stamp">
-                      checked <b>{formatDate(latest.on)}</b>
-                    </span>
-                  </>
-                ) : (
-                  <span class="tag unverified">not verified</span>
-                )}
-              </td>
-            </tr>
-          );
-        })
-      }
-    </tbody>
-  </table>
+<table class="matrix">
+  <caption>{caption}</caption>
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Product</th>
+      {axes.map((axis) => <th scope="col">{axisLabel(axis)}</th>)}
+      <th scope="col" class="p">Price</th>
+    </tr>
+  </thead>
+  <tbody>
+    {
+      products.map((p) => {
+        const price = priceFor(p.data.priceId);
+        return (
+          <tr>
+            <td class="rank">{String(p.data.rank ?? 0).padStart(2, '0')}</td>
+            <th scope="row" class="prod">
+              <a href={`/products/${p.id}/`}>{p.data.model}</a>
+              {p.data.variant && <span class="v">{p.data.variant}</span>}
+            </th>
+            {axes.map((axis) => {
+              const s = p.data.scores[axis];
+              const value = s?.score ?? 'n/a';
+              return (
+                <td class:list={['s', { na: value === 'n/a' }]} aria-label={`${axisLabel(axis)}: ${value}`}>
+                  {value === 'n/a' ? '—' : value}
+                </td>
+              );
+            })}
+            <td class="p">
+              {price ? (
+                <>
+                  {money(price.amount)}
+                  {price.amountHigh && price.amountHigh > price.amount
+                    ? `–${money(price.amountHigh)}`
+                    : ''}
+                  <span class="stamp">checked {formatDate(price.on)}</span>
+                </>
+              ) : (
+                <span class="tag unverified">not verified</span>
+              )}
+            </td>
+          </tr>
+        );
+      })
+    }
+  </tbody>
+</table>
+
+<div class="detail">
+  {
+    products.map((p) => {
+      const price = priceFor(p.data.priceId);
+      return (
+        <section>
+          <h3>
+            <a href={`/products/${p.id}/`}>{p.data.model}</a>
+            <span class="stamp">
+              {p.data.rankStatus === 'ranked' ? `ranked #${p.data.rank}` : 'unranked'}
+              {price ? ` · price checked ${formatDate(price.on)}` : ' · no verified price'}
+            </span>
+          </h3>
+          <dl>
+            {axes.map((axis) => {
+              const s = p.data.scores[axis];
+              const value = s?.score ?? 'n/a';
+              return (
+                <>
+                  <dt>{axisLabel(axis)}</dt>
+                  <dd class:list={['n', { na: value === 'n/a' }]}>{value === 'n/a' ? '—' : value}</dd>
+                  <dd class="basis">{s?.basis ?? 'Not scored on this axis.'}</dd>
+                </>
+              );
+            })}
+          </dl>
+        </section>
+      );
+    })
+  }
 </div>

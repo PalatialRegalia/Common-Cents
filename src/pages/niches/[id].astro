@@ -5,7 +5,7 @@ import VerdictBox from '../../components/VerdictBox.astro';
 import ComparisonTable from '../../components/ComparisonTable.astro';
 import Outbound from '../../components/Outbound.astro';
 import { loadSite, productsInNiche } from '../../lib/integrity';
-import { formatDate, axisLabel } from '../../lib/site';
+import { formatDate, axisLabel, axisReason } from '../../lib/site';
 
 export async function getStaticPaths() {
   const { niches, products, materials } = await loadSite();
@@ -54,8 +54,8 @@ const whyPairs = d.axesWhy;
   <p class="callout"><strong>Not for:</strong> {d.notFor}</p>
 
   <VerdictBox
-    best={best ? { name: `${best.data.model}${best.data.variant ? ` (${best.data.variant})` : ''}`, slug: best.id, why: best.data.buyIf } : undefined}
-    cheaper={cheaper ? { name: cheaper.data.model, slug: cheaper.id, why: cheaper.data.buyIf } : undefined}
+    best={best ? { name: best.data.model, variant: best.data.variant, slug: best.id, why: best.data.buyIf } : undefined}
+    cheaper={cheaper ? { name: cheaper.data.model, variant: cheaper.data.variant, slug: cheaper.id, why: cheaper.data.buyIf } : undefined}
     skipIf={d.verdict.skipIf}
     orderSentence={d.orderSentence}
   />
@@ -79,10 +79,10 @@ const whyPairs = d.axesWhy;
     )
   }
 
-  <h2>Materials that matter</h2>
   {
-    materials.length ? (
+    materials.length > 0 && (
       <>
+        <h2>Materials that matter</h2>
         <ul>
           {materials.map((m) => (
             <li>
@@ -91,8 +91,6 @@ const whyPairs = d.axesWhy;
           ))}
         </ul>
       </>
-    ) : (
-      <p class="callout">No material explainer is written for this niche yet.</p>
     )
   }
 
@@ -100,8 +98,7 @@ const whyPairs = d.axesWhy;
   <ul>
     {d.axes.map((axis, i) => (
       <li>
-        <strong>{axisLabel(axis)}</strong>
-        {whyPairs[i] ? ` — ${whyPairs[i]}` : ''}
+        <strong>{axisLabel(axis)}</strong> — {whyPairs[i] ? axisReason(axis, whyPairs[i]) : ''}
       </li>
     ))}
   </ul>
@@ -117,7 +114,11 @@ const whyPairs = d.axesWhy;
             shortlist, not a market survey.
           </p>
         )}
-        <ComparisonTable axes={d.axes} products={ranked} caption={d.orderSentence} />
+        <ComparisonTable
+          axes={d.axes}
+          products={ranked}
+          caption="Scores are 1–5, or a dash where the axis does not apply. The sentence behind every number is below the table."
+        />
       </>
     ) : (
       <p class="callout">
@@ -155,5 +156,10 @@ const whyPairs = d.axesWhy;
   <p class="stamp">
     Last reviewed <b>{formatDate(d.lastReviewed)}</b> · prices are re-checked, not scraped once ·{' '}
     <a href="/methodology/">methodology</a>
+    {
+      materials.length === 0 && (
+        <> · no material explainer is written for this niche yet</>
+      )
+    }
   </p>
 </Base>

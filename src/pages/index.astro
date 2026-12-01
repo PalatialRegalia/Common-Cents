@@ -1,60 +1,59 @@
 ---
 import Base from '../layouts/Base.astro';
 import { loadSite } from '../lib/integrity';
-import { formatDate, currentPrice, money } from '../lib/site';
+import { formatDate, prices } from '../lib/site';
 import updatesData from '../data/updates.json';
 
 const { niches, products } = await loadSite();
 
-const recent = [...niches]
-  .sort((a, b) => b.data.lastReviewed.getTime() - a.data.lastReviewed.getTime())
-  .slice(0, 6);
+const rows = [...niches]
+  .map((n) => {
+    const inNiche = products.filter((p) => p.data.niche === n.id);
+    const ranked = inNiche.filter((p) => p.data.rankStatus === 'ranked');
+    return { niche: n, count: inNiche.length, ranked: ranked.length };
+  })
+  .sort((a, b) => a.niche.data.title.localeCompare(b.niche.data.title));
 
-const updates = (updatesData.updates as Array<{ date: string; summary: string; targetType: string; targetId: string }>)
-  .slice(0, 4);
+const updates = (updatesData.updates as Array<{
+  date: string;
+  summary: string;
+}>).slice(0, 3);
+
+const priceCount = Object.keys(prices).length;
+const lastChecked = Object.values(prices)
+  .map((p) => p.lastChecked)
+  .sort()
+  .pop();
 ---
 
 <Base title="Common Cents">
-  <h1>Common Cents</h1>
-  <p class="prose" style="font-size:1.1rem">
-    A research library of durable goods: what each kind of product is for, what actually breaks,
-    which materials matter, and which of the products researched are worth buying — with the
-    price and warranty checked on a stated date, and the gaps left visible.
-  </p>
-  <p class="prose">
-    Every product here was researched once. The point of publishing it is that the next person
-    does not have to repeat the work. Where the research is thin, the page says so instead of
-    padding the list.
-  </p>
+  <div style="padding-top:1.8rem">
+    <h1>Durable gear, researched once.</h1>
+    <p class="lede">
+      One page per buying job: what it is for, what actually breaks, which materials matter, and
+      which of the researched products is worth buying — with the price and the warranty checked on
+      a stated date.
+    </p>
+    <p class="note">
+      {niches.length} niches · {products.length} products · {priceCount} prices logged, most recently
+      checked {formatDate(lastChecked!)} · no ads, no sponsored placement
+    </p>
+  </div>
 
   <h2>Niches</h2>
-  <ul class="card-grid">
+  <ul class="ledger">
     {
-      niches.map((n) => {
-        const inNiche = products.filter((p) => p.data.niche === n.id);
-        return (
-          <li class="card">
-            <h3>
-              <a href={`/niches/${n.id}/`}>{n.data.title}</a>
-            </h3>
-            <p>{n.data.job}</p>
-            <p class="stamp">
-              {inNiche.length} product{inNiche.length === 1 ? '' : 's'} · reviewed{' '}
-              <b>{formatDate(n.data.lastReviewed)}</b>
-            </p>
-          </li>
-        );
-      })
-    }
-  </ul>
-
-  <h2>Latest reviewed</h2>
-  <ul>
-    {
-      recent.map((n) => (
+      rows.map(({ niche, count, ranked }) => (
         <li>
-          <a href={`/niches/${n.id}/`}>{n.data.title}</a>{' '}
-          <span class="stamp">reviewed <b>{formatDate(n.data.lastReviewed)}</b></span>
+          <a href={`/niches/${niche.id}/`}>
+            <span class="name">{niche.data.title}</span>
+            <span class="job">{niche.data.job}</span>
+            <span class:list={['state', { picked: ranked > 0 }]}>
+              {ranked > 0 ? `${ranked} ranked` : 'no pick yet'}
+              <br />
+              {count} sourced · {formatDate(niche.data.lastReviewed)}
+            </span>
+          </a>
         </li>
       ))
     }
@@ -65,18 +64,23 @@ const updates = (updatesData.updates as Array<{ date: string; summary: string; t
     {
       updates.map((u) => (
         <li>
-          <span class="stamp">{formatDate(u.date)}</span> {u.summary}
+          <span class="stamp">{formatDate(u.date)}</span> — {u.summary}
         </li>
       ))
     }
   </ul>
   <p><a href="/updates/">All updates</a></p>
 
-  <h2>How this site works</h2>
+  <h2>What this site is not</h2>
   <p class="prose">
-    Scores are integers 1–5 or <code>n/a</code>, always with a one-sentence basis. Prices carry
-    the date they were checked and the exact variant they belong to. Affiliate commission never
-    changes a ranking — <a href="/methodology/">the method is published</a>, and so is the
-    {' '}<a href="/disclosure/">affiliate disclosure</a>.
+    Not a test lab, not a buying club, not a deal feed. Nothing here was supplied for review, and no
+    product was handled by hand. The scores are editorial judgements for a stated job, printed next
+    to the sentence that justifies them — and where the research is thin, the page says so instead
+    of padding the list.
+  </p>
+  <p class="prose">
+    Prices live in a dated log rather than in the prose, and they are re-checked. Affiliate
+    commission, where it exists at all, never touches a ranking —
+    <a href="/methodology/">the method is published</a>.
   </p>
 </Base>

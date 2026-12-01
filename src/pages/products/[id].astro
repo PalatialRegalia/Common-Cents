@@ -59,40 +59,31 @@ const rankText =
   </p>
 
   <h2>Scores</h2>
-  <p class="muted">
+  <p class="note">
     Integers 1–5, or <code>n/a</code> when the axis does not apply or the evidence is too thin.
     These are editorial judgements for this job, not measured lab results.
   </p>
-  <div class="table-wrap">
-    <table class="compare">
-      <thead>
-        <tr>
-          <th scope="col">Axis</th>
-          <th scope="col">Score</th>
-          <th scope="col">Basis</th>
-        </tr>
-      </thead>
-      <tbody>
+  <div class="detail">
+    <section>
+      <dl>
         {
           axes.map((axis) => {
             const s = d.scores[axis];
             return (
-              <tr>
-                <th scope="row">{axisLabel(axis)}</th>
-                <td class="num" data-label="Score">
-                  <span class:list={['n', { na: s.score === 'n/a' }]}>
-                    {s.score === 'n/a' ? 'n/a' : s.score}
-                  </span>
-                  <br />
-                  <span class="muted">{scoreWord(s.score)}</span>
-                </td>
-                <td data-label="Basis">{s.basis}</td>
-              </tr>
+              <>
+                <dt>{axisLabel(axis)}</dt>
+                <dd class:list={['n', { na: s.score === 'n/a' }]}>
+                  {s.score === 'n/a' ? '—' : s.score}
+                </dd>
+                <dd class="basis">
+                  {s.score === 'n/a' ? <span class="muted">{scoreWord(s.score)}:</span> : ''} {s.basis}
+                </dd>
+              </>
             );
           })
         }
-      </tbody>
-    </table>
+      </dl>
+    </section>
   </div>
 
   <h2>What is known to break</h2>

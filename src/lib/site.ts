@@ -101,6 +101,17 @@ export function axisLabel(axis: string): string {
   return AXIS_LABELS[axis] ?? axis;
 }
 
+/**
+ * The niche frontmatter writes "Reliability is whether the flint sparks…".
+ * Rendered next to a bold axis label that becomes "Reliability — Reliability is
+ * whether…". Strip the leading restatement so the label is said once.
+ */
+export function axisReason(axis: string, sentence: string): string {
+  const label = axisLabel(axis);
+  const strip = new RegExp(`^${label}\\s+(is|are|means|matters|covers|decides)\\s+`, 'i');
+  return sentence.replace(strip, '').replace(/^./, (c) => c.toLowerCase());
+}
+
 /** Text, not colour, carries the meaning of a score. */
 export function scoreWord(value: number | 'n/a'): string {
   if (value === 'n/a') return 'not applicable';
