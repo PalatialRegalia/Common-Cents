@@ -1,0 +1,159 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import VerdictBox from '../../components/VerdictBox.astro';
+import ComparisonTable from '../../components/ComparisonTable.astro';
+import Outbound from '../../components/Outbound.astro';
+import { loadSite, productsInNiche } from '../../lib/integrity';
+import { formatDate, axisLabel } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const { niches, products, materials } = await loadSite();
+  return niches.map((niche) => ({
+    params: { id: niche.id },
+    props: {
+      niche,
+      inNiche: productsInNiche(products, niche.id),
+      materials: materials.filter((m) =>
+        m.data.usedIn.some((pid) => products.find((p) => p.id === pid)?.data.niche === niche.id)
+      ),
+    },
+  }));
+}
+
+const { niche, inNiche, materials } = Astro.props;
+const { Content } = await render(niche);
+const d = niche.data;
+
+const ranked = inNiche.filter((p) => p.data.rankStatus === 'ranked');
+const unranked = inNiche.filter((p) => p.data.rankStatus === 'unranked');
+// A pick is only shown when that product is actually ranked. An unranked reference
+// must never be presented as "best pick" — that is the exact dishonesty this
+// site is supposed to avoid.
+const candidate = d.verdict.best ? inNiche.find((p) => p.id === d.verdict.best) : undefined;
+const best = candidate?.data.rankStatus === 'ranked' ? candidate : undefined;
+const cheaper = d.verdict.cheaper
+  ? inNiche.find((p) => p.id === d.verdict.cheaper && p.data.rankStatus === 'ranked')
+  : undefined;
+
+const failures = inNiche.flatMap((p) =>
+  p.data.failures.map((f) => ({ product: p.data.model, ...f }))
+);
+
+const whyPairs = d.axesWhy;
+---
+
+<Base title={d.title} description={`${d.job} What breaks, which materials matter, and what is worth buying.`}>
+  <p class="stamp"><a href="/niches/">Niches</a> / {d.title}</p>
+  <h1>{d.title}</h1>
+  <p class="muted">
+    Last reviewed <b>{formatDate(d.lastReviewed)}</b>
+  </p>
+
+  <p>{d.job}</p>
+  <p class="callout"><strong>Not for:</strong> {d.notFor}</p>
+
+  <VerdictBox
+    best={best ? { name: `${best.data.model}${best.data.variant ? ` (${best.data.variant})` : ''}`, slug: best.id, why: best.data.buyIf } : undefined}
+    cheaper={cheaper ? { name: cheaper.data.model, slug: cheaper.id, why: cheaper.data.buyIf } : undefined}
+    skipIf={d.verdict.skipIf}
+    orderSentence={d.orderSentence}
+  />
+
+  <h2>What usually breaks</h2>
+  {
+    failures.length ? (
+      <ul class="failure-list">
+        {failures.map((f) => (
+          <li>
+            <span class="tag scope">{f.scope}</span>
+            <strong>{f.product}:</strong> {f.summary}
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p class="callout">
+        No failure evidence is recorded for this niche yet. That is a gap in the research, not a
+        claim that nothing fails.
+      </p>
+    )
+  }
+
+  <h2>Materials that matter</h2>
+  {
+    materials.length ? (
+      <>
+        <ul>
+          {materials.map((m) => (
+            <li>
+              <a href={`/materials/${m.id}/`}>{m.data.title}</a> — {m.data.goodAt}
+            </li>
+          ))}
+        </ul>
+      </>
+    ) : (
+      <p class="callout">No material explainer is written for this niche yet.</p>
+    )
+  }
+
+  <h2>The five axes used here</h2>
+  <ul>
+    {d.axes.map((axis, i) => (
+      <li>
+        <strong>{axisLabel(axis)}</strong>
+        {whyPairs[i] ? ` — ${whyPairs[i]}` : ''}
+      </li>
+    ))}
+  </ul>
+
+  <h2>Comparison</h2>
+  {
+    ranked.length > 0 ? (
+      <>
+        {d.thinComparison && (
+          <p class="callout">
+            <strong>Comparison is thin.</strong> Only {inNiche.length} product
+            {inNiche.length === 1 ? ' is' : 's are'} sourced for this job, so the order below is a
+            shortlist, not a market survey.
+          </p>
+        )}
+        <ComparisonTable axes={d.axes} products={ranked} caption={d.orderSentence} />
+      </>
+    ) : (
+      <p class="callout">
+        <strong>Nothing here is ranked yet.</strong> No product in this niche has been compared
+        against another, so publishing an order would be inventing one. The sourced product is
+        listed below as an unranked reference.
+      </p>
+    )
+  }
+  {
+    unranked.length > 0 && (
+      <>
+        <h2>Unranked references</h2>
+        <p>These are on the page because the research exists, not because they have been
+          compared fairly against the pick.</p>
+        <ul>
+          {unranked.map((p) => (
+            <li>
+              <a href={`/products/${p.id}/`}>{p.data.model}</a> — unranked.
+              {' '}{p.data.buyIf}
+            </li>
+          ))}
+        </ul>
+      </>
+    )
+  }
+
+  <Content />
+
+  <Outbound
+    ids={inNiche.flatMap((p) => p.data.affiliateLinkIds)}
+    heading="Where to check the current price"
+  />
+
+  <p class="stamp">
+    Last reviewed <b>{formatDate(d.lastReviewed)}</b> · prices are re-checked, not scraped once ·{' '}
+    <a href="/methodology/">methodology</a>
+  </p>
+</Base>

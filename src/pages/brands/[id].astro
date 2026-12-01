@@ -1,0 +1,86 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Outbound from '../../components/Outbound.astro';
+import { loadSite } from '../../lib/integrity';
+import { formatDate } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const { brands, products, niches } = await loadSite();
+  return brands.map((brand) => ({
+    params: { id: brand.id },
+    props: {
+      brand,
+      products: products.filter((p) => p.data.brand === brand.id),
+      niches,
+    },
+  }));
+}
+
+const { brand, products } = Astro.props;
+const { Content } = await render(brand);
+const b = brand.data;
+---
+
+<Base title={b.name} description={`${b.name}: warranty scope, claim steps, exclusions and known conflicts.`}>
+  <p class="stamp"><a href="/brands/">Brands</a> / {b.name}</p>
+  <h1>{b.name}</h1>
+  <p class="muted">Warranty checked <b>{formatDate(b.warrantyChecked)}</b></p>
+
+  <h2>Warranty in one paragraph</h2>
+  <p>{b.warrantySummary}</p>
+
+  {
+    b.conflict && (
+      <div class="panel warn">
+        <h3>Two official statements do not agree</h3>
+        <p>
+          <strong>Statement A:</strong> {b.conflict.statementA}
+        </p>
+        <p class="muted">Source: {b.conflict.sourceIdA}</p>
+        <p>
+          <strong>Statement B:</strong> {b.conflict.statementB}
+        </p>
+        <p class="muted">Source: {b.conflict.sourceIdB}</p>
+        <p>
+          <strong>How this page treats it:</strong> {b.conflict.resolution}
+        </p>
+      </div>
+    )
+  }
+
+  <h2>Claim steps</h2>
+  <ol>
+    {b.claimSteps.map((step) => <li>{step}</li>)}
+  </ol>
+
+  <h2>What is excluded</h2>
+  <ul>
+    {b.exclusions.map((x) => <li>{x}</li>)}
+  </ul>
+
+  <h2>Who pays shipping</h2>
+  <p>
+    {b.shipping.who}
+    {!b.shipping.verified && <span class="tag unverified"> not verified</span>}
+  </p>
+
+  {b.warrantyLinkId && <Outbound ids={[b.warrantyLinkId]} heading="Official warranty page" />}
+
+  <Content />
+
+  <h2>Products on this site</h2>
+  <ul>
+    {
+      products.map((p) => (
+        <li>
+          <a href={`/products/${p.id}/`}>{p.data.model}</a>
+          {p.data.variant ? ` (${p.data.variant})` : ''} —{' '}
+          {p.data.rankStatus === 'ranked' ? `ranked #${p.data.rank}` : 'unranked reference'}
+        </li>
+      ))
+    }
+  </ul>
+
+  <p class="stamp">Last reviewed <b>{formatDate(b.lastReviewed)}</b></p>
+</Base>

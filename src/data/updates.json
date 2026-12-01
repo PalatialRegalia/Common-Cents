@@ -1,0 +1,75 @@
+{
+  "_readme": "Short, dated notes. One entry per change to a score, a price or a warranty fact. Newest first on /updates/.",
+  "updates": [
+    {
+      "date": "2026-11-30",
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "buck-110",
+      "summary": "Price corrected from $120 to $89.99. The $120 figure belongs to custom-knife-shop builds, not SKU 0110BRS-B (ebony handle, brass bolsters, 420HC)."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "redoxx-air-boss",
+      "summary": "The $255 secondary-source figure is replaced by $385.00 from Red Oxx's own listing."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "malkoff-mdx2-m61",
+      "summary": "The $170–$188 range is replaced by $194.99. Every M61 configuration read as out of stock at check."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "zippo-armor-brass",
+      "summary": "Armor Brushed Brass is $22.46, not the $28–$30 previously carried. Armor Brushed Chrome is a different product at $18.71."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "nalgene-32oz",
+      "summary": "$12.74 current, discounted from a $16.99 list price. The earlier 'about $17' matched the list price, not the price you pay today."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "pelican-1200",
+      "summary": "$67.96 on sale from $79.95. Empty, foam and divider versions are separate SKUs."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "osprey-daylite-plus",
+      "summary": "Price is no longer unverified: $85.00 at Osprey's own store. The earlier $80 came from a third-party retailer."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "stanley-classic-1qt",
+      "summary": "$29.25 for Hammertone Green and Black 2.0, $39.00 for the other two colours. All four were out of stock."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "score",
+      "targetType": "product",
+      "targetId": "pelican-1200",
+      "summary": "Weather resistance is now scored instead of n/a: Pelican states an IP67 rating for the 1200."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "note",
+      "targetType": "site",
+      "targetId": "methodology",
+      "summary": "Prices moved into a dated observation log. Every figure on the site now carries the date it was checked and the variant it belongs to."
+    }
+  ]
+}

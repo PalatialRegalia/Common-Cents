@@ -1,0 +1,54 @@
+---
+import Base from '../../layouts/Base.astro';
+import { loadSite } from '../../lib/integrity';
+import { formatDate } from '../../lib/site';
+
+const { products, brands, niches } = await loadSite();
+const rows = [...products].sort((a, b) => a.data.model.localeCompare(b.data.model));
+---
+
+<Base title="Products" description="Every product page on this site, with its niche and rank status.">
+  <p class="stamp"><a href="/">Home</a> / Products</p>
+  <h1>Products</h1>
+  <p class="prose">
+    One page per model or clearly named variant. Products are ranked only inside a niche; there
+    is no sitewide league table.
+  </p>
+
+  <div class="table-wrap">
+    <table class="compare">
+      <thead>
+        <tr>
+          <th scope="col">Product</th>
+          <th scope="col">Brand</th>
+          <th scope="col">Niche</th>
+          <th scope="col">Status</th>
+          <th scope="col">Reviewed</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          rows.map((p) => (
+            <tr>
+              <th scope="row"><a href={`/products/${p.id}/`}>{p.data.model}</a></th>
+              <td data-label="Brand">
+                <a href={`/brands/${p.data.brand}/`}>
+                  {brands.find((b) => b.id === p.data.brand)?.data.name}
+                </a>
+              </td>
+              <td data-label="Niche">
+                <a href={`/niches/${p.data.niche}/`}>
+                  {niches.find((n) => n.id === p.data.niche)?.data.title}
+                </a>
+              </td>
+              <td data-label="Status">
+                {p.data.rankStatus === 'ranked' ? `ranked #${p.data.rank}` : 'unranked'}
+              </td>
+              <td class="num" data-label="Reviewed">{formatDate(p.data.lastReviewed)}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+</Base>

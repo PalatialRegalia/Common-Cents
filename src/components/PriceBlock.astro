@@ -1,0 +1,106 @@
+---
+// A price is only ever shown with the date it was checked, the variant it belongs
+// to, and any caveat recorded at check time. There is no path to render a number
+// without that context: currency, date and note come from the same record.
+import { currentPrice, priceHistory, money, formatDate, daysSince, getLink } from '../lib/site';
+
+interface Props {
+  priceId: string;
+  links?: string[];
+}
+
+const { priceId, links = [] } = Astro.props;
+const record = currentPrice(priceId);
+const history = priceHistory(priceId);
+
+const latest = record?.latest;
+const stale = latest ? daysSince(latest.on) > 45 : false;
+const obs = history;
+const lowest = Math.min(...obs.map((o) => o.amount));
+const highest = Math.max(...obs.map((o) => Math.max(o.amount, o.amountHigh ?? o.amount)));
+const span = Math.max(highest - lowest, 0.01);
+
+const pct = (amount: number) => {
+  if (obs.length < 2) return 100;
+  return Math.round(28 + ((amount - lowest) / span) * 72);
+};
+---
+
+{
+  record && latest ? (
+    <div class="panel">
+      <div class="price-line">
+        <span class="price">
+          {money(latest.amount, record.entry.currency)}
+          {latest.amountHigh && latest.amountHigh > latest.amount
+            ? `–${money(latest.amountHigh, record.entry.currency)}`
+            : ''}
+        </span>
+        <span class="stamp">
+          Price observed <b>{formatDate(latest.on)}</b>
+        </span>
+        {latest.available === false && <span class="tag stale">out of stock at check</span>}
+        {stale && <span class="tag stale">check overdue — verify before buying</span>}
+      </div>
+
+      <p class="price-note">
+        <span class="tag">variant</span> {record.entry.variant}
+      </p>
+
+      {obs.length > 1 && (
+        <>
+          <div class="history" aria-hidden="true">
+            {obs.map((o, i) => (
+              <span
+                class:list={['bar', { now: i === obs.length - 1 }]}
+                style={`height:${pct(o.amount)}%`}
+              />
+            ))}
+          </div>
+          <p class="history-legend">
+            <span>
+              {obs.length} price changes recorded · first {formatDate(obs[0].on)}
+            </span>
+            <span>low {money(lowest, record.entry.currency)}</span>
+          </p>
+        </>
+      )}
+
+      {latest.note && <p class="price-note">{latest.note}</p>}
+
+      {
+        links.some((id) => getLink(id)?.affiliate) && (
+          <p class="disclosure-line">
+            This site earns a commission on affiliate links. It never affects the score or the
+            order. <a href="/disclosure/">Full disclosure</a>.
+          </p>
+        )
+      }
+
+      {
+        links.length > 0 && (
+          <ul class="outbound">
+            {links.map((id) => {
+              const l = getLink(id);
+              return l ? (
+                <li>
+                  <a href={l.url} rel={l.affiliate ? 'sponsored noopener' : 'noopener'}>
+                    {l.label}
+                  </a>{' '}
+                  <span class="dest">— {l.retailer}</span>
+                </li>
+              ) : null;
+            })}
+          </ul>
+        )
+      }
+    </div>
+  ) : (
+    <div class="panel warn">
+      <p>
+        <strong>No verified price.</strong> This product has no completed price observation, so
+        no number is shown. Publishing a guess here would be worse than publishing nothing.
+      </p>
+    </div>
+  )
+}

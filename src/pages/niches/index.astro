@@ -1,0 +1,44 @@
+---
+import Base from '../../layouts/Base.astro';
+import { loadSite, productsInNiche } from '../../lib/integrity';
+import { formatDate, axisLabel } from '../../lib/site';
+
+const { niches, products } = await loadSite();
+
+const rows = niches
+  .map((n) => ({
+    niche: n,
+    items: productsInNiche(products, n.id),
+  }))
+  .sort((a, b) => b.niche.data.lastReviewed.getTime() - a.niche.data.lastReviewed.getTime());
+---
+
+<Base title="Niches" description="One page per buying job. Each page ranks products only against each other.">
+  <h1>Niches</h1>
+  <p class="prose">
+    One page per buying job. A niche page ranks products only against each other, using five
+    stated axes, and says which product to buy and who should skip it.
+  </p>
+
+  <ul class="card-grid">
+    {
+      rows.map(({ niche, items }) => {
+        const ranked = items.filter((p) => p.data.rankStatus === 'ranked');
+        return (
+          <li class="card">
+            <h3>
+              <a href={`/niches/${niche.id}/`}>{niche.data.title}</a>
+            </h3>
+            <p>{niche.data.job}</p>
+            <p class="stamp">
+              {items.length} product{items.length === 1 ? '' : 's'}
+              {ranked.length === 0 ? ' · none ranked yet' : ` · ${ranked.length} ranked`} ·
+              reviewed <b>{formatDate(niche.data.lastReviewed)}</b>
+            </p>
+            <p class="stamp">axes: {niche.data.axes.map((a) => axisLabel(a).toLowerCase()).join(', ')}</p>
+          </li>
+        );
+      })
+    }
+  </ul>
+</Base>

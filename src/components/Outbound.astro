@@ -1,0 +1,45 @@
+---
+// Named outbound links. The destination is spelled out ("Manufacturer page",
+// "Check price at REI"), never a bare "here". If any link in this list is an
+// affiliate link, the disclosure line is rendered ABOVE the first of them by
+// construction — it cannot be forgotten on a page that adds a product.
+import { getLink } from '../lib/site';
+
+interface Props {
+  ids: string[];
+  heading?: string;
+}
+
+const { ids, heading } = Astro.props;
+const resolved = ids.map((id) => ({ id, link: getLink(id) })).filter((x) => x.link);
+const hasAffiliate = resolved.some((x) => x.link?.affiliate);
+---
+
+{
+  resolved.length > 0 && (
+    <section>
+      {heading && <h3>{heading}</h3>}
+      {hasAffiliate && (
+        <p class="disclosure-line">
+          Some links below are affiliate links. If you buy through one, this site earns a
+          commission at no extra cost to you. Commission never changes a ranking.{" "}
+          <a href="/disclosure/">Full disclosure</a>.
+        </p>
+      )}
+      <ul class="outbound">
+        {resolved.map(({ link }) => (
+          <li>
+            <a
+              href={link!.url}
+              rel={link!.affiliate ? 'sponsored noopener' : 'noopener'}
+            >
+              {link!.label}
+            </a>{' '}
+            <span class="dest">— {link!.retailer}</span>
+            {!link!.verified && <span class="tag unverified">link not re-checked</span>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}

@@ -1,0 +1,23 @@
+{
+  "name": "common-cents",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "check": "node scripts/validate-content.mjs && astro check",
+    "build": "node scripts/validate-content.mjs --strict && astro build",
+    "build:loose": "node scripts/validate-content.mjs && astro build",
+    "preview": "astro preview",
+    "prices:check": "node scripts/check-prices.mjs",
+    "prices:update": "node scripts/check-prices.mjs --write",
+    "links:check": "node scripts/validate-content.mjs --links"
+  },
+  "dependencies": {
+    "astro": "^7.4.13"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3"
+  }
+}

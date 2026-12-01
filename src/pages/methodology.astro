@@ -1,0 +1,101 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Methodology" description="How scores work, what they are not, and why commission does not affect rank.">
+  <p class="stamp"><a href="/">Home</a> / Methodology</p>
+  <h1>Methodology</h1>
+
+  <h2>What a score is</h2>
+  <p class="prose">
+    A score is an editorial judgement about one product for one job. It is an integer from 1 to
+    5, or <code>n/a</code>, and it is always printed with a one-sentence basis. The basis is
+    part of the record: a number without a reason would not survive review.
+  </p>
+  <ul>
+    <li><strong>5</strong> — excellent for this job, among products a normal buyer can get.</li>
+    <li><strong>4</strong> — good, with a caveat that is named in the basis.</li>
+    <li><strong>3</strong> — acceptable, with a named compromise.</li>
+    <li><strong>2</strong> — weak for this job.</li>
+    <li><strong>1</strong> — poor for this job.</li>
+    <li><strong>n/a</strong> — the axis does not apply, or the evidence is too thin to score.</li>
+  </ul>
+
+  <h2>What a score is not</h2>
+  <p class="prose">
+    It is not a lab result, a predicted lifespan, or a failure rate. Nothing here was measured
+    in a test rig. Owner reports identify possible failure modes; they do not establish how
+    often those failures happen, because forum posts have no denominator.
+  </p>
+
+  <h2>The five axes</h2>
+  <p class="prose">
+    Each niche uses exactly five axes out of the nine below, and states why those five matter
+    for that job. Axes are not mixed across niches and there is no sitewide score.
+  </p>
+  <ul>
+    <li>Durability · Value · Performance · Warranty · Reliability</li>
+    <li>Simplicity · Repairability · Weight · Weather resistance</li>
+  </ul>
+
+  <h2>Rules that keep the scores honest</h2>
+  <ul>
+    <li>
+      A missing fact is <code>n/a</code> plus a note. It is never a low score, and it is never a
+      guessed specification.
+    </li>
+    <li>
+      A generous warranty does not raise the durability score. Coverage and physical strength
+      are separate questions, and a brand that pays for repairs is not a brand that builds
+      tougher goods.
+    </li>
+    <li>
+      Value is judged at a dated observed price, and the page names the exact variant that price
+      belongs to.
+    </li>
+    <li>
+      Overall order is an editorial ranking, not a hidden weighted average. Each niche page says
+      what the order is for, in one sentence.
+    </li>
+    <li>
+      If two products cannot be compared fairly, they are listed as unranked references on the
+      same page rather than forced into an order.
+    </li>
+  </ul>
+
+  <h2>Failure reports carry a scope label</h2>
+  <ul>
+    <li><strong>this model</strong> — a report about the exact product.</li>
+    <li><strong>related model</strong> — a sibling SKU or another size. Suggestive, not proof.</li>
+    <li><strong>brand-wide</strong> — a pattern across the brand, not this product.</li>
+    <li><strong>manufacturer-acknowledged</strong> — the maker itself describes the failure.</li>
+  </ul>
+
+  <h2>Prices</h2>
+  <p class="prose">
+    Prices live in one dated observation log rather than in the text of each page. A page
+    shows the newest observation, the date it was checked, and the variant it belongs to.
+    A checker script re-reads manufacturer product feeds where they are readable without a
+    paid service; where a store blocks automated checks, the price is recorded by hand and
+    marked as such. If a price has not been checked recently, the page says the check is
+    overdue instead of pretending the number is current.
+  </p>
+  <p class="prose">
+    Reference prices are the manufacturer's own listing. Retail prices elsewhere may be lower,
+    higher, or out of stock; that is why every page links to a place to check rather than
+    quoting a single number as the truth.
+  </p>
+
+  <h2>Commission does not affect rank</h2>
+  <p class="prose">
+    Some outbound links are affiliate links, and they are labelled. Whether a program pays, and
+    how much, is never an input to a score or to the order. Where no honest retailer link
+    exists, the page links to the manufacturer instead. Nobody paid to be on this site, and no
+    product was supplied for review.
+  </p>
+
+  <p class="stamp">
+    See also: <a href="/disclosure/">affiliate disclosure</a> ·{' '}
+    <a href="/updates/">what changed and when</a>
+  </p>
+</Base>

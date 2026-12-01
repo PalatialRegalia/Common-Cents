@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import { loadSite } from '../../lib/integrity';
+import { formatDate } from '../../lib/site';
+
+const { materials } = await loadSite();
+const rows = [...materials].sort((a, b) => a.data.title.localeCompare(b.data.title));
+---
+
+<Base title="Materials" description="Short explainers: what a material is good at, and how it usually fails.">
+  <p class="stamp"><a href="/">Home</a> / Materials</p>
+  <h1>Materials</h1>
+  <p class="prose">
+    Short explainers linked from niche and product pages. Each says what the material is good
+    at and how it usually fails — and says so when the research does not support a failure
+    claim.
+  </p>
+
+  <ul class="card-grid">
+    {
+      rows.map((m) => (
+        <li class="card">
+          <h3><a href={`/materials/${m.id}/`}>{m.data.title}</a></h3>
+          <p>{m.data.goodAt}</p>
+          <p class="stamp">reviewed <b>{formatDate(m.data.lastReviewed)}</b></p>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

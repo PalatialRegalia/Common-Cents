@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadSite } from '../lib/integrity';
+import { formatDate, currentPrice, money } from '../lib/site';
+import updatesData from '../data/updates.json';
+
+const { niches, products } = await loadSite();
+
+const recent = [...niches]
+  .sort((a, b) => b.data.lastReviewed.getTime() - a.data.lastReviewed.getTime())
+  .slice(0, 6);
+
+const updates = (updatesData.updates as Array<{ date: string; summary: string; targetType: string; targetId: string }>)
+  .slice(0, 4);
+---
+
+<Base title="Common Cents">
+  <h1>Common Cents</h1>
+  <p class="prose" style="font-size:1.1rem">
+    A research library of durable goods: what each kind of product is for, what actually breaks,
+    which materials matter, and which of the products researched are worth buying — with the
+    price and warranty checked on a stated date, and the gaps left visible.
+  </p>
+  <p class="prose">
+    Every product here was researched once. The point of publishing it is that the next person
+    does not have to repeat the work. Where the research is thin, the page says so instead of
+    padding the list.
+  </p>
+
+  <h2>Niches</h2>
+  <ul class="card-grid">
+    {
+      niches.map((n) => {
+        const inNiche = products.filter((p) => p.data.niche === n.id);
+        return (
+          <li class="card">
+            <h3>
+              <a href={`/niches/${n.id}/`}>{n.data.title}</a>
+            </h3>
+            <p>{n.data.job}</p>
+            <p class="stamp">
+              {inNiche.length} product{inNiche.length === 1 ? '' : 's'} · reviewed{' '}
+              <b>{formatDate(n.data.lastReviewed)}</b>
+            </p>
+          </li>
+        );
+      })
+    }
+  </ul>
+
+  <h2>Latest reviewed</h2>
+  <ul>
+    {
+      recent.map((n) => (
+        <li>
+          <a href={`/niches/${n.id}/`}>{n.data.title}</a>{' '}
+          <span class="stamp">reviewed <b>{formatDate(n.data.lastReviewed)}</b></span>
+        </li>
+      ))
+    }
+  </ul>
+
+  <h2>Recent changes</h2>
+  <ul>
+    {
+      updates.map((u) => (
+        <li>
+          <span class="stamp">{formatDate(u.date)}</span> {u.summary}
+        </li>
+      ))
+    }
+  </ul>
+  <p><a href="/updates/">All updates</a></p>
+
+  <h2>How this site works</h2>
+  <p class="prose">
+    Scores are integers 1–5 or <code>n/a</code>, always with a one-sentence basis. Prices carry
+    the date they were checked and the exact variant they belong to. Affiliate commission never
+    changes a ranking — <a href="/methodology/">the method is published</a>, and so is the
+    {' '}<a href="/disclosure/">affiliate disclosure</a>.
+  </p>
+</Base>

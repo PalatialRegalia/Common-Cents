@@ -1,0 +1,144 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PriceBlock from '../../components/PriceBlock.astro';
+import Outbound from '../../components/Outbound.astro';
+import { loadSite } from '../../lib/integrity';
+import { getLink, formatDate, axisLabel, scoreWord } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const { products, niches, brands } = await loadSite();
+  return products.map((product) => ({
+    params: { id: product.id },
+    props: {
+      product,
+      niche: niches.find((n) => n.id === product.data.niche)!,
+      brand: brands.find((b) => b.id === product.data.brand)!,
+    },
+  }));
+}
+
+const { product, niche, brand } = Astro.props;
+const { Content } = await render(product);
+const d = product.data;
+const axes = niche.data.axes;
+const warrantyLink = getLink(d.warrantyLinkId);
+const rankText =
+  d.rankStatus === 'ranked' ? `Ranked #${d.rank} of ${niche.data.title.toLowerCase()}` : 'Listed as an unranked reference';
+---
+
+<Base title={`${d.model}${d.variant ? ` — ${d.variant}` : ''}`}>
+  <p class="stamp">
+    <a href="/niches/">Niches</a> / <a href={`/niches/${niche.id}/`}>{niche.data.title}</a> /
+    {' '}{d.model}
+  </p>
+
+  <h1>{d.model}</h1>
+  <p class="muted">
+    {brand.data.name}
+    {d.variant ? ` · ${d.variant}` : ''} · {rankText}
+  </p>
+
+  <p class="stamp">Last reviewed <b>{formatDate(d.lastReviewed)}</b></p>
+
+  <div class="verdict">
+    <dl>
+      <dt>Buy if</dt>
+      <dd>{d.buyIf}</dd>
+      <dt>Skip if</dt>
+      <dd>{d.skipIf}</dd>
+      <dt>Rank basis</dt>
+      <dd>{niche.data.orderSentence}</dd>
+    </dl>
+  </div>
+
+  <h2>Price</h2>
+  <PriceBlock priceId={d.priceId} links={d.affiliateLinkIds} />
+  <p class="muted">
+    <a href={`/niches/${niche.id}/`}>Compare against the rest of this niche</a>
+  </p>
+
+  <h2>Scores</h2>
+  <p class="muted">
+    Integers 1–5, or <code>n/a</code> when the axis does not apply or the evidence is too thin.
+    These are editorial judgements for this job, not measured lab results.
+  </p>
+  <div class="table-wrap">
+    <table class="compare">
+      <thead>
+        <tr>
+          <th scope="col">Axis</th>
+          <th scope="col">Score</th>
+          <th scope="col">Basis</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          axes.map((axis) => {
+            const s = d.scores[axis];
+            return (
+              <tr>
+                <th scope="row">{axisLabel(axis)}</th>
+                <td class="num" data-label="Score">
+                  <span class:list={['n', { na: s.score === 'n/a' }]}>
+                    {s.score === 'n/a' ? 'n/a' : s.score}
+                  </span>
+                  <br />
+                  <span class="muted">{scoreWord(s.score)}</span>
+                </td>
+                <td data-label="Basis">{s.basis}</td>
+              </tr>
+            );
+          })
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What is known to break</h2>
+  {
+    d.failures.length ? (
+      <ul class="failure-list">
+        {d.failures.map((f) => (
+          <li>
+            <span class="tag scope">{f.scope}</span>
+            {f.summary}
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p class="callout">
+        No model-specific failure report is recorded here. That is an evidence gap, not proof
+        the product never fails.
+      </p>
+    )
+  }
+
+  <h2>Warranty</h2>
+  <p>{d.warrantySummary}</p>
+  <p class="stamp">
+    Warranty checked <b>{formatDate(d.warrantyChecked)}</b> ·
+    {' '}<a href={`/brands/${brand.id}/`}>claim steps and exclusions for {brand.data.name}</a>
+  </p>
+  {warrantyLink && <Outbound ids={[d.warrantyLinkId!]} heading="Official warranty document" />}
+
+  <h2>Not verified</h2>
+  {
+    d.unknowns.length ? (
+      <ul class="unknown-list">
+        {d.unknowns.map((u) => <li>{u}</li>)}
+      </ul>
+    ) : (
+      <p class="callout">Nothing outstanding on this product.</p>
+    )
+  }
+
+  <Content />
+
+  {d.sourceIds.length > 0 && <Outbound ids={d.sourceIds} heading="Sources" />}
+
+  <p class="stamp">
+    Last reviewed <b>{formatDate(d.lastReviewed)}</b> ·{' '}
+    <a href="/methodology/">how scores work</a>
+  </p>
+</Base>

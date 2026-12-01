@@ -1,0 +1,100 @@
+---
+// The comparison table. Wide screens: a real table. Narrow screens: the same
+// rows become one card per product, with the same fields — no field is dropped,
+// and the verdict is not moved behind a sort control.
+import { axisLabel, currentPrice, money, formatDate } from '../lib/site';
+
+interface ProductLike {
+  id: string;
+  data: {
+    model: string;
+    variant?: string;
+    rankStatus: 'ranked' | 'unranked';
+    rank?: number;
+    scores: Record<string, { score: number | 'n/a'; basis: string }>;
+    priceId: string;
+  };
+}
+
+interface Props {
+  axes: string[];
+  products: ProductLike[];
+  caption: string;
+}
+
+const { axes, products, caption } = Astro.props;
+---
+
+<div class="table-wrap">
+  <table class="compare">
+    <caption>{caption}</caption>
+    <thead>
+      <tr>
+        <th scope="col">Rank</th>
+        <th scope="col">Product</th>
+        {axes.map((axis) => <th scope="col">{axisLabel(axis)}</th>)}
+        <th scope="col">Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        products.map((p) => {
+          const price = currentPrice(p.data.priceId);
+          const latest = price?.latest;
+          return (
+            <tr>
+              <td class="num" data-label="Rank">
+                {p.data.rankStatus === 'ranked' ? `#${p.data.rank}` : 'unranked'}
+              </td>
+              <th scope="row">
+                <a href={`/products/${p.id}/`}>{p.data.model}</a>
+                {p.data.variant && (
+                  <>
+                    <br />
+                    <span class="muted">{p.data.variant}</span>
+                  </>
+                )}
+              </th>
+              {axes.map((axis) => {
+                const s = p.data.scores[axis];
+                return (
+                  <td data-label={axisLabel(axis)}>
+                    {s ? (
+                      <span class="score">
+                        <span class:list={['n', { na: s.score === 'n/a' }]}>
+                          {s.score === 'n/a' ? 'n/a' : s.score}
+                        </span>
+                        <span class="basis">{s.basis}</span>
+                      </span>
+                    ) : (
+                      <span class="score">
+                        <span class="n na">n/a</span>
+                        <span class="basis">Not scored on this axis.</span>
+                      </span>
+                    )}
+                  </td>
+                );
+              })}
+              <td class="num" data-label="Price">
+                {latest ? (
+                  <>
+                    {money(latest.amount, price!.entry.currency)}
+                    {latest.amountHigh && latest.amountHigh > latest.amount
+                      ? `–${money(latest.amountHigh, price!.entry.currency)}`
+                      : ''}
+                    <br />
+                    <span class="stamp">
+                      checked <b>{formatDate(latest.on)}</b>
+                    </span>
+                  </>
+                ) : (
+                  <span class="tag unverified">not verified</span>
+                )}
+              </td>
+            </tr>
+          );
+        })
+      }
+    </tbody>
+  </table>
+</div>

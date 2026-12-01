@@ -1,0 +1,59 @@
+# Source gaps
+
+Things this site does not know yet, and what would close each one. A gap is recorded here instead of
+being smoothed over in prose. When a gap closes, the entry moves to the page that needed it and this
+file gets shorter.
+
+## URLs that were not attached
+
+Every outbound URL lives in `src/data/links.json`. An entry with `"verified": false` has not been
+re-fetched since the research was written; an entry that is missing entirely appears below.
+
+| What | Needed by | Status |
+| --- | --- | --- |
+| Zippo repair form (the reviewed page was a product guide) | `brands/zippo.md`, `products/zippo-armor-brass.md` | not attached |
+| Stanley written warranty page for the 1.0 qt bottle | `brands/stanley.md` | not attached |
+| Exotac warranty terms | `brands/exotac.md` | not attached |
+| Nalgene warranty terms | `brands/nalgene.md` | not attached |
+| Pelican operative warranty text | `brands/pelican.md`, `products/pelican-1200.md` | not attached |
+| Knipex 87 00 100 specification page (the XS-specific one) | `products/knipex-cobra-xs.md` | not attached |
+| Buck 0110BRS-B listing URL distinct from the main 110 page | `products/buck-110.md` | not attached |
+| Vortex Diamondback HD 10x42 manual / service page | `products/vortex-diamondback-hd-10x42.md` | not attached |
+
+## Facts still unverified
+
+| Fact | Product or brand | Why it matters |
+| --- | --- | --- |
+| Body alloy grade | Malkoff MDX2 M61 | durability is scored from anodising and potting, not from an alloy claim |
+| LED, driver and switch coverage in writing | Malkoff | the warranty conflict cannot be resolved without it |
+| Chassis material | Vortex Diamondback HD | the reason durability is `n/a` |
+| Glass formulation and weight | Vortex Diamondback HD | weight is `n/a` for the same reason |
+| Fabric weight and model year | Osprey Daylite Plus | the reason nothing on that page is scored |
+| Claim steps and postage | Osprey Daylite Plus | same |
+| XS-specific alloy and tooth hardness | Knipex Cobra XS | figures from the 125 mm Cobra were deliberately not transferred |
+| Blade alloy | Victorinox Huntsman | no grade is claimed anywhere on the site |
+| Thermal hold time under test | Stanley Classic 1.0 qt | performance is judged on construction, not a measured curve |
+| Seal and flint-wheel status for current production | Exotac titanLIGHT | two owner-reported problems remain open |
+| Ingress rating confirmation in Pelican's own words | Pelican 1200 | IP67 came from the product page, not a recovered certificate |
+
+## Decisions recorded deliberately
+
+- **Buck 110 at $89.99, not $120.** The $120 figure belongs to custom-knife-shop builds, not SKU
+  0110BRS-B. Recorded in `updates.json`.
+- **Red Oxx at $385.00, not $255.** The manufacturer's own listing was read at variant level.
+- **Malkoff at $194.99, not $170–$188.** Every configuration was out of stock at check.
+- **Zippo Armor Brushed Brass at $22.46, not $28–$30.** Armor Brushed Chrome is a different product
+  at $18.71.
+- **Osprey Daylite Plus price verified at $85.00**; the pack still has no scores, because a price is
+  not a research pass.
+- **Nalgene weight scored now that 177 g is verified**; reliability remains scored from the absence of
+  a failure-prone mechanism rather than from evidence.
+
+## Notable absences on purpose
+
+- **Hard-use camp knife:** one product, listed unranked. The Buck 110 was not forced into the niche
+  because it is a different job.
+- **Seed scores:** none. The site publishes scores, then waits for a comparison rather than
+  inventing a runner-up.
+- **Darn Tough failure reports:** recorded as `related model` because the noted heel blowouts were on
+  a thinner running sock.

@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import { loadSite } from '../../lib/integrity';
+import { formatDate } from '../../lib/site';
+
+const { brands, products } = await loadSite();
+const rows = [...brands].sort((a, b) => a.data.name.localeCompare(b.data.name));
+---
+
+<Base title="Brands" description="Warranty scope, claim steps, exclusions and conflicts, by brand.">
+  <p class="stamp"><a href="/">Home</a> / Brands</p>
+  <h1>Brands</h1>
+  <p class="prose">
+    What the warranty actually says, who pays postage, and where two official statements
+    disagree. A generous headline is not a generous policy; the exclusions are listed.
+  </p>
+
+  <ul class="card-grid">
+    {
+      rows.map((b) => {
+        const own = products.filter((p) => p.data.brand === b.id);
+        return (
+          <li class="card">
+            <h3><a href={`/brands/${b.id}/`}>{b.data.name}</a></h3>
+            <p>{b.data.warrantySummary}</p>
+            <p class="stamp">
+              {own.length} product{own.length === 1 ? '' : 's'} · checked{' '}
+              <b>{formatDate(b.data.warrantyChecked)}</b>
+              {b.data.conflict ? ' · statements conflict' : ''}
+            </p>
+          </li>
+        );
+      })
+    }
+  </ul>
+</Base>

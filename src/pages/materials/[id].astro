@@ -1,0 +1,58 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { loadSite } from '../../lib/integrity';
+import { formatDate } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const { materials, products } = await loadSite();
+  return materials.map((material) => ({
+    params: { id: material.id },
+    props: {
+      material,
+      usedBy: products.filter((p) => material.data.usedIn.includes(p.id)),
+    },
+  }));
+}
+
+const { material, usedBy } = Astro.props;
+const { Content } = await render(material);
+const m = material.data;
+---
+
+<Base title={m.title} description={`${m.title}: what it is good at, and how it usually fails.`}>
+  <p class="stamp"><a href="/materials/">Materials</a> / {m.title}</p>
+  <h1>{m.title}</h1>
+  {m.alsoKnownAs && <p class="muted">{m.alsoKnownAs}</p>}
+
+  <h2>Good at</h2>
+  <p>{m.goodAt}</p>
+
+  <h2>Usual failure</h2>
+  <p>{m.usualFailure}</p>
+
+  {m.notSupported && (
+    <p class="callout">
+      <strong>What the research does not support:</strong> {m.notSupported}
+    </p>
+  )}
+
+  <Content />
+
+  {
+    usedBy.length > 0 && (
+      <>
+        <h2>Products here that use it</h2>
+        <ul>
+          {usedBy.map((p) => (
+            <li>
+              <a href={`/products/${p.id}/`}>{p.data.model}</a>
+            </li>
+          ))}
+        </ul>
+      </>
+    )
+  }
+
+  <p class="stamp">Last reviewed <b>{formatDate(m.lastReviewed)}</b></p>
+</Base>

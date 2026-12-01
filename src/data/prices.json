@@ -1,0 +1,301 @@
+{
+  "_readme": "Append-only price log. `observations` records only CHANGES (amount or availability); `lastChecked` records the most recent successful check, so 'Price observed' on a page always means 'checked on this date' rather than 'changed on this date'. Never hand-edit an amount without a check: run `npm run prices:check` first.",
+  "_schemaVersion": 1,
+  "products": {
+    "esee-4": {
+      "currency": "USD",
+      "variant": "ESEE-4, 1095 carbon steel, standard handle and sheath",
+      "target": {
+        "adapter": "manual",
+        "url": "https://eseeknives.com/product-category/esee-knives-0",
+        "linkId": "esee-knife-list"
+      },
+      "lastChecked": "2026-11-30",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 143.5,
+          "available": true,
+          "method": "manufacturer product list; page does not label these as sale prices",
+          "note": "Also listed: ESEE-4 3D handle $190.00, ESEE-4HM $178.36, ESEE-4 S35V $213.00. Those are different configurations and are not this price."
+        }
+      ]
+    },
+    "victorinox-huntsman": {
+      "currency": "USD",
+      "variant": "Huntsman 1.3713, red Cellidor scales",
+      "target": {
+        "adapter": "html-regex",
+        "url": "https://www.swissarmy.com/us/en/Products/Swiss-Army-Knives/Medium-Pocket-Knives/Huntsman/p/1.3713",
+        "regex": "\\$\\s?([0-9,]+\\.\\d{2})",
+        "linkId": "victorinox-huntsman"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 52,
+          "available": true,
+          "method": "US manufacturer store",
+          "note": "Listed as $52.00 excl. tax with an estimated delivery date, so the US store is selling it directly."
+        }
+      ]
+    },
+    "buck-110": {
+      "currency": "USD",
+      "variant": "110 Folding Hunter, 0110BRS-B: ebony handle, brass bolsters, 420HC blade",
+      "target": {
+        "adapter": "manual",
+        "url": "https://www.buckknives.com/product/110-folding-hunter-knife/",
+        "linkId": "buck-110-product"
+      },
+      "lastChecked": "2026-11-30",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 89.99,
+          "available": true,
+          "method": "manufacturer product page, in stock",
+          "note": "Earlier research carried $120 for this knife. That figure belongs to the custom-knife-shop configurations, not SKU 0110BRS-B."
+        }
+      ]
+    },
+    "knipex-cobra-xs": {
+      "currency": "USD",
+      "variant": "Cobra XS 87 00 100, 100 mm",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.kctool.com/products/knipex-cobra-xs-pliers",
+        "linkId": "knipex-cobra-xs-dealer"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 32.72,
+          "available": true,
+          "method": "authorized dealer; KNIPEX itself publishes no US price",
+          "note": "Knipex's own site is a specification catalogue without US pricing, so this is dealer pricing, not a brand-set price."
+        }
+      ]
+    },
+    "nalgene-32oz": {
+      "currency": "USD",
+      "variant": "32 oz Wide Mouth, Tritan Renew",
+      "target": {
+        "adapter": "manual",
+        "url": "https://nalgene.com/product/32oz-wide-mouth-bottle/",
+        "linkId": "nalgene-32oz"
+      },
+      "lastChecked": "2026-11-30",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 12.74,
+          "available": true,
+          "amountHigh": 16.99,
+          "method": "manufacturer site, discounted from $16.99",
+          "note": "The $16.99 list price is the one to quote when someone asks what it 'normally' costs."
+        }
+      ]
+    },
+    "stanley-classic-1qt": {
+      "currency": "USD",
+      "variant": "Classic Legendary Bottle 1.0 QT, 18/8 stainless, double-wall vacuum",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.stanley1913.com/products/classic-legendary-bottle-1-0-qt",
+        "linkId": "stanley-classic-1qt"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 29.25,
+          "amountHigh": 39,
+          "available": false,
+          "method": "manufacturer store; colour-dependent pricing",
+          "note": "Hammertone Green and Black 2.0 $29.25; Rose Quartz 2.0 and Hammertone Lake $39.00. Every colour was out of stock at check."
+        }
+      ]
+    },
+    "darntough-1466": {
+      "currency": "USD",
+      "variant": "Men's 1466 Hiker Micro Crew Cushion",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://darntough.com/products/mens-merino-wool-hiker-micro-crew-cushioned-midweight-hiking-socks",
+        "variantMatch": "Cushion / Black / M",
+        "linkId": "darntough-1466"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 26,
+          "available": true,
+          "method": "manufacturer store",
+          "note": "Same $26.00 across sizes and colours; some individual sizes sold out."
+        }
+      ]
+    },
+    "goruck-gr1": {
+      "currency": "USD",
+      "variant": "GR1 USA, 21L",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.goruck.com/products/gr1-usa",
+        "variantMatch": "21L / Black",
+        "linkId": "goruck-gr1"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 395,
+          "available": true,
+          "method": "manufacturer store, exact variant read from the product feed",
+          "note": "Checked at the variant level because the pack is priced by size and colour: 26L Black is also $395.00, 26L Khaki is $325.00, and 21L Multicam Arid is $295.00. Never quote one figure as the GR1 price."
+        }
+      ]
+    },
+    "redoxx-air-boss": {
+      "currency": "USD",
+      "variant": "Air Boss carry-on",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.redoxx.com/products/air-boss",
+        "variantMatch": "Black",
+        "linkId": "redoxx-air-boss"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 385,
+          "available": true,
+          "method": "manufacturer store; all eleven colours priced identically",
+          "note": "Earlier research used a $255 secondary figure. The manufacturer's own listing is $385.00."
+        }
+      ]
+    },
+    "malkoff-mdx2-m61": {
+      "currency": "USD",
+      "variant": "MDX2 M61, M61 / Standard / Standard",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://malkoffdevices.com/products/mdx2-m61-high-low-switch-flashlight",
+        "variantMatch": "M61 / Standard / Standard",
+        "linkId": "malkoff-mdx2"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 194.99,
+          "available": false,
+          "method": "manufacturer product feed",
+          "note": "All sixteen M61 variants read as out of stock at check. Configuration changes price: crenelated bezel and Tricap add roughly $2 to $8."
+        }
+      ]
+    },
+    "vortex-diamondback-hd-10x42": {
+      "currency": "USD",
+      "variant": "Diamondback HD 10x42",
+      "target": {
+        "adapter": "html-regex",
+        "url": "https://vortexoptics.com/vortex-diamondback-hd-10x42-binocular.html",
+        "regex": "\"price\"\\s*:\\s*\"?([0-9]+(?:\\.\\d{2})?)",
+        "linkId": "vortex-diamondback-hd-10x42"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 329.99,
+          "available": true,
+          "method": "manufacturer product page",
+          "note": "This is the manufacturer's listed price. Street prices at optics dealers move; an MSRP is not a quote."
+        }
+      ]
+    },
+    "zippo-armor-brass": {
+      "currency": "USD",
+      "variant": "Armor Brushed Brass windproof lighter",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://zippo.com/products/armor-brushed-brass",
+        "linkId": "zippo-armor-brushed-brass"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 22.46,
+          "available": true,
+          "method": "manufacturer store",
+          "note": "The Armor Brushed Chrome is a separate product at $18.71. Armor cases are 1.5 times thicker than the standard case, per Zippo."
+        }
+      ]
+    },
+    "exotac-titanlight": {
+      "currency": "USD",
+      "variant": "titanLIGHT, Black",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.exotac.com/products/titanlight",
+        "variantMatch": "Black",
+        "linkId": "exotac-titanlight"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 74.95,
+          "available": true,
+          "method": "manufacturer store",
+          "note": "Gunmetal was sold out at check; Black, Olive Drab and Blaze Orange were available."
+        }
+      ]
+    },
+    "pelican-1200": {
+      "currency": "USD",
+      "variant": "1200 Protector Case, empty (SKU 1200-000-110)",
+      "target": {
+        "adapter": "manual",
+        "url": "https://www.pelican.com/us/en/product/cases/protector/1200",
+        "linkId": "pelican-1200"
+      },
+      "lastChecked": "2026-11-30",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 67.96,
+          "available": true,
+          "amountHigh": 79.95,
+          "method": "manufacturer store, on sale from $79.95",
+          "note": "Empty, foam and divider configurations are different SKUs at different prices; this is the empty case."
+        }
+      ]
+    },
+    "osprey-daylite-plus": {
+      "currency": "USD",
+      "variant": "Daylite Plus (Driftshade)",
+      "target": {
+        "adapter": "manual",
+        "url": "https://www.osprey.com/daylitetm-plus-driftshade-backpack",
+        "linkId": "osprey-daylite-plus"
+      },
+      "lastChecked": "2026-11-30",
+      "observations": [
+        {
+          "on": "2026-11-30",
+          "amount": 85,
+          "available": true,
+          "method": "manufacturer store",
+          "note": "The earlier research figure of $80 came from a third-party retailer listing, not Osprey."
+        }
+      ]
+    }
+  }
+}
