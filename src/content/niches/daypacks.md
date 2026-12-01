@@ -10,7 +10,7 @@ axesWhy:
   - "Simplicity decides whether the pack is one bag or a system of straps."
   - "Weight matters because a daypack is carried on the body, not in a vehicle."
 verdict:
-  skipIf: "You need a verified pick today. Nothing here has a verified price, fabric and claim process yet."
+  skipIf: "You need a ranked pick today. The price is verified, but this model's fabric and claim steps are not, so nothing here is scored."
 orderSentence: Not ranked. This niche holds one unranked reference until the model's fabric, price and claim steps are verified.
 thinComparison: true
 lastReviewed: 2026-11-30
@@ -19,12 +19,12 @@ lastReviewed: 2026-11-30
 ## Why nothing here is scored
 
 The Daylite Plus is on the page because a real research trail exists for it, not because it has been
-verified to the standard used elsewhere on this site. Its fabric specification, current price and the exact
-claim steps for this specific model have not been confirmed from primary sources, so it is not scored and
-no pick is published.
+verified to the standard used elsewhere on this site. The price is verified — $85.00 at Osprey's own
+store — but the fabric specification and the exact claim steps for this specific model are not, so it
+is not scored and no pick is published. One verified fact is not a research pass.
 
 ## What would fix it
 
-Confirm the model year and its fabric weight, record a dated price from the manufacturer, and walk the
-repair request process far enough to describe it accurately. Then the five axes can be scored and this page
-can take its place alongside the others.
+Confirm the model year and its fabric weight, and walk the repair request process far enough to
+describe it accurately. Then the five axes can be scored and this page can take its place alongside
+the others.
