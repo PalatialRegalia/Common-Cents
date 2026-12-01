@@ -10,20 +10,27 @@ axesWhy:
   - "Value is judged at a dated price against years of daily use."
   - "Warranty is where this category hides its exclusions, because lids and seals are usually not covered."
 verdict:
-  best: stanley-classic-1qt
-  skipIf: "You need it to be in stock today, or you want a one-piece lid with nothing to lose."
-orderSentence: Ranked for heat retention in a steel body with long coverage on the vessel, not for a clever lid. One product is sourced.
-thinComparison: true
-lastReviewed: 2026-11-30
+  best: zojirushi-sjtg10
+  cheaper: stanley-classic-1qt
+  skipIf: "You want the cheapest bottle that keeps tea warm, or you want a warranty that names the lid."
+orderSentence: "Ranked on published heat retention and on what the warranty actually covers, not on price. Two bottles are sourced; the expensive one is the only one that publishes numbers."
+thinComparison: false
+lastReviewed: 2026-12-01
 ---
 
-## The part that actually fails
+## The difference the numbers make
 
-The steel vessel is the durable part. The wear items are the stopper seals, the gasket and the plastic
-components, which is exactly where the warranty stops. A lifetime promise on the vessel is not a lifetime
-promise on the bottle you use.
+One bottle publishes 174°F at six hours and 129°F at 24 hours. The other describes its wall thickness
+and calls it a day. Until a bottle gives you a figure, a reviewer can only guess, which is why the
+Stanley's performance score rests on construction rather than measurement.
 
-## Availability is part of the research
+## Where the warranties actually stop
 
-Every colour of this bottle was out of stock at the manufacturer at the last check. That is recorded as a
-fact rather than smoothed over, because a recommendation you cannot act on is not a recommendation.
+Both policies cover the vacuum and stop short of the closure. The Stanley does it with a lifetime term
+on the vessel; Zojirushi does it with five years naming heat retention specifically. Neither answer tells
+you what a replacement lid costs in year six.
+
+## The availability caveat
+
+Every colour of the Stanley was out of stock at the manufacturer when this page was last checked. A
+cheaper pick you cannot buy today is still the cheaper pick, but it belongs in the record.

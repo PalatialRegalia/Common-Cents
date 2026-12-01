@@ -36,7 +36,9 @@ const hasAffiliate = resolved.some((x) => x.link?.affiliate);
               {link!.label}
             </a>{' '}
             <span class="dest">— {link!.retailer}</span>
-            {!link!.verified && <span class="tag unverified">link not re-checked</span>}
+            {!link!.verified && !link!.affiliate && (
+              <span class="tag unverified">link not re-checked</span>
+            )}
           </li>
         ))}
       </ul>

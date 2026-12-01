@@ -93,9 +93,8 @@
           "on": "2026-11-30",
           "amount": 12.74,
           "available": true,
-          "amountHigh": 16.99,
           "method": "manufacturer site, discounted from $16.99",
-          "note": "The $16.99 list price is the one to quote when someone asks what it 'normally' costs."
+          "note": "The $16.99 list price is the one to quote when someone asks what it 'normally' costs. The figure shown is the sale price paid today."
         }
       ]
     },
@@ -272,9 +271,8 @@
           "on": "2026-11-30",
           "amount": 67.96,
           "available": true,
-          "amountHigh": 79.95,
           "method": "manufacturer store, on sale from $79.95",
-          "note": "Empty, foam and divider configurations are different SKUs at different prices; this is the empty case."
+          "note": "Empty, foam and divider configurations are different SKUs at different prices; this is the empty case, on sale from a $79.95 list."
         }
       ]
     },
@@ -294,6 +292,64 @@
           "available": true,
           "method": "manufacturer store",
           "note": "The earlier research figure of $80 came from a third-party retailer listing, not Osprey."
+        }
+      ]
+    },
+    "kleankanteen-27oz": {
+      "currency": "USD",
+      "variant": "27oz Wide with Loop Cap, single-wall 18/8 stainless",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.kleankanteen.com/products/water-bottle-wide-mouth-27-oz",
+        "linkId": "kleankanteen-27oz"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-12-01",
+          "amount": 16.46,
+          "available": true,
+          "method": "manufacturer store",
+          "note": "Non-insulated single-wall, 90% post-consumer recycled 18/8 stainless, dishwasher safe. Listed weight 7.5 oz (213.6 g)."
+        }
+      ]
+    },
+    "zojirushi-sjtg10": {
+      "currency": "USD",
+      "variant": "SJ-TG10, 34 oz / 1.0 L, stainless",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.zojirushi.com/products/sjtg10",
+        "linkId": "zojirushi-sjtg10"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-12-01",
+          "amount": 64.99,
+          "available": true,
+          "method": "manufacturer store",
+          "note": "Stated heat retention 174F at 6 hours and 129F at 24 hours; cold 46F at 6 hours. Weight 1 lb 1 oz. Five-year warranty on vacuum heat retention."
+        }
+      ]
+    },
+    "point6-essential-crew": {
+      "currency": "USD",
+      "variant": "Hiking Essential Medium Crew",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://point6.com/products/essential-medium-crew",
+        "variantMatch": "Black / S",
+        "linkId": "point6-essential-crew"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-12-01",
+          "amount": 26,
+          "available": true,
+          "method": "manufacturer store",
+          "note": "Fiber content 72% wool / 23% nylon / 5% elastic, medium cushion, made in USA. Same price as the Darn Tough 1466."
         }
       ]
     }

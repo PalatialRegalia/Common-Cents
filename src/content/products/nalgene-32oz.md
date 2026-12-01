@@ -21,7 +21,7 @@ scores:
     score: 3
     basis: "177 g empty is light for a rigid bottle and heavy compared with a soft flask, which is the trade this niche accepts."
 rankStatus: ranked
-rank: 1
+rank: 2
 affiliateLinkIds:
   - aff-rei-nalgene-32oz
 warrantySummary: "No warranty terms were verified for this bottle, so no coverage is claimed here. Treat the purchase as a consumable that usually lasts years rather than as a guaranteed product."

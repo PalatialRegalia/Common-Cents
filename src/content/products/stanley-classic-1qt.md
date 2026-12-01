@@ -21,7 +21,7 @@ scores:
     score: 3
     basis: "Lifetime coverage applies to the steel vessel and thermal performance, not to lids, seals or straws, which are the parts that wear."
 rankStatus: ranked
-rank: 1
+rank: 2
 affiliateLinkIds:
   - aff-rei-stanley-1qt
 warrantySummary: "Lifetime coverage on the stainless vessel and its thermal performance. Lids, seals, stoppers and straws are not covered, and those are exactly the components that fail first. Written terms for the specific model were not verified in full."

@@ -2,6 +2,34 @@
   "_readme": "Short, dated notes. One entry per change to a score, a price or a warranty fact. Newest first on /updates/.",
   "updates": [
     {
+      "date": "2026-12-01",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "trail-water-bottle",
+      "summary": "Second bottle sourced: Klean Kanteen 27oz single-wall at $16.46, verified at 213.6 g. Steel now ranks first on longevity; the Nalgene drops to second on price and weight."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "hot-drink-vacuum-bottle",
+      "summary": "Second bottle sourced: Zojirushi SJ-TG10 at $64.99 with published retention of 174F at 6 hours and 129F at 24 hours, plus a five-year warranty naming vacuum heat retention. It ranks first; Stanley becomes the cheaper pick."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "hiking-socks",
+      "summary": "Second sock sourced: Point6 Essential Medium Crew at $26.00 — identical price to the Darn Tough 1466. Darn Tough keeps first place because its claim process and exclusions are published; Point6 states a lifetime guarantee without one."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "note",
+      "targetType": "product",
+      "targetId": "kleankanteen-27oz",
+      "summary": "Klean Kanteen no longer sells a 32 oz hot-capable insulated bottle: the Chug and Twist caps are specified for cold or neutral liquids only, and the loop-cap version is 64 oz. Recorded so the hot-drink niche does not gain a false candidate."
+    },
+    {
       "date": "2026-11-30",
       "kind": "price",
       "targetType": "product",

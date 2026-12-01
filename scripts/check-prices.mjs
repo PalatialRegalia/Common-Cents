@@ -58,8 +58,13 @@ async function viaShopify(target) {
       );
     }
     variant = match;
+  } else {
+    // No explicit variant: read the first one that is actually buyable, so a
+    // single sold-out size cannot make the whole product look unavailable.
+    // Only if nothing is in stock does the product count as unavailable.
+    variant = variants.find((v) => v.available) ?? variants[0];
   }
-  return { amount: variant.price / 100, available: Boolean(variant.available) };
+  return { amount: variant.price / 100, available: Boolean(variant.available), variantTitle: variant.title };
 }
 
 async function viaRegex(target) {

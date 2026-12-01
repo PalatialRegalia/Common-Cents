@@ -8,23 +8,30 @@ axesWhy:
   - "Performance means moisture handling and cushioning under load, not thickness."
   - "Value has to include the replacement policy, because a $26 sock is expensive without one."
   - "Reliability means no seams or bunching that cause blisters on the first long day."
-  - "Warranty is the entire commercial argument for this brand, so the exclusions need reading."
+  - "Warranty is the entire commercial argument for this category, so the exclusions need reading."
 verdict:
   best: darntough-1466
-  skipIf: "You want a sock that never needs replacing, or you are buying seconds and expect the guarantee to apply."
-orderSentence: Ranked for a lifetime replacement policy on a sock that will wear out, not for indestructibility. One product is sourced, and the failure evidence attached to it is from a thinner running sock.
-thinComparison: true
-lastReviewed: 2026-11-30
+  skipIf: "You will not post socks back, or you are buying seconds and expecting the guarantee to cover them."
+orderSentence: "Ranked on what happens when the sock wears out, not on wool percentage. Both pairs cost $26 and both promise a lifetime; only one publishes how to claim it."
+thinComparison: false
+lastReviewed: 2026-12-01
 ---
 
-## The guarantee is the product
+## A tie broken on paperwork
 
-Merino blends are comfortable and they wear. A no-receipt lifetime replacement covering wear-through changes
-the economics of a $26 sock, but only if the claim process is one you will actually use: mail clean socks,
-get a credit code, reorder.
+These two socks cost the same $26, both contain merino, both are made for hiking, and both carry a
+lifetime guarantee. The difference is that one brand publishes the claim form, the postage rule and a
+list of exclusions, and the other publishes the phrase "no questions asked".
 
-## What the failure reports really say
+For a product that is expected to wear out, the process is the product. That is the whole basis for the
+order, and it is a judgement about documentation rather than about knit quality.
 
-The heel-blowout reports in the research belong to a thinner running sock, not this hiking model. They are
-recorded here as a related-model signal about how the knit behaves at high-friction points, not as evidence
-about this sock.
+## What the wool percentage tells you
+
+One sock is 61% merino, the other 72%. That is a real difference in warmth and moisture handling. It is
+not a prediction of which heel lasts longer, and no brand publishes that.
+
+## What would change this page
+
+A third sock with a documented claim process and a verified weight. Two products is a comparison; three
+is a field.

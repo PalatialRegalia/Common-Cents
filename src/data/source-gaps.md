@@ -24,6 +24,9 @@ re-fetched since the research was written; an entry that is missing entirely app
 
 | Fact | Product or brand | Why it matters |
 | --- | --- | --- |
+| Claim steps, exclusions and postage | Point6 | the reviewed pages state a lifetime guarantee but publish no procedure, which is why it ranks second to Darn Tough |
+| Claim procedure and lid coverage | Zojirushi | the five-year warranty names vacuum heat retention only; lids and gaskets are unaddressed |
+| Cap gasket material and part number | Klean Kanteen 27oz | the gasket is the only wear item on a single-wall bottle |
 | Body alloy grade | Malkoff MDX2 M61 | durability is scored from anodising and potting, not from an alloy claim |
 | LED, driver and switch coverage in writing | Malkoff | the warranty conflict cannot be resolved without it |
 | Chassis material | Vortex Diamondback HD | the reason durability is `n/a` |
@@ -38,6 +41,16 @@ re-fetched since the research was written; an entry that is missing entirely app
 
 ## Decisions recorded deliberately
 
+- **Klean Kanteen has no 32 oz hot-capable bottle.** Their Chug and Twist caps are specified for cold
+  or neutral liquids only, and the loop-cap version is 64 oz. The 32 oz hot-drink comparison therefore
+  uses Zojirushi instead, and the Klean Kanteen entry joined the *trail* bottle niche, where a
+  single-wall bottle belongs.
+- **Point6 ranks below Darn Tough at the same price.** Both promise a lifetime guarantee; only Darn
+  Tough publishes claim steps, exclusions and postage terms. The order reflects documentation, not knit
+  quality, and the page says so.
+- **Nalgene and Pelican show a single price, not a range.** Their list prices were stored as a range in
+  an earlier pass, which made a sale price look like two variants. Ranges now mean variant-to-variant
+  differences only (Stanley's colour-dependent pricing).
 - **Buck 110 at $89.99, not $120.** The $120 figure belongs to custom-knife-shop builds, not SKU
   0110BRS-B. Recorded in `updates.json`.
 - **Red Oxx at $385.00, not $255.** The manufacturer's own listing was read at variant level.
