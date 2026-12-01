@@ -20,7 +20,28 @@ npm run prices:check   # dry run: report price changes, write nothing
 npm run prices:update  # append any changes to src/data/prices.json
 ```
 
-## Where things live
+## Testing it locally
+
+```bash
+npm run dev
+```
+
+Then open **http://localhost:4321/** in a browser. The dev server watches files and reloads, and the
+terminal prints the URL it actually used (Astro picks 4322, 4323… if the port is busy).
+
+To look at the finished static output instead:
+
+```bash
+npm run build
+npm run preview
+```
+
+**Do not open `dist/index.html` by double-clicking it.** The address bar will read `file:///...`, and
+the site's asset and page paths are absolute (`/styles.css`, `/niches/`), so the stylesheet will not
+load and every internal link will fail. Any static site has this limitation; it needs to be served
+over `http://`, which is what `dev` and `preview` do.
+
+
 
 | Path | What it is |
 | --- | --- |
