@@ -5,6 +5,27 @@
       "date": "2026-12-01",
       "kind": "score",
       "targetType": "niche",
+      "targetId": "hard-use-camp-knife",
+      "summary": "Second knife sourced: Gerber StrongArm at $87.99 (full tang 420HC, made in USA). The ESEE-4 is now ranked rather than unranked, and the niche finally compares carbon steel against stainless."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "pocket-multitool-knife",
+      "summary": "Second tool sourced: Leatherman Wingman at $49.95 with a 25-year warranty that names the postage rule. It ranks second to the Huntsman because it has no saw, despite the stronger policy."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "pocket-pliers",
+      "summary": "Second plier sourced: Knipex Cobra 125 mm at $34.27, $1.55 more than the XS and wider-opening. It takes first place on capacity; the XS becomes the cheaper pick."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "score",
+      "targetType": "niche",
       "targetId": "trail-water-bottle",
       "summary": "Second bottle sourced: Klean Kanteen 27oz single-wall at $16.46, verified at 213.6 g. Steel now ranks first on longevity; the Nalgene drops to second on price and weight."
     },

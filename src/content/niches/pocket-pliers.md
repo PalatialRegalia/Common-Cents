@@ -1,30 +1,34 @@
 ---
 title: Pocket pliers
 job: Small water-pump pliers that grip a nut, a hose clamp or a rounded bolt in a pocket-sized tool. The job is real mechanical grip without carrying a full tool roll.
-notFor: Seized industrial fasteners, anything needing leverage, or electrical work where insulated handles are required. The 100 mm size trades reach and leverage for portability.
+notFor: Seized industrial fasteners, anything needing a breaker bar, or electrical work where insulated handles are required. Even the larger of the two tools here is 125 mm.
 axes: [durability, performance, simplicity, value, warranty]
 axesWhy:
   - "Durability is about teeth that stay sharp and a joint that does not develop play."
   - "Performance is grip and self-locking behaviour on the sizes it is meant for."
   - "Simplicity is a feature here: one joint and a push-button adjustment."
-  - "Value is judged against the number of separate tools it replaces, at a dated price."
+  - "Value is judged against the capacity you get per dollar, at a dated price."
   - "Warranty is narrow on purpose, so the exclusions matter more than the word lifetime."
 verdict:
-  best: knipex-cobra-xs
-  skipIf: "You need leverage on a stuck fastener, insulated handles, or a tool that is not easy to lose."
-orderSentence: Ranked for grip per gram, not for the widest jaw opening. One product is sourced, so this is a shortlist of one.
-thinComparison: true
-lastReviewed: 2026-11-30
+  best: knipex-cobra-125
+  cheaper: knipex-cobra-xs
+  skipIf: "You need the smallest possible tool, or you expect either warranty to cover worn teeth."
+orderSentence: "Ranked for gripping capacity that still fits a pocket, not for compactness. $1.55 separates the two, and it buys the ability to open fasteners the smaller tool cannot."
+thinComparison: false
+lastReviewed: 2026-12-01
 ---
 
-## What the research shows, and what it does not
+## Same design, 25 mm apart
 
-The manufacturer describes the XS as drop-forged chrome-vanadium electric steel, oil-hardened, with
-induction-hardened teeth — but that specification was confirmed for the Cobra family, not independently for
-this SKU. No sufficiently specific first-hand failure report for the XS was found. That is an evidence gap,
-not evidence of zero failures, and the page treats it that way.
+Both tools are the same idea at different scales: a box joint, self-locking teeth and a push-button
+adjustment. The 125 mm version costs $1.55 more and opens wider. The 100 mm version disappears into a
+pocket in a way the larger one does not.
 
-## The warranty trap
+That is the entire decision, and it is a real one — a tool you leave behind because it is bulky has zero
+capacity.
 
-The US policy attaches to the original purchaser and excludes wear, misuse and abuse, and shipping is not
-covered. A lifetime label on a tool with those exclusions is a claim about defects, not about longevity.
+## The warranty does not scale with the tool
+
+Both inherit the same US terms: original purchaser only, wear and misuse excluded, postage not covered.
+Paying more does not buy a better promise, which is why both score 2 on warranty and neither wins the
+niche on policy.

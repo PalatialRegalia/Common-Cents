@@ -20,7 +20,8 @@ scores:
   warranty:
     score: 4
     basis: "Breakage is repaired or replaced without arguing about how it broke, but rust, ordinary wear, lost hardware and two-way postage are excluded."
-rankStatus: unranked
+rankStatus: ranked
+rank: 1
 warrantySummary: "Broken knives are repaired or replaced without investigating how they broke. Registration and a receipt are not required. Rust, normal wear, cosmetic damage and lost hardware are excluded, and the customer pays postage both ways."
 warrantyLinkId: esee-warranty
 warrantyChecked: 2026-11-30

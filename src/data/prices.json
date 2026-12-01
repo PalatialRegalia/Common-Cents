@@ -352,6 +352,63 @@
           "note": "Fiber content 72% wool / 23% nylon / 5% elastic, medium cushion, made in USA. Same price as the Darn Tough 1466."
         }
       ]
+    },
+    "gerber-strongarm": {
+      "currency": "USD",
+      "variant": "StrongArm, Black, plain edge (30-001038N)",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.gerbergear.com/products/strongarm-black-plain-edge-30-001038n",
+        "linkId": "gerber-strongarm"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-12-01",
+          "amount": 87.99,
+          "available": true,
+          "method": "manufacturer store",
+          "note": "Full tang 420HC, made in USA, molded sheath with snap-in retention. Blade length and weight are published but were not captured in a form that was verified."
+        }
+      ]
+    },
+    "leatherman-wingman": {
+      "currency": "USD",
+      "variant": "Wingman multi-tool",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.leatherman.com/products/wingman",
+        "linkId": "leatherman-wingman"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-12-01",
+          "amount": 49.95,
+          "available": true,
+          "method": "manufacturer store",
+          "note": "Spring-action scissors, outside-accessible blade, pliers, screwdrivers and a package opener. No saw, which is the trade against the Victorinox Huntsman."
+        }
+      ]
+    },
+    "knipex-cobra-125": {
+      "currency": "USD",
+      "variant": "Cobra 5 in / 125 mm, plastic grip",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.kctool.com/products/knipex-5-cobra-pliers-plastic-grip",
+        "linkId": "knipex-cobra-125-dealer"
+      },
+      "lastChecked": "2026-12-01",
+      "observations": [
+        {
+          "on": "2026-12-01",
+          "amount": 34.27,
+          "available": true,
+          "method": "authorized dealer; KNIPEX publishes no US price",
+          "note": "The 125 mm Cobra costs $1.55 more than the 100 mm XS at the same dealer, and opens wider."
+        }
+      ]
     }
   }
 }

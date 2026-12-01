@@ -5,25 +5,30 @@ notFor: Pry bars, batoning, or anything where the tool will be leaned on. A fold
 axes: [simplicity, performance, value, reliability, warranty]
 axesWhy:
   - "Simplicity is measured in joints: every extra function is another spring and pivot that can bind."
-  - "Performance here means the blade and scissors do their small jobs well, not that the tool is strong."
+  - "Performance here means the tools that matter do their small jobs well, not that the whole thing is strong."
   - "Value is judged against how often the tool gets used, at a dated price."
   - "Reliability means it still opens after a year in a pocket full of grit."
   - "Warranty matters because the failure modes are repairable and the policies vary enormously."
 verdict:
   best: victorinox-huntsman
-  skipIf: "You need one strong blade rather than fifteen small functions, or you expect to pry with it."
-orderSentence: Ranked for pocket usefulness and long service, not for the largest number of tools. One product is sourced, so the order is a starting point rather than a verdict on the category.
-thinComparison: true
-lastReviewed: 2026-11-30
+  cheaper: leatherman-wingman
+  skipIf: "You need pliers more than you need a saw, or you want the smallest possible tool in a pocket."
+orderSentence: "Ranked for breadth in a pocket, not for pliers strength. The Leatherman wins the warranty comparison outright and still places second, because a good warranty does not add a saw."
+thinComparison: false
+lastReviewed: 2026-12-01
 ---
 
-## The trade this niche makes
+## A saw versus a pair of pliers
 
-A multi-tool wins by being present. The Huntsman lives in a pocket and does five small jobs adequately
-rather than one job well. That is the correct trade for this niche and the wrong trade for the camp-knife
-niche, which is why the two are kept apart.
+These two cost $52.00 and $49.95 and answer different halves of the same question. One fits a saw, scissors
+and drivers into 91 mm. The other fits real pliers, wire cutters and a one-hand blade into a slightly
+bigger frame and drops the saw.
 
-## What would change this page
+Neither choice is wrong, which is why the order is decided on the stated job — breadth in a pocket — rather
+than on which tool is more capable in isolation.
 
-A second sourced multi-tool with the same level of detail on steel, springs and warranty friction. Until
-then the page states one pick and does not invent a runner-up.
+## The warranty gap is the widest on the site
+
+One policy is 25 years with a named postage rule and exclusions that anticipate rust and lost tools. The
+other is a lifetime defects warranty that starts with a retailer or country representative. That is a five
+versus three, and it did not move the ranking.

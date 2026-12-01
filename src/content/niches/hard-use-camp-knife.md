@@ -11,24 +11,24 @@ axesWhy:
   - "Warranty is what happens after the one failure that matters, so the exclusions count more than the headline."
 verdict:
   best: esee-4
-  skipIf: "You want a knife you can fold and pocket, or you will not oil and dry a carbon blade after every wet trip."
-orderSentence: Ranked for hard field use, not for lowest price. Only one knife is sourced, so this is a shortlist of one rather than a comparison.
-thinComparison: true
-lastReviewed: 2026-11-30
+  cheaper: gerber-strongarm
+  skipIf: "You will not oil and dry a carbon blade after every wet trip, or you want the cheapest knife that will do the job."
+orderSentence: "Ranked for what happens when a blade breaks in the field, not for edge retention. Two knives are sourced: one buys a breakage warranty, the other buys stainless steel for $55 less."
+thinComparison: false
+lastReviewed: 2026-12-01
 ---
 
-The honest state of this page: one knife is properly sourced. The Buck 110 is a folding hunter with a
-different job, so it lives in its own niche rather than being forced into this one to make the table look
-fuller.
+## The two arguments in this niche
 
-## How this niche will rank
+One knife is 1095 carbon steel with a warranty that replaces broken blades without arguing about how they
+broke. The other is 420HC stainless at $55.51 less, made in the same country, with a defects-only
+guarantee. Everything else in this comparison follows from that split.
 
-The order will be set by field behaviour, not by specifications on a card. A knife that snaps when it is
-used as a wedge has failed the job, even if its steel is expensive. A knife that survives but needs a
-factory trip for a cosmetic problem has also failed the job, because the point is to keep working.
+Steel choice decides how you own the knife. Carbon steel takes a keener edge and rusts if you neglect it;
+stainless gives up a little sharpening response and forgives a wet pack. If you know which of those two
+people you are, the ranking is already decided.
 
 ## What would change this page
 
-A second fixed blade, sourced to the same standard — exact steel, hardness, stock thickness, handle
-material, sheath, warranty terms and claim friction — would turn this into a real comparison. Until that
-exists, the page stays a shortlist and says so.
+A third fixed blade with verified steel, hardness and a documented field-failure record. Two products is a
+comparison; three would make it a field.
