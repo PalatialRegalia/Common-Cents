@@ -3,6 +3,13 @@
   "updates": [
     {
       "date": "2026-12-02",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "edc-flashlight",
+      "summary": "Second light sourced: Fenix PD36R V2.0 at $99.95 with five years of free repair. It ranks second to the Malkoff because the niche is about a light that always turns on, and it has more parts that can stop it. Whether its driver is potted is not published."
+    },
+    {
+      "date": "2026-12-02",
       "kind": "note",
       "targetType": "niche",
       "targetId": "cast-iron-skillet",

@@ -11,11 +11,28 @@ axesWhy:
   - "Warranty needs reading closely here, because the written policy and the marketing disagree."
 verdict:
   best: malkoff-mdx2-m61
-  skipIf: "You want the brightest light for the money, or you need a warranty that covers the electronics in writing."
-orderSentence: Ranked for reliability and serviceability under hard use, not for output or headline warranty. One product is sourced.
-thinComparison: true
-lastReviewed: 2026-11-30
+  cheaper: fenix-pd36r
+  skipIf: "You want maximum output for the money, or you need a warranty that covers the electronics in writing."
+orderSentence: "Ranked for the first thirty seconds of a problem, not for lumens. The cheaper light wins on output and the expensive one wins on the parts that stop working."
+thinComparison: false
+lastReviewed: 2026-12-02
 ---
+
+## Two philosophies, one pocket
+
+One light is a mechanical switch, two levels and a potted driver, sold on the idea that nothing between the
+battery and the emitter can come loose. The other is a rechargeable light with modes, a side switch and a
+five-year free-repair term, sold on being brighter and cheaper.
+
+The order follows the job description at the top of this page. A light you need in the dark should fail as
+rarely as possible, and complexity is the enemy of that — which is why the pricier, dimmer light still ranks
+first.
+
+## What the cheaper light does not publish
+
+Whether its driver is potted. That is the single construction detail that decides whether a drop kills the
+electronics, and it is absent from the specification, so it is recorded as a gap rather than assumed either
+way.
 
 ## Read the warranty before the marketing
 

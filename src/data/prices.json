@@ -518,6 +518,25 @@
           "note": "Cooking surface 9.4 in, made in USA, lifetime warranty with no expiration. The manufacturer does not publish a pan weight."
         }
       ]
+    },
+    "fenix-pd36r": {
+      "currency": "USD",
+      "variant": "PD36R V2.0, rechargeable, 21700 cell",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.fenixlighting.com/products/fenix-pd36r-rechargeable-flashlight",
+        "linkId": "fenix-pd36r"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 99.95,
+          "available": true,
+          "method": "US distributor store",
+          "note": "Five years of free repair for problems arising in normal use, plus a defects guarantee. Output and runtime figures are the maker's and were not verified."
+        }
+      ]
     }
   }
 }
