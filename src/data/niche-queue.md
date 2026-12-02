@@ -41,7 +41,7 @@ that makes a directory feel empty.
 | Niche | Why here | Status | Verification needed |
 | --- | --- | --- | --- |
 | Chef's knife (8 in) | the single most-researched kitchen purchase; enormous candidate set | **done** | blade alloy is unpublished by both brands; weight unverified |
-| Cast iron skillet | the archetypal buy-once object; strong BIFL signal | queued | pan weight and cooking surface, seasoning claims, factory vs third-party made |
+| Cast iron skillet | the archetypal buy-once object; strong BIFL signal | **done** | Stargazer publishes no weight; Lodge publishes no warranty |
 | Work boots (resolable) | highest-value durable purchase in the list | queued | welt type, resole service and price, leather tannage |
 | Headlamp | high volume, high failure rates, battery standards | queued | lumen/runtime measurement source, IP rating, battery type |
 | Rain shell | high price, high disappointment rate | queued | hydrostatic head, membrane, DWR, repair service |

@@ -479,6 +479,45 @@
           "available": true
         }
       ]
+    },
+    "lodge-12-skillet": {
+      "currency": "USD",
+      "variant": "12 inch seasoned cast iron skillet with handle holder",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.lodgecastiron.com/products/12-inch-cast-iron-skillet-with-handle-holder",
+        "linkId": "lodge-12-skillet"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 34.9,
+          "available": true,
+          "method": "manufacturer store, sale price",
+          "note": "Sale price against a $42.95 regular price. Listed weight 7.69 lb; 12.56 in rim width, 2.68 in deep."
+        }
+      ]
+    },
+    "stargazer-12-skillet": {
+      "currency": "USD",
+      "variant": "12 inch cast iron skillet, seasoned",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.stargazercastiron.com/products/12-inch-cast-iron-skillet",
+        "variantMatch": "Seasoned",
+        "linkId": "stargazer-12-skillet"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 175,
+          "available": true,
+          "method": "manufacturer store",
+          "note": "Cooking surface 9.4 in, made in USA, lifetime warranty with no expiration. The manufacturer does not publish a pan weight."
+        }
+      ]
     }
   }
 }
