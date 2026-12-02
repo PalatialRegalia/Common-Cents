@@ -51,6 +51,7 @@
     { "id": "stargazer-warranty", "label": "lifetime warranty and returns", "url": "https://stargazercastiron.com/pages/warranty-returns", "affiliate": false, "retailer": "Stargazer (manufacturer)", "verified": true },
     { "id": "fenix-pd36r", "label": "PD36R V2.0 rechargeable flashlight", "url": "https://www.fenixlighting.com/products/fenix-pd36r-rechargeable-flashlight", "affiliate": false, "retailer": "Fenix Lighting (US distributor)", "verified": true },
     { "id": "fenix-warranty", "label": "warranty and repairs", "url": "https://www.fenixlighting.com/pages/warranty-repairs", "affiliate": false, "retailer": "Fenix Lighting (US distributor)", "verified": true },
+    { "id": "mystery-ranch-2dap", "label": "2 Day Assault pack", "url": "https://www.mysteryranch.com/2-day-assault-pack", "affiliate": false, "retailer": "Mystery Ranch (manufacturer)", "verified": true },
     { "id": "aff-rei-nalgene-32oz", "label": "Check price at REI", "url": "https://www.rei.com/search?q=nalgene%2032oz%20wide%20mouth&aff_id=REPLACE_ME", "affiliate": true, "retailer": "REI", "verified": false },
     { "id": "aff-rei-stanley-1qt", "label": "Check price at REI", "url": "https://www.rei.com/search?q=stanley%20classic%20legendary%201%20qt&aff_id=REPLACE_ME", "affiliate": true, "retailer": "REI", "verified": false },
     { "id": "aff-rei-darntough-1466", "label": "Check price at REI", "url": "https://www.rei.com/search?q=darn%20tough%20hiker%20micro%20crew%20cushion&aff_id=REPLACE_ME", "affiliate": true, "retailer": "REI", "verified": false },

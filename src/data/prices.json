@@ -537,6 +537,25 @@
           "note": "Five years of free repair for problems arising in normal use, plus a defects guarantee. Output and runtime figures are the maker's and were not verified."
         }
       ]
+    },
+    "mystery-ranch-2dap": {
+      "currency": "USD",
+      "variant": "2 Day Assault, Black, S/M",
+      "target": {
+        "adapter": "manual",
+        "url": "https://www.mysteryranch.com/2-day-assault-pack",
+        "linkId": "mystery-ranch-2dap"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 249,
+          "available": true,
+          "method": "manufacturer page, price read from product data",
+          "note": "All eight colour and size combinations list at $249.00. Storefront blocks automated checks, so this is a manual reading recorded with its date."
+        }
+      ]
     }
   }
 }

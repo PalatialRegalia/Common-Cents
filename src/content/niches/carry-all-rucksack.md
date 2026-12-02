@@ -11,11 +11,27 @@ axesWhy:
   - "Value is the hardest axis here, because the price is high and only years justify it."
 verdict:
   best: goruck-gr1
-  skipIf: "You want a light pack, an organised pack, or you cannot justify $395 for a 21 litre bag."
-orderSentence: Ranked for a long service life under abuse with repair backing, not for features or lightness. One product is sourced.
-thinComparison: true
-lastReviewed: 2026-11-30
+  cheaper: mystery-ranch-2dap
+  skipIf: "You want a light pack, an organised pack, or the cheapest bag that survives abuse — the cheaper option here wins on price and loses on paperwork."
+orderSentence: "Ranked on what happens when a zipper fails in year four, not on fabric weight. The cheaper pack has the lighter 500D build and no published warranty; the dearer one publishes a guarantee that covers wear."
+thinComparison: false
+lastReviewed: 2026-12-02
 ---
+
+## Two overbuilt packs, one documented promise
+
+Both packs are made of fabric that will not be the failure point, and both cost real money. The difference
+is what each maker promises after the sale: one publishes a guarantee that covers being worn out through
+use, and the other publishes nothing this review could find.
+
+The cheaper pack is not worse. It is $146 less and carries a more elaborate suspension. But a niche whose
+fifth axis is warranty cannot rank an unknown above a documented promise, so the order follows the evidence
+rather than the price.
+
+## The failure both packs share
+
+Zippers. Owner reports for the more expensive pack cluster on the zipper track rather than the fabric, and
+that is precisely why the warranty question decides this niche rather than the denier number.
 
 ## Where this pack is weak
 
