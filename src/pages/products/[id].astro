@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import PriceBlock from '../../components/PriceBlock.astro';
 import Outbound from '../../components/Outbound.astro';
 import { loadSite } from '../../lib/integrity';
-import { getLink, formatDate, axisLabel, scoreWord } from '../../lib/site';
+import { getLink, formatDate, axisLabel, scoreWord, prices } from '../../lib/site';
 
 export async function getStaticPaths() {
   const { products, niches, brands } = await loadSite();
@@ -25,6 +25,14 @@ const axes = niche.data.axes;
 const warrantyLink = getLink(d.warrantyLinkId);
 const rankText =
   d.rankStatus === 'ranked' ? `Ranked #${d.rank} of ${niche.data.title.toLowerCase()}` : 'Listed as an unranked reference';
+
+// Every product must offer a way to check the price, even when no affiliate
+// programme exists: fall back to the source the price was read from.
+const priceSourceId = prices[d.priceId]?.target?.linkId;
+const buyLinks = [
+  ...d.affiliateLinkIds,
+  ...(priceSourceId && !d.affiliateLinkIds.includes(priceSourceId) ? [priceSourceId] : []),
+];
 ---
 
 <Base title={`${d.model}${d.variant ? ` — ${d.variant}` : ''}`}>
@@ -53,7 +61,7 @@ const rankText =
   </div>
 
   <h2>Price</h2>
-  <PriceBlock priceId={d.priceId} links={d.affiliateLinkIds} />
+  <PriceBlock priceId={d.priceId} links={buyLinks} />
   <p class="muted">
     <a href={`/niches/${niche.id}/`}>Compare against the rest of this niche</a>
   </p>

@@ -59,6 +59,10 @@ over `http://`, which is what `dev` and `preview` do.
 
 ## Adding a niche
 
+`src/data/niche-queue.md` holds the plan of record: which niches come next, in what order, and why.
+Reorder it freely — nothing reads it at build time. The rule that keeps the site from filling up with
+single-product pages: each cycle adds one new niche **and** lifts one thin niche to two products.
+
 1. Create `src/content/niches/<slug>.md`. Pick exactly five axes from the nine allowed, and write one
    sentence per axis explaining why it matters for that job.
 2. Set `verdict.best` to a product id, or omit it. A pick is only rendered if that product is ranked.
