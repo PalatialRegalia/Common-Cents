@@ -136,7 +136,41 @@ for (const u of updates) {
   if (!known) errors.push(`updates.json: target "${u.targetId}" (${u.targetType}) does not exist`);
 }
 
-/* ---------- 5. optional cross-reference mode ---------- */
+/* ---------- 5. every niche carries a construction drawing ---------- */
+
+// The plates are keyed by niche id, so a missing or misnamed file is a page that
+// silently renders no drawing. The site's rule is one plate per niche; this is
+// where that rule is enforced instead of remembered.
+let figureFiles = [];
+try {
+  figureFiles = readdirSync(join(ROOT, 'src/figures'))
+    .filter((f) => f.endsWith('.astro'))
+    .map((f) => f.replace(/\.astro$/, ''));
+} catch {
+  errors.push('src/figures/ is missing — every niche needs a construction plate');
+}
+
+const figureSlugs = new Set(figureFiles);
+for (const niche of nicheIds) {
+  if (!figureSlugs.has(niche)) {
+    errors.push(`src/figures/${niche}.astro: missing — every niche carries a construction plate`);
+  }
+}
+for (const figure of figureFiles) {
+  if (!nicheIds.has(figure)) {
+    errors.push(`src/figures/${figure}.astro: no niche has this id (plates are keyed by niche id)`);
+    continue;
+  }
+  const text = readFileSync(join(ROOT, 'src/figures', `${figure}.astro`), 'utf8');
+  const labelled = (text.match(/^\s*label:/gm) ?? []).length;
+  if (labelled < 5) {
+    errors.push(
+      `src/figures/${figure}.astro: ${labelled} labelled parts — a plate with fewer than five is not a construction drawing`
+    );
+  }
+}
+
+/* ---------- 6. optional cross-reference mode ---------- */
 
 if (LINKS_MODE) {
   for (const file of mdFiles) {

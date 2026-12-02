@@ -1,0 +1,121 @@
+---
+import Blueprint from '../components/Blueprint.astro';
+
+const parts = [
+  {
+    label: 'Objective lens',
+    note: 'the big front glass; its coating and figure are what the money buys, and it is the surface most often scratched',
+    x: 80,
+    y: 120,
+    to: [110, 180] as [number, number],
+  },
+  {
+    label: 'Roof prism',
+    note: 'two prisms folding the image, cut open here; the prism, not the lens, is what makes a barrel slim',
+    x: 196,
+    y: 120,
+    to: [196, 198] as [number, number],
+  },
+  {
+    label: 'Focusing lens',
+    note: 'the element that moves when you turn the wheel; the mechanism that carries it is a wear point',
+    x: 300,
+    y: 120,
+    to: [312, 196] as [number, number],
+  },
+  {
+    label: 'Eyepiece',
+    note: 'the rear glass you look through; eye relief is set here, which is why glasses wearers care about it',
+    x: 382,
+    y: 120,
+    to: [382, 196] as [number, number],
+  },
+  {
+    label: 'Eyecup',
+    note: 'rubber or twist-up; the part that hits the face and the part that tears first',
+    x: 444,
+    y: 120,
+    to: [424, 196] as [number, number],
+  },
+  {
+    label: 'Hinge and bridge',
+    note: 'the joint the two barrels pivot on to set the eye width; a hinge that loosens turns a binocular into two monoculars',
+    x: 200,
+    y: 336,
+    to: [200, 286] as [number, number],
+  },
+  {
+    label: 'Focus wheel',
+    note: 'one central wheel moving both focusing lenses; the only control a hunter works with gloves on',
+    x: 320,
+    y: 348,
+    to: [320, 288] as [number, number],
+  },
+  {
+    label: 'Dioptre ring',
+    note: 'the adjustable eyepiece that corrects a difference between your eyes; it must hold its setting',
+    x: 430,
+    y: 330,
+    to: [360, 240] as [number, number],
+  },
+  {
+    label: 'Rubber armour',
+    note: 'the outer skin, shown dashed around the barrel; it absorbs knocks and hides the chassis it covers',
+    x: 118,
+    y: 322,
+    to: [100, 258] as [number, number],
+  },
+  {
+    label: 'Tripod socket',
+    note: 'the threaded bush under the bridge; the part that makes glass shareable on a rest',
+    x: 268,
+    y: 350,
+    to: [268, 300] as [number, number],
+  },
+];
+---
+
+<Blueprint
+  title="10x42 roof-prism binocular, cutaway"
+  view="Half section through one barrel · eyepiece end to the right"
+  parts={parts}
+  scope="Generic roof-prism construction, not a drawing of the binocular on this page. Optical figures — magnification, objective size, field of view — are quoted from the maker, never measured off this plate."
+>
+  <!-- barrel outline -->
+  <path class="bp-line" d="M96 172 L320 186 L366 194 L366 246 L320 254 L96 272 Z" />
+
+  <!-- objective lens and its cell -->
+  <path class="bp-edge" d="M96 172 C110 190 110 254 96 272" />
+  <path class="bp-edge" d="M106 178 C118 194 118 250 106 266" />
+
+  <!-- roof prisms, shown as two blocks with their reflecting faces -->
+  <path class="bp-solid" d="M156 198 L232 202 L232 250 L156 250 Z" />
+  <path class="bp-edge" d="M156 250 L232 202 M156 198 L232 246" />
+  <path class="bp-solid" d="M244 204 L296 208 L296 246 L244 246 Z" />
+  <path class="bp-edge" d="M244 246 L280 208" />
+
+  <!-- focusing lens -->
+  <ellipse class="bp-solid" cx="312" cy="224" rx="6" ry="22" />
+
+  <!-- eyepiece and eyecup -->
+  <rect class="bp-solid" x="366" y="198" width="32" height="44" rx="3" />
+  <ellipse class="bp-edge" cx="398" cy="220" rx="5" ry="20" />
+  <rect class="bp-solid" x="398" y="194" width="28" height="52" rx="8" />
+
+  <!-- dioptre ring, ribbed -->
+  <path class="bp-edge" d="M354 196 L354 244 M360 196 L360 244" />
+
+  <!-- hinge and bridge under the barrel -->
+  <rect class="bp-solid" x="150" y="262" width="280" height="24" rx="10" />
+
+  <!-- focus wheel on the bridge -->
+  <rect class="bp-solid" x="296" y="264" width="48" height="22" rx="4" />
+  <path class="bp-edge" d="M308 266 L308 284 M320 266 L320 284 M332 266 L332 284" />
+
+  <!-- tripod socket -->
+  <rect class="bp-solid" x="250" y="286" width="40" height="14" rx="3" />
+  <path class="bp-edge" d="M256 288 L256 298 M284 288 L284 298" />
+
+  <!-- armour, dashed around the barrel -->
+  <path class="bp-hidden" d="M86 164 L322 178 L376 188 L376 252 L322 262 L86 280" />
+</Blueprint>

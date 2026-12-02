@@ -1,0 +1,89 @@
+---
+import Blueprint from '../components/Blueprint.astro';
+
+const parts = [
+  {
+    label: 'Jaw tips',
+    note: 'the part that reaches into a nut; the drawn gap is the shape of the opening, not a capacity figure',
+    x: 56,
+    y: 118,
+    to: [124, 152] as [number, number],
+  },
+  {
+    label: 'Self-locking teeth',
+    note: 'angled so the grip tightens as the handles close; that is the difference between these and a plain wrench',
+    x: 258,
+    y: 128,
+    to: [250, 186] as [number, number],
+  },
+  {
+    label: 'Box joint',
+    note: 'the rectangular joint two forged halves run through; play here is what a worn-out pair feels like',
+    x: 470,
+    y: 172,
+    to: [414, 194] as [number, number],
+  },
+  {
+    label: 'Push-button adjuster',
+    note: 'lifted out here with its spring: press to slide the jaw, release and the setting locks',
+    x: 300,
+    y: 330,
+    to: [386, 300] as [number, number],
+  },
+  {
+    label: 'Adjustment steps',
+    note: 'the serrated channel inside the joint; the number of positions is a published figure, the wear is not',
+    x: 500,
+    y: 336,
+    to: [424, 236] as [number, number],
+  },
+  {
+    label: 'Gripping face',
+    note: 'a second set of teeth in the jaw channel, for pipe and round stock',
+    x: 150,
+    y: 336,
+    to: [150, 252] as [number, number],
+  },
+  {
+    label: 'Forged handles',
+    note: 'one forging per half, no pivot but the box joint; the coating is cosmetic and the teeth are hardened',
+    x: 620,
+    y: 92,
+    to: [624, 158] as [number, number],
+  },
+];
+---
+
+<Blueprint
+  title="Water-pump pliers, jaws open"
+  view="Side elevation · push-button adjuster exploded"
+  parts={parts}
+  scope="Generic water-pump plier construction, not a measured drawing of either Knipex tool on this page. Jaw capacity and adjustment positions are printed only where the maker publishes them."
+>
+  <!-- one forged half: upper jaw, lower handle -->
+  <path class="bp-solid" d="M120 150 L300 168 L392 196 L700 300 L700 318 L404 214 L300 196 L130 168 Z" />
+
+  <!-- second forged half: lower jaw, upper handle -->
+  <path class="bp-solid" d="M120 262 L300 252 L392 208 L700 150 L700 168 L404 200 L300 236 L130 254 Z" />
+
+  <!-- self-locking teeth on the upper jaw -->
+  <path
+    class="bp-edge"
+    d="M136 170 L144 178 L152 171 L160 179 L168 172 L176 180 L184 173 L192 181 L200 174 L208 182 L216 175 L224 183 L232 176 L240 184 L248 177 L256 185 L264 178 L272 186 L280 179 L288 187 L296 180"
+  />
+
+  <!-- gripping face on the lower jaw -->
+  <path
+    class="bp-edge"
+    d="M136 250 L144 242 L152 249 L160 241 L168 248 L176 240 L184 247 L192 239 L200 246 L208 238 L216 245 L224 237 L232 244 L240 236 L248 243 L256 235 L264 242 L272 234 L280 241 L288 233 L296 240"
+  />
+
+  <!-- box joint -->
+  <rect class="bp-line" x="372" y="188" width="46" height="34" rx="4" />
+  <path class="bp-edge" d="M380 196 L380 214 M388 196 L388 214 M396 196 L396 214 M404 196 L404 214 M412 196 L412 214" />
+
+  <!-- push-button adjuster, pulled out of the joint with its spring -->
+  <circle class="bp-solid" cx="388" cy="292" r="11" />
+  <path class="bp-edge" d="M388 281 L388 268 M380 268 L396 268 M382 262 L394 262" />
+  <line class="bp-hidden" x1="388" y1="281" x2="388" y2="270" />
+</Blueprint>

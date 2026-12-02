@@ -1,0 +1,105 @@
+---
+import Blueprint from '../components/Blueprint.astro';
+
+const parts = [
+  {
+    label: 'Backpanel foam',
+    note: 'a sheet of foam against the back; it is what the load presses into, and it is the first thing to flatten',
+    x: 630,
+    y: 150,
+    to: [630, 196] as [number, number],
+  },
+  {
+    label: 'Shoulder strap',
+    note: 'webbing over foam, with the same anchor problem as any pack: the bar-tack carries the weight',
+    x: 200,
+    y: 118,
+    to: [212, 196] as [number, number],
+  },
+  {
+    label: 'Sternum strap',
+    note: 'a thin band across the chest; it stops the straps separating on a long descent',
+    x: 252,
+    y: 246,
+    to: [236, 250] as [number, number],
+  },
+  {
+    label: 'Mesh side pocket',
+    note: 'elastic mesh, and the least durable fabric on the pack; a bottle dropped in hard is what splits it',
+    x: 240,
+    y: 334,
+    to: [288, 292] as [number, number],
+  },
+  {
+    label: 'Front pocket',
+    note: 'the stretch face panel: useful, and one more seam and zip on a bag meant to be light',
+    x: 400,
+    y: 396,
+    to: [400, 332] as [number, number],
+  },
+  {
+    label: 'Main zip',
+    note: 'the single closure the gear of the day depends on; a coil zip over a soft edge rather than a rigid one',
+    x: 450,
+    y: 118,
+    to: [450, 168] as [number, number],
+  },
+  {
+    label: 'Haul loop',
+    note: 'one webbing loop at the top, the part that gets used every time the pack leaves the ground',
+    x: 330,
+    y: 106,
+    to: [388, 158] as [number, number],
+  },
+  {
+    label: 'Body fabric',
+    note: 'the panel in section; a lightweight denier is a deliberate trade, not an oversight',
+    x: 542,
+    y: 300,
+    to: [508, 300] as [number, number],
+  },
+];
+---
+
+<Blueprint
+  title="Daypack, backpanel exploded"
+  view="Front elevation · backpanel and shoulder straps separated"
+  parts={parts}
+  scope="Generic frameless daypack construction, not a drawing of the pack on this page. Fabric denier and weight are printed from the maker's specification only, never inferred from this plate."
+>
+  <!-- body -->
+  <path
+    class="bp-line"
+    d="M300 158 L500 158 C520 158 524 180 522 220 L520 340 L280 340 L282 220 C280 180 284 158 300 158 Z"
+  />
+
+  <!-- front pocket, with its own zip -->
+  <path class="bp-tone" d="M300 296 L500 296 L520 340 L280 340 Z" />
+  <path class="bp-edge" d="M300 296 L500 296" />
+
+  <!-- side mesh pocket -->
+  <rect class="bp-edge" x="282" y="250" width="18" height="84" rx="8" />
+  <path class="bp-edge" d="M286 260 L296 260 M286 272 L296 272 M286 284 L296 284 M286 296 L296 296 M286 308 L296 308 M286 320 L296 320" />
+
+  <!-- main zip -->
+  <path
+    class="bp-edge"
+    d="M312 164 L318 172 M322 164 L328 172 M332 164 L338 172 M342 164 L348 172 M352 164 L358 172 M362 164 L368 172 M372 164 L378 172 M382 164 L388 172 M392 164 L398 172 M402 164 L408 172 M412 164 L418 172 M422 164 L428 172 M432 164 L438 172 M442 164 L448 172 M452 164 L458 172 M462 164 L468 172 M472 164 L478 172 M482 164 L488 172"
+  />
+  <rect class="bp-tone" x="440" y="160" width="18" height="14" rx="2" />
+
+  <!-- haul loop -->
+  <path class="bp-line" d="M372 158 C372 136 404 136 404 158" />
+
+  <!-- backpanel, lifted off the back -->
+  <rect class="bp-solid" x="560" y="190" width="140" height="150" rx="14" />
+  <rect class="bp-edge" x="578" y="208" width="104" height="42" rx="10" />
+  <rect class="bp-edge" x="578" y="262" width="104" height="42" rx="10" />
+  <line class="bp-hidden" x1="560" y1="200" x2="522" y2="196" />
+  <line class="bp-hidden" x1="560" y1="330" x2="520" y2="326" />
+
+  <!-- shoulder straps, separated from the body -->
+  <path class="bp-solid" d="M150 170 C190 180 198 240 186 300 L208 306 C224 240 214 178 168 158 Z" />
+  <path class="bp-solid" d="M212 160 C252 172 262 236 250 302 L272 306 C288 236 272 170 230 148 Z" />
+  <path class="bp-tone" d="M186 244 L280 250 L280 262 L186 256 Z" />
+</Blueprint>

@@ -1,0 +1,129 @@
+---
+import Blueprint from '../components/Blueprint.astro';
+
+const parts = [
+  {
+    label: 'Scale',
+    note: 'the outer slab, and the only part you see; it holds the toothpick and the tweezers in slots',
+    x: 700,
+    y: 62,
+    to: [618, 72] as [number, number],
+  },
+  {
+    label: 'Toothpick',
+    note: 'a friction-fit plastic strip: no spring, no pin, and it falls out when the scale is worn',
+    x: 400,
+    y: 32,
+    to: [440, 44] as [number, number],
+  },
+  {
+    label: 'Tweezers',
+    note: 'the second slot part; both are the first things lost, which is why replacement sets are sold',
+    x: 570,
+    y: 26,
+    to: [536, 44] as [number, number],
+  },
+  {
+    label: 'Main blade',
+    note: 'one layer, one pivot: the simplest tool in the stack and the one that gets used most',
+    x: 600,
+    y: 96,
+    to: [560, 118] as [number, number],
+  },
+  {
+    label: 'Wood saw',
+    note: 'a separate layer with its own spring; on a pocket tool it cuts small wood, not firewood',
+    x: 600,
+    y: 148,
+    to: [560, 158] as [number, number],
+  },
+  {
+    label: 'Scissors',
+    note: 'two blades, a bow spring and a pivot of their own; the most moving parts in the stack',
+    x: 360,
+    y: 248,
+    to: [360, 220] as [number, number],
+  },
+  {
+    label: 'Backspring',
+    note: 'one leaf spring per layer, inside the frame; the tension that keeps a tool open or shut',
+    x: 600,
+    y: 252,
+    to: [560, 242] as [number, number],
+  },
+  {
+    label: 'Can opener and screwdriver',
+    note: 'the opener layer: a hook, a lever and a 3 mm driver, stacked to share one spring',
+    x: 360,
+    y: 322,
+    to: [348, 288] as [number, number],
+  },
+  {
+    label: 'Pivot bushing',
+    note: 'every layer pivots on the same two rivets; grit here is what makes a tool stiff, not the blades',
+    x: 106,
+    y: 300,
+    to: [166, 277] as [number, number],
+  },
+  {
+    label: 'Key ring',
+    note: 'the lug is a hole through the scale, so it cannot pull out the way a screwed-on clip can',
+    x: 86,
+    y: 322,
+    to: [136, 319] as [number, number],
+  },
+];
+---
+
+<Blueprint
+  title="Pocket multitool knife, layer stack"
+  view="Side elevation · layers separated on the pivot axis"
+  parts={parts}
+  scope="The layer order, not a count: which tools a model carries, and in what order, differs between models in the same family. Nothing here is measured."
+>
+  <!-- the two rivets the whole stack pivots on -->
+  <line class="bp-centre" x1="170" y1="52" x2="170" y2="342" />
+  <line class="bp-centre" x1="600" y1="52" x2="600" y2="342" />
+
+  <!-- top scale, with the two slot parts lifted out of it -->
+  <rect class="bp-solid" x="150" y="62" width="470" height="22" rx="6" />
+  <rect class="bp-edge" x="424" y="68" width="76" height="10" rx="5" />
+  <rect class="bp-edge" x="512" y="68" width="44" height="10" rx="5" />
+  <rect class="bp-tone" x="420" y="38" width="80" height="9" rx="4" />
+  <rect class="bp-solid" x="520" y="38" width="36" height="9" rx="4" />
+  <line class="bp-hidden" x1="460" y1="47" x2="460" y2="68" />
+  <line class="bp-hidden" x1="538" y1="47" x2="538" y2="68" />
+
+  <!-- blade layer -->
+  <path class="bp-solid" d="M190 122 L540 110 C572 108 592 114 598 120 C592 126 572 130 540 132 L190 130 Z" />
+  <circle class="bp-edge" cx="170" cy="120" r="6" />
+
+  <!-- saw layer -->
+  <path class="bp-solid" d="M190 152 L580 152 L580 166 L190 166 Z" />
+  <path
+    class="bp-edge"
+    d="M196 166 L204 174 L212 166 L220 174 L228 166 L236 174 L244 166 L252 174 L260 166 L268 174 L276 166 L284 174 L292 166 L300 174 L308 166 L316 174 L324 166 L332 174 L340 166 L348 174 L356 166 L364 174 L372 166 L380 174 L388 166 L396 174 L404 166 L412 174 L420 166 L428 174 L436 166 L444 174 L452 166 L460 174 L468 166 L476 174 L484 166 L492 174 L500 166 L508 174 L516 166 L524 174 L532 166 L540 174 L548 166 L556 174 L564 166 L572 174 L580 166"
+  />
+  <circle class="bp-edge" cx="170" cy="164" r="6" />
+
+  <!-- scissors layer -->
+  <path class="bp-solid" d="M180 198 L330 194 L336 200 L330 206 L180 208 Z" />
+  <path class="bp-solid" d="M180 212 L330 216 L336 210 L330 204 L180 204 Z" />
+  <ellipse class="bp-solid" cx="368" cy="198" rx="34" ry="10" />
+  <ellipse class="bp-solid" cx="368" cy="216" rx="34" ry="10" />
+  <circle class="bp-edge" cx="170" cy="206" r="6" />
+
+  <!-- backspring -->
+  <path class="bp-solid" d="M176 246 L232 246 L240 238 L298 238 L306 246 L470 246 L478 238 L536 238 L544 246 L600 246 L600 252 L176 252 Z" />
+  <circle class="bp-edge" cx="170" cy="244" r="6" />
+
+  <!-- opener layer -->
+  <path class="bp-solid" d="M190 270 L372 270 L384 280 L372 290 L190 290 Z" />
+  <path class="bp-edge" d="M206 278 C214 272 226 272 232 280 C226 286 214 286 206 282 Z" />
+  <circle class="bp-edge" cx="170" cy="278" r="6" />
+
+  <!-- bottom scale -->
+  <rect class="bp-solid" x="150" y="308" width="470" height="22" rx="6" />
+  <circle class="bp-edge" cx="170" cy="319" r="6" />
+  <circle class="bp-solid" cx="136" cy="319" r="9" />
+</Blueprint>

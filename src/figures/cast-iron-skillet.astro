@@ -1,0 +1,93 @@
+---
+import Blueprint from '../components/Blueprint.astro';
+
+const parts = [
+  {
+    label: 'Seasoning layer',
+    note: 'polymerised oil, lifted off the pan here to show where it sits; it is the non-stick surface and it is renewable',
+    x: 330,
+    y: 178,
+    to: [330, 213] as [number, number],
+  },
+  {
+    label: 'Cooking surface',
+    note: 'the machined face the food touches; it is re-flattened by sanding, not ruined by a metal spatula',
+    x: 470,
+    y: 232,
+    to: [470, 250] as [number, number],
+  },
+  {
+    label: 'Sidewall',
+    note: 'sloped so a spatula reaches the corner; the wall is the same iron as the base, not a separate part',
+    x: 620,
+    y: 178,
+    to: [556, 216] as [number, number],
+  },
+  {
+    label: 'Rim',
+    note: 'the top edge, and the widest point you measure to; a chipped rim is cosmetic, a cracked wall is not',
+    x: 590,
+    y: 132,
+    to: [552, 172] as [number, number],
+  },
+  {
+    label: 'Base',
+    note: 'one face of the same casting; warp shows here first, as a rock on a flat hob',
+    x: 470,
+    y: 306,
+    to: [470, 266] as [number, number],
+  },
+  {
+    label: 'One-piece casting',
+    note: 'cut through here: solid iron, no coating, no joints and no layer to delaminate',
+    x: 250,
+    y: 306,
+    to: [250, 262] as [number, number],
+  },
+  {
+    label: 'Main handle',
+    note: 'cast with the pan and therefore the second heaviest part of it; a handle holder is the usual accessory',
+    x: 660,
+    y: 292,
+    to: [650, 232] as [number, number],
+  },
+  {
+    label: 'Handle eye',
+    note: 'the hole that a holder hooks through; integral, so it cannot come loose',
+    x: 716,
+    y: 292,
+    to: [686, 222] as [number, number],
+  },
+];
+---
+
+<Blueprint
+  title="12-inch cast iron skillet, section"
+  view="Section through the pan · seasoning exploded above the cooking surface"
+  parts={parts}
+  scope="A section, not a photograph: the iron thickness and handle length are drawn to read clearly, not to measure. No dimension on this plate belongs to a product on this page."
+>
+  <!-- the pan, cut through: the hatched iron is one continuous casting -->
+  <path class="bp-hatch" d="M200 170 L216 170 L216 250 L544 250 L544 170 L560 170 L560 266 L200 266 Z" />
+
+  <!-- seasoning, lifted off the cooking surface -->
+  <rect class="bp-tone" x="216" y="210" width="328" height="7" rx="2" />
+  <line class="bp-hidden" x1="300" y1="250" x2="300" y2="218" />
+  <line class="bp-hidden" x1="460" y1="250" x2="460" y2="218" />
+
+  <!-- handle and handle eye -->
+  <path class="bp-solid" d="M560 196 L700 208 L700 226 L560 240 Z" />
+  <ellipse class="bp-edge" cx="676" cy="217" rx="12" ry="6" />
+
+  <!-- depth: rim to cooking surface, the published figure that is not a guess -->
+  <line class="bp-dim" x1="200" y1="170" x2="150" y2="170" />
+  <line class="bp-dim" x1="216" y1="250" x2="150" y2="250" />
+  <line class="bp-dim" x1="150" y1="170" x2="150" y2="250" marker-start="url(#bp-arrow)" marker-end="url(#bp-arrow)" />
+  <text class="bp-note" x="146" y="214" text-anchor="end">depth</text>
+
+  <!-- pan diameter -->
+  <line class="bp-dim" x1="200" y1="266" x2="200" y2="348" />
+  <line class="bp-dim" x1="560" y1="266" x2="560" y2="348" />
+  <line class="bp-dim" x1="200" y1="344" x2="560" y2="344" marker-start="url(#bp-arrow)" marker-end="url(#bp-arrow)" />
+  <text class="bp-note" x="380" y="338" text-anchor="middle">12 in · 30 cm nominal</text>
+</Blueprint>

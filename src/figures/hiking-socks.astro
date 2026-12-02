@@ -1,0 +1,106 @@
+---
+import Blueprint from '../components/Blueprint.astro';
+
+const parts = [
+  {
+    label: 'Cuff',
+    note: 'ribbed so it grips the calf; a stretched cuff is why a sock slides down inside a boot',
+    x: 250,
+    y: 52,
+    to: [302, 68] as [number, number],
+  },
+  {
+    label: 'Leg',
+    note: 'plain knit over the calf; this is the section that decides whether the sock bunches under a lace',
+    x: 238,
+    y: 150,
+    to: [300, 150] as [number, number],
+  },
+  {
+    label: 'Heel pocket',
+    note: 'knitted in a different shape to wrap the heel; a pocket that sits wrong is a blister on day one',
+    x: 232,
+    y: 322,
+    to: [300, 316] as [number, number],
+  },
+  {
+    label: 'Cushioning',
+    note: 'terry loops under the sole and ball; the pile that compresses long before the yarn wears through',
+    x: 452,
+    y: 372,
+    to: [460, 318] as [number, number],
+  },
+  {
+    label: 'Arch band',
+    note: 'an elastic band knitted across the instep to stop the sock rotating around the foot',
+    x: 520,
+    y: 238,
+    to: [412, 286] as [number, number],
+  },
+  {
+    label: 'Toe seam',
+    note: 'flat or hand-linked, not a ridge; the seam is where a rough closure rubs',
+    x: 660,
+    y: 250,
+    to: [592, 300] as [number, number],
+  },
+  {
+    label: 'Sole',
+    note: 'the whole underside wears at the heel and the ball, which is why a lifetime guarantee on knitwear is a claim about the process, not the yarn',
+    x: 520,
+    y: 384,
+    to: [520, 326] as [number, number],
+  },
+  {
+    label: 'Knit detail',
+    note: 'magnified: two yarns looped, not woven; the wool content printed on the package is a blend percentage, not a durability figure',
+    x: 108,
+    y: 214,
+    to: [158, 176] as [number, number],
+  },
+];
+---
+
+<Blueprint
+  title="Cushioned hiking sock, side view"
+  view="Side elevation · knit magnified in detail"
+  parts={parts}
+  scope="Generic cushioned crew sock construction, not a drawing of either sock on this page. No stitch count, yarn weight or blend appears on this plate; those figures come from the maker or are not published at all."
+>
+  <!-- sock outline -->
+  <path
+    class="bp-line"
+    d="M300 60 L380 60 L380 236 C424 256 496 272 566 280 L600 286 L610 302 L584 316 L330 330 C296 332 272 308 278 274 C284 240 292 150 300 60 Z"
+  />
+
+  <!-- cuff ribbing -->
+  <path
+    class="bp-edge"
+    d="M310 64 L310 92 M320 64 L320 92 M330 64 L330 92 M340 64 L340 92 M350 64 L350 92 M360 64 L360 92 M370 64 L370 92"
+  />
+
+  <!-- heel pocket -->
+  <path class="bp-edge" d="M300 266 C320 292 328 314 332 330" />
+  <path class="bp-edge" d="M286 258 C308 288 318 312 320 330" />
+
+  <!-- cushioned sole: terry loops -->
+  <path
+    class="bp-edge"
+    d="M356 324 C362 312 374 312 380 324 M392 322 C398 310 410 310 416 322 M428 320 C434 308 446 308 452 320 M464 318 C470 306 482 306 488 318 M500 316 C506 304 518 304 524 316 M536 314 C542 302 554 302 560 312"
+  />
+
+  <!-- arch band -->
+  <path class="bp-tone" d="M398 268 C406 290 406 308 400 326 L418 328 C424 308 424 290 416 268 Z" />
+
+  <!-- toe seam -->
+  <path class="bp-edge" d="M578 288 L598 300" />
+
+  <!-- knit, magnified -->
+  <rect class="bp-edge" x="60" y="64" width="140" height="118" rx="4" />
+  <path
+    class="bp-edge"
+    d="M74 92 C82 82 92 82 100 92 M100 92 C108 82 118 82 126 92 M126 92 C134 82 144 82 152 92 M152 92 C160 82 170 82 178 92 M74 116 C82 106 92 106 100 116 M100 116 C108 106 118 106 126 116 M126 116 C134 106 144 106 152 116 M152 116 C160 106 170 106 178 116 M74 140 C82 130 92 130 100 140 M100 140 C108 130 118 130 126 140 M126 140 C134 130 144 130 152 140 M152 140 C160 130 170 130 178 140"
+  />
+  <text class="bp-note" x="130" y="170" text-anchor="middle">knit, magnified</text>
+  <line class="bp-hidden" x1="318" y1="326" x2="200" y2="150" />
+</Blueprint>

@@ -1,0 +1,91 @@
+---
+import Blueprint from '../components/Blueprint.astro';
+
+const parts = [
+  {
+    label: 'Cup lid',
+    note: 'on some bottles this is the stopper, on others a separate cup; either way it is not covered by the warranty on the vessel',
+    x: 560,
+    y: 108,
+    to: [480, 116] as [number, number],
+  },
+  {
+    label: 'Spout gasket',
+    note: 'the seal on the pour path; one of the two places a bottle that is not hot anymore is leaking',
+    x: 560,
+    y: 148,
+    to: [402, 142] as [number, number],
+  },
+  {
+    label: 'Stopper body',
+    note: 'insulated or hollow, and the part with the most parts in it; simplicity here is measured in seals',
+    x: 560,
+    y: 190,
+    to: [440, 178] as [number, number],
+  },
+  {
+    label: 'Rim gasket',
+    note: 'the seal against the mouth; this is the joint the heat retention number depends on as much as the vacuum',
+    x: 560,
+    y: 236,
+    to: [450, 204] as [number, number],
+  },
+  {
+    label: 'Vacuum gap',
+    note: 'the sealed space between the two walls, cut open here; a dent that breaks the seal ends the insulation, not the bottle',
+    x: 262,
+    y: 300,
+    to: [310, 300] as [number, number],
+  },
+  {
+    label: 'Inner wall',
+    note: 'the liner the drink touches, welded to the outer wall at the rim',
+    x: 262,
+    y: 356,
+    to: [324, 340] as [number, number],
+  },
+  {
+    label: 'Outer wall',
+    note: 'the shell that takes the knocks and holds the vacuum; this is the part the warranty usually means',
+    x: 560,
+    y: 330,
+    to: [484, 330] as [number, number],
+  },
+  {
+    label: 'Base',
+    note: 'double-walled like the sides; a dropped bottle that still holds heat has kept both welds',
+    x: 520,
+    y: 392,
+    to: [486, 392] as [number, number],
+  },
+];
+---
+
+<Blueprint
+  title="Double-wall vacuum bottle, cutaway"
+  view="Half section · lid and stopper lifted off"
+  parts={parts}
+  scope="Generic double-wall construction with a separate stopper, not a drawing of either bottle on this page. Wall thickness and vacuum performance differ between makers; published heat-retention figures come from the maker, not from this drawing."
+>
+  <!-- lid, lifted -->
+  <rect class="bp-solid" x="300" y="96" width="180" height="40" rx="8" />
+
+  <!-- stopper assembly: spout gasket, body, rim gasket -->
+  <rect class="bp-solid" x="340" y="148" width="100" height="52" rx="6" />
+  <rect class="bp-tone" x="378" y="136" width="24" height="12" rx="4" />
+  <rect class="bp-tone" x="330" y="200" width="120" height="9" rx="4" />
+
+  <!-- threaded neck -->
+  <path class="bp-solid" d="M330 209 L450 209 L450 228 L330 228 Z" />
+  <path class="bp-edge" d="M330 214 L450 214 M330 221 L450 221" />
+
+  <!-- outer wall, in section -->
+  <path class="bp-hatch" d="M290 228 L302 228 L302 384 L478 384 L478 228 L490 228 L490 400 L290 400 Z" />
+
+  <!-- inner wall, in section: the cavity between the two is the vacuum gap -->
+  <path class="bp-hatch" d="M318 228 L330 228 L330 348 L450 348 L450 228 L462 228 L462 364 L318 364 Z" />
+
+  <!-- the vacuum gap is sealed, so it is drawn as a closed void -->
+  <line class="bp-centre" x1="310" y1="236" x2="310" y2="376" />
+  <line class="bp-centre" x1="470" y1="236" x2="470" y2="376" />
+</Blueprint>

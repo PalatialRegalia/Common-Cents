@@ -5,6 +5,7 @@ import VerdictBox from '../../components/VerdictBox.astro';
 import ComparisonTable from '../../components/ComparisonTable.astro';
 import Outbound from '../../components/Outbound.astro';
 import { loadSite, productsInNiche } from '../../lib/integrity';
+import { figureFor } from '../../lib/figures';
 import { formatDate, axisLabel, axisReason } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -41,6 +42,10 @@ const failures = inNiche.flatMap((p) =>
 );
 
 const whyPairs = d.axesWhy;
+
+// The plate for this niche. Rendered above the failure evidence on purpose: the
+// numbered parts are the things the failures below are about.
+const Figure = figureFor(niche.id);
 ---
 
 <Base title={d.title} description={`${d.job} What breaks, which materials matter, and what is worth buying.`}>
@@ -59,6 +64,24 @@ const whyPairs = d.axesWhy;
     skipIf={d.verdict.skipIf}
     orderSentence={d.orderSentence}
   />
+
+  <h2>How it is built</h2>
+  {
+    Figure ? (
+      <>
+        <p class="callout">
+          Construction drawing, not product photography: the parts that decide the scores on this
+          page, numbered so the failure evidence below can name them.
+        </p>
+        <Figure />
+      </>
+    ) : (
+      <p class="callout">
+        No drawing has been made for this niche yet. That is a gap on the site, not a claim about
+        how the product is built.
+      </p>
+    )
+  }
 
   <h2>What usually breaks</h2>
   {

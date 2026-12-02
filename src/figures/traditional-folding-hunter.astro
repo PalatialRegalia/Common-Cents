@@ -1,0 +1,99 @@
+---
+import Blueprint from '../components/Blueprint.astro';
+
+const parts = [
+  {
+    label: 'Blade',
+    note: 'long and thin on this pattern; it slices and it does not pry, which is the whole difference from a modern one-hand opener',
+    x: 250,
+    y: 60,
+    to: [250, 103] as [number, number],
+  },
+  {
+    label: 'Nail nick',
+    note: 'the groove the thumbnail uses; this is a two-handed knife by design, not by accident',
+    x: 392,
+    y: 60,
+    to: [392, 104] as [number, number],
+  },
+  {
+    label: 'Tang and lock notch',
+    note: 'the square notch the backspring drops into; blade play is measured at this joint',
+    x: 470,
+    y: 66,
+    to: [480, 138] as [number, number],
+  },
+  {
+    label: 'Pivot pin',
+    note: 'the joint the blade swings on; a worn pin shows up as side-to-side play before it shows anywhere else',
+    x: 386,
+    y: 196,
+    to: [450, 266] as [number, number],
+  },
+  {
+    label: 'Bolster',
+    note: 'the thick metal at each end of the frame; on brass frames it is also the part that takes the wear',
+    x: 420,
+    y: 330,
+    to: [470, 300] as [number, number],
+  },
+  {
+    label: 'Handle scale',
+    note: 'the outer slab, lifted off here; it is what the hand holds and what hides the spring',
+    x: 700,
+    y: 150,
+    to: [636, 178] as [number, number],
+  },
+  {
+    label: 'Liner',
+    note: 'the thin plate between scale and blade that the blade runs against',
+    x: 700,
+    y: 208,
+    to: [636, 208] as [number, number],
+  },
+  {
+    label: 'Backspring',
+    note: 'the bar along the spine that supplies the lock; when it weakens the knife still opens but no longer locks up tight',
+    x: 700,
+    y: 300,
+    to: [660, 338] as [number, number],
+  },
+];
+---
+
+<Blueprint
+  title="Traditional lockback folder, exploded"
+  view="Side elevation, blade open · frame layers lifted apart"
+  parts={parts}
+  scope="Generic lockback construction of the Buck 110 pattern, not a measured drawing of the knife on this page. Frame material and pin count vary between makers."
+>
+  <!-- blade, lifted clear of the frame -->
+  <path class="bp-line" d="M470 96 L200 104 L150 118 L200 132 L470 140 Z" />
+  <line class="bp-edge" x1="392" y1="104" x2="424" y2="105" />
+  <circle class="bp-edge" cx="452" cy="118" r="7" />
+  <path class="bp-edge" d="M462 132 L470 132 L470 140 L456 138" />
+
+  <!-- frame, assembled: bolster, scale, bolster -->
+  <path class="bp-solid" d="M440 240 L500 244 L500 300 L440 296 Z" />
+  <rect class="bp-solid" x="500" y="244" width="140" height="52" rx="4" />
+  <path class="bp-solid" d="M640 244 L700 240 L700 296 L640 296 Z" />
+
+  <!-- pins in place: blade pivot, lockbar pin, spring pin -->
+  <circle class="bp-edge" cx="452" cy="268" r="6" />
+  <circle class="bp-edge" cx="570" cy="270" r="5" />
+  <circle class="bp-edge" cx="652" cy="270" r="5" />
+
+  <!-- scale, lifted off the frame -->
+  <rect class="bp-solid" x="500" y="160" width="140" height="36" rx="6" />
+  <circle class="bp-edge" cx="530" cy="178" r="5" />
+  <circle class="bp-edge" cx="610" cy="178" r="5" />
+
+  <!-- liner, under the scale -->
+  <rect class="bp-tone" x="500" y="204" width="140" height="8" rx="2" />
+
+  <!-- backspring, lifted out of the frame -->
+  <path class="bp-solid" d="M500 344 L644 344 L660 332 L660 348 L500 356 Z" />
+
+  <!-- explosion axis -->
+  <line class="bp-centre" x1="470" y1="88" x2="470" y2="352" />
+</Blueprint>

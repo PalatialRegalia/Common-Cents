@@ -1,0 +1,116 @@
+---
+import Blueprint from '../components/Blueprint.astro';
+
+const parts = [
+  {
+    label: 'Point',
+    note: 'the strongest part of the edge and the part that breaks when the blade is used as a pry bar',
+    x: 40,
+    y: 190,
+    to: [76, 231] as [number, number],
+  },
+  {
+    label: 'Spine',
+    note: 'the thick back of the blade; on a knife meant to be batoned this is where the baton strikes',
+    x: 200,
+    y: 150,
+    to: [200, 217] as [number, number],
+  },
+  {
+    label: 'Jimping',
+    note: 'the notches under the thumb; they exist so the hand does not slide forward onto the edge',
+    x: 392,
+    y: 120,
+    to: [392, 219] as [number, number],
+  },
+  {
+    label: 'Primary grind',
+    note: 'the bevel that thins the blade behind the edge; it is what sharpening restores',
+    x: 300,
+    y: 342,
+    to: [300, 287] as [number, number],
+  },
+  {
+    label: 'Edge',
+    note: 'the sharpened junction of the two bevels; it rolls, chips or folds, and it is the only part that wears in normal use',
+    x: 158,
+    y: 306,
+    to: [168, 252] as [number, number],
+  },
+  {
+    label: 'Choil',
+    note: 'the notch between edge and handle; it lets the whole edge reach a flat board and gives a finger a place to sit',
+    x: 430,
+    y: 342,
+    to: [438, 296] as [number, number],
+  },
+  {
+    label: 'Full tang',
+    note: 'one piece of steel from point to pommel, exposed here because the scales are lifted off',
+    x: 716,
+    y: 150,
+    to: [690, 250] as [number, number],
+  },
+  {
+    label: 'Handle scale',
+    note: 'one of two slabs; the joint between scale and tang is where water sits and rust starts on a carbon blade',
+    x: 560,
+    y: 200,
+    to: [560, 176] as [number, number],
+  },
+  {
+    label: 'Fastener',
+    note: 'a screw rather than a rivet, which is what makes the scales removable and the handle repairable',
+    x: 660,
+    y: 70,
+    to: [618, 82] as [number, number],
+  },
+  {
+    label: 'Pommel',
+    note: 'the butt end, with a lanyard hole through the tang; it takes the blows in a reverse grip',
+    x: 716,
+    y: 300,
+    to: [684, 264] as [number, number],
+  },
+];
+---
+
+<Blueprint
+  title="Hard-use fixed blade, exploded"
+  view="Side elevation · scales and fasteners lifted off the tang"
+  parts={parts}
+  scope="Generic slab-handled fixed blade construction, not a drawing of either knife on this page. Steel type, hardness and thickness are printed on a product page only where the maker publishes them."
+>
+  <!-- blade -->
+  <path class="bp-line" d="M76 232 C130 224 180 220 250 218 L424 216 L424 292 L330 290 C240 288 150 260 76 232 Z" />
+  <path class="bp-edge" d="M424 284 L330 282 C240 280 152 252 88 230" />
+
+  <!-- jimping: notches on the spine under the thumb -->
+  <path
+    class="bp-edge"
+    d="M352 216 L352 223 M360 216 L360 223 M368 216 L368 223 M376 216 L376 223 M384 216 L384 223 M392 216 L392 223 M400 216 L400 223 M408 216 L408 223"
+  />
+
+  <!-- choil -->
+  <circle class="bp-edge" cx="438" cy="296" r="7" />
+
+  <!-- tang, exposed -->
+  <path class="bp-solid" d="M440 224 L690 240 L690 274 L440 292 Z" />
+  <circle class="bp-edge" cx="676" cy="257" r="8" />
+
+  <!-- scales, lifted above and below the tang -->
+  <rect class="bp-solid" x="456" y="120" width="216" height="56" rx="10" />
+  <circle class="bp-edge" cx="516" cy="148" r="5" />
+  <circle class="bp-edge" cx="612" cy="148" r="5" />
+  <rect class="bp-solid" x="456" y="308" width="216" height="56" rx="10" />
+  <circle class="bp-edge" cx="516" cy="336" r="5" />
+  <circle class="bp-edge" cx="612" cy="336" r="5" />
+
+  <!-- fasteners, with their index lines to the holes in the tang -->
+  <circle class="bp-solid" cx="516" cy="84" r="7" />
+  <line class="bp-edge" x1="516" y1="84" x2="516" y2="88" />
+  <circle class="bp-solid" cx="612" cy="84" r="7" />
+  <line class="bp-edge" x1="612" y1="84" x2="612" y2="88" />
+  <line class="bp-hidden" x1="516" y1="91" x2="516" y2="258" />
+  <line class="bp-hidden" x1="612" y1="91" x2="612" y2="258" />
+</Blueprint>

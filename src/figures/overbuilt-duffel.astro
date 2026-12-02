@@ -1,0 +1,102 @@
+---
+import Blueprint from '../components/Blueprint.astro';
+
+const parts = [
+  {
+    label: 'Coated body fabric',
+    note: 'the tube of the bag; on a duffel this face takes the van floor, and the coating is what stops it drinking water',
+    x: 62,
+    y: 150,
+    to: [160, 216] as [number, number],
+  },
+  {
+    label: 'End panel',
+    note: 'one piece closing the tube, lifted off here; the seam around it is the largest seam on the bag',
+    x: 660,
+    y: 344,
+    to: [660, 320] as [number, number],
+  },
+  {
+    label: 'Wrap-around handle',
+    note: 'webbing that continues under the bag, so the load is carried by the strap rather than by a stitch line',
+    x: 280,
+    y: 116,
+    to: [280, 176] as [number, number],
+  },
+  {
+    label: 'Box-X stitch',
+    note: 'magnified: a box with an X inside, the stitch pattern that stops a webbing end from pulling out',
+    x: 556,
+    y: 96,
+    to: [600, 112] as [number, number],
+  },
+  {
+    label: 'Coil zipper',
+    note: 'a continuous coil rather than interlocking metal teeth; it bends around a soft corner without kinking',
+    x: 100,
+    y: 274,
+    to: [200, 212] as [number, number],
+  },
+  {
+    label: 'Slider and pull',
+    note: 'the moving part, and the only part of the bag that wears out with use rather than abuse',
+    x: 430,
+    y: 152,
+    to: [360, 208] as [number, number],
+  },
+  {
+    label: 'D-ring',
+    note: 'a metal ring on a webbing tab: the anchor for a shoulder strap, and a stress point in its own right',
+    x: 62,
+    y: 320,
+    to: [146, 282] as [number, number],
+  },
+  {
+    label: 'Base panel',
+    note: 'the second layer at the bottom; an unstructured bag has nothing else there to protect the fabric',
+    x: 300,
+    y: 396,
+    to: [300, 332] as [number, number],
+  },
+];
+---
+
+<Blueprint
+  title="Overbuilt duffel, end panel exploded"
+  view="Side elevation · end panel and stitch detail separated"
+  parts={parts}
+  scope="Generic soft-sided duffel construction, not a drawing of the duffel on this page. Fabric weight, zip size and hardware are printed only where the maker publishes them."
+>
+  <!-- body tube -->
+  <rect class="bp-solid" x="120" y="200" width="440" height="140" rx="18" />
+
+  <!-- base panel -->
+  <path class="bp-tone" d="M136 318 L544 318 L544 340 L136 340 Z" />
+
+  <!-- D-ring on its webbing tab -->
+  <rect class="bp-tone" x="118" y="276" width="24" height="12" rx="3" />
+  <circle class="bp-line" cx="154" cy="282" r="11" />
+
+  <!-- handles, wrapping under the bag -->
+  <path class="bp-solid" d="M170 330 C176 210 220 172 270 172 C320 172 364 210 370 330 L346 330 C340 224 308 196 270 196 C232 196 200 224 194 330 Z" />
+  <path class="bp-solid" d="M330 330 C336 210 380 172 430 172 C480 172 524 210 530 330 L506 330 C500 224 468 196 430 196 C392 196 360 224 354 330 Z" />
+
+  <!-- zip along the top -->
+  <path
+    class="bp-edge"
+    d="M170 206 L178 214 M186 206 L194 214 M202 206 L210 214 M218 206 L226 214 M234 206 L242 214 M250 206 L258 214 M266 206 L274 214 M282 206 L290 214 M298 206 L306 214 M314 206 L322 214 M330 206 L338 214 M346 206 L354 214 M362 206 L370 214 M378 206 L386 214 M394 206 L402 214 M410 206 L418 214 M426 206 L434 214 M442 206 L450 214 M458 206 L466 214 M474 206 L482 214 M490 206 L498 214 M506 206 L514 214 M522 206 L530 214"
+  />
+  <rect class="bp-tone" x="350" y="200" width="22" height="16" rx="2" />
+
+  <!-- end panel, pulled off the right-hand opening -->
+  <rect class="bp-solid" x="600" y="214" width="116" height="118" rx="16" />
+  <line class="bp-hidden" x1="560" y1="222" x2="600" y2="232" />
+  <line class="bp-hidden" x1="560" y1="330" x2="600" y2="322" />
+
+  <!-- stitch detail, magnified -->
+  <rect class="bp-edge" x="600" y="70" width="116" height="100" rx="4" />
+  <rect class="bp-edge" x="618" y="96" width="80" height="48" />
+  <path class="bp-edge" d="M618 96 L698 144 M698 96 L618 144" />
+  <path class="bp-edge" d="M614 90 L702 90 M614 150 L702 150" />
+  <line class="bp-hidden" x1="600" y1="120" x2="558" y2="196" />
+</Blueprint>

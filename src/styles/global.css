@@ -715,6 +715,101 @@ p.stamp { display: block; max-width: var(--prose); }
   max-width: none;
 }
 
+/* ---------- technical plates ----------
+   One drawing per niche. The plate is paper, ink and a numbered legend; the
+   numbers live in the drawing and in the legend because both are generated from
+   one list (src/components/Blueprint.astro). */
+
+.blueprint { margin: 1.2rem 0 1.8rem; max-width: var(--wide); }
+
+.bp-sheet {
+  border: 1px solid var(--rule-2);
+  background: var(--bg-raised);
+  padding: 0.4rem;
+}
+
+.bp-svg { display: block; width: 100%; height: auto; }
+
+.bp-grid-fill { fill: url(#bp-grid); }
+
+.bp-svg text {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 0.02em;
+  fill: var(--ink-2);
+}
+
+/* outlines */
+.bp-line   { fill: none; stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; stroke-linecap: round; }
+.bp-edge   { fill: none; stroke: var(--ink-2); stroke-width: 0.7; stroke-linejoin: round; stroke-linecap: round; }
+.bp-solid  { fill: var(--bg-raised); stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
+.bp-hatch  { fill: url(#bp-hatch); stroke: var(--ink); stroke-width: 1; stroke-linejoin: round; }
+.bp-tone   { fill: var(--bg-sunk); stroke: var(--ink); stroke-width: 1; stroke-linejoin: round; }
+
+/* construction lines */
+.bp-centre { fill: none; stroke: var(--rule-2); stroke-width: 0.7; stroke-dasharray: 12 3 2 3; }
+.bp-hidden { fill: none; stroke: var(--ink-3); stroke-width: 0.7; stroke-dasharray: 4 3; }
+.bp-dim    { fill: none; stroke: var(--ink-3); stroke-width: 0.7; }
+.bp-note   { font-size: 8px; fill: var(--ink-3); letter-spacing: 0.06em; text-transform: uppercase; }
+
+/* callouts */
+.bp-ball   { fill: var(--bg); stroke: var(--accent); stroke-width: 1; }
+.bp-ball-n { font-size: 9.5px; font-weight: 600; fill: var(--accent); text-anchor: middle; dominant-baseline: central; }
+.bp-leader { stroke: var(--accent); stroke-width: 0.7; stroke-dasharray: 3 2; opacity: 0.75; }
+
+/* title block */
+.bp-block rect { fill: var(--bg); stroke: var(--rule-2); stroke-width: 0.8; }
+.bp-block text { font-size: 7.5px; letter-spacing: 0.08em; fill: var(--ink-3); }
+
+/* legend */
+.bp-caption { padding: 0.75rem 0.15rem 0; }
+.bp-view {
+  margin: 0 0 0.55rem;
+  max-width: none;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.bp-legend {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-width: none;
+  columns: 2;
+  column-gap: 2.2rem;
+  font-size: 0.83rem;
+  line-height: 1.45;
+}
+
+.bp-legend li { display: flex; gap: 0.5rem; margin: 0 0 0.3rem; break-inside: avoid; }
+.bp-legend b { font-weight: 600; }
+
+.bp-n {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--accent);
+  min-width: 0.95rem;
+  text-align: right;
+  padding-top: 0.08rem;
+}
+
+.bp-scope {
+  margin: 0.7rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--ink-3);
+  border-top: 1px solid var(--rule);
+  padding-top: 0.5rem;
+}
+
+@media (max-width: 46rem) {
+  .bp-legend { columns: 1; }
+}
+
 /* ---------- footer ---------- */
 
 footer {
@@ -757,6 +852,8 @@ footer a { color: var(--ink-2); }
   h1 { font-size: 20pt; }
   h2 { break-after: avoid; page-break-after: avoid; }
   .verdict, .panel, .matrix, .detail { break-inside: avoid; page-break-inside: avoid; }
+  .blueprint { break-inside: avoid; page-break-inside: avoid; }
+  .bp-sheet { background: #fff; }
   a { text-decoration: none; border: 0; }
 }
 
