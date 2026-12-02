@@ -69,10 +69,10 @@ Existing niches with only one product. Each of these is a page that currently sa
 
 | Niche | Have | Add |
 | --- | --- | --- |
+| EDC flashlight | Malkoff MDX2 M61 at $194.99 | **Fenix PD36R V2.0 verified at $99.95** (Shopify price confirmed) — blocked only on Fenix's warranty text, which needs a Firecrawl pass because the storefront refuses direct requests |
 | Traditional folding hunter | Buck 110 | a rival with a verifiable warranty — Case's warranty pages returned 404, Buck 119's steel is client-rendered; find a US source or leave it single |
 | Overbuilt duffel | Red Oxx Air Boss | Filson or a verified alternative |
-| Carry-all rucksack | GORUCK GR1 | Mystery Ranch 2DAP — needs a decision, because a ~$300 pack may outrank the $395 pick |
-| EDC flashlight | Malkoff MDX2 M61 | a second potted or mechanical light |
+| Carry-all rucksack | GORUCK GR1 | Mystery Ranch 2DAP — their storefront is not Shopify, so the price needs a Firecrawl pass |
 | Binoculars | Vortex Diamondback HD 10x42 | a rival plus the chassis spec that keeps Vortex's durability at n/a |
 | Small protective case | Pelican 1200 | a second case, and Pelican's operative warranty text |
 
@@ -84,3 +84,16 @@ Recorded so nobody re-walks them:
 - **Case Knives warranty** — every warranty URL tried returned 404.
 - **Buck 119 steel** — specification table renders client-side.
 - **Hydro Flask, Smartwool, Yeti, Snow Peak, Osprey** — storefronts block automated price checks; these need manual verification or a Firecrawl pass.
+- **Red Wing and Danner** — `search/suggest.json` returns 404, so they are not Shopify storefronts. Work boots need a Firecrawl pass or manual price capture before that niche can be built.
+- **Petzl** — not a Shopify storefront. A headlamp comparison therefore needs Black Diamond plus a second brand reached another way (Fenix, Nitecore and Coast are candidates).
+- **Blundstone Classic 550** — priced and available at $219.95, but the Classic line is cemented rather than welted, so it does not belong in a *resolable* boot niche. Usable for a "leather Chelsea boot" niche instead, which is a different job.
+
+## Feasibility note
+
+Tier A order is set by demand, but a niche can only be built when two products in it have verifiable prices
+**and** verifiable warranty or construction terms. Where the storefront blocks automated checks, the cost of
+a niche rises sharply: it needs a Firecrawl pass or hand-captured evidence before any scoring is honest.
+
+Current blockers: work boots and headlamps (storefront access), rain shells (Patagonia and Arc'teryx both need
+checking for accessibility), coffee grinders (specialist retailers rather than manufacturer stores).
+
