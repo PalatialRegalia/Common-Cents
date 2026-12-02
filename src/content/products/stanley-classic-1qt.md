@@ -16,7 +16,7 @@ scores:
     basis: "The stopper assembly adds seals and a pour spout, which is more to clean than a single screw cap."
   value:
     score: 4
-    basis: "At $29.25–$39.00 depending on colour, the cost per year of daily use is low; the caveat is that every colour was out of stock at check."
+    basis: "At the checked price the cost per year of daily use is low; the caveat is that the seals are the parts that wear and the warranty stops short of them."
   warranty:
     score: 3
     basis: "Lifetime coverage applies to the steel vessel and thermal performance, not to lids, seals or straws, which are the parts that wear."
@@ -32,12 +32,12 @@ failures:
     scope: brand-wide
 unknowns:
   - "No measured heat-retention test was found for this model, so no hours-of-retention figure is published."
-  - "Every colour was out of stock at the manufacturer at the last check."
+  - "Price moved between checks and differs by colour; the dated figure above is the one to trust."
   - "Full written warranty terms for this exact model were not verified."
 sourceIds:
   - stanley-classic-1qt
 buyIf: "You want a large steel bottle that keeps drink hot through a cold morning and you accept replacing seals as maintenance."
-skipIf: "You need to buy it today, or you want a lid with no wearable parts."
+skipIf: "You want a lid with no wearable parts, or you need the same bottle cheaper in a different colour."
 lastReviewed: 2026-11-30
 ---
 

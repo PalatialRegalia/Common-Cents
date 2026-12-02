@@ -13,7 +13,7 @@ scores:
     basis: "A steel body and a screw cap, with nothing to disassemble and no parts to lose."
   value:
     score: 4
-    basis: "At $16.46 it costs $3.72 more than the plastic bottle and carries a lifetime defect warranty; it is still far cheaper than insulated steel."
+    basis: "At the checked price it costs about $9 more than the plastic bottle and carries a lifetime defect warranty; it is still far cheaper than insulated steel."
   reliability:
     score: 4
     basis: "A threaded cap either seals or it does not, and steel does not develop the hairline cracks that retire a plastic bottle."

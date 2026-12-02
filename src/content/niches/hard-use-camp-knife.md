@@ -13,7 +13,7 @@ verdict:
   best: esee-4
   cheaper: gerber-strongarm
   skipIf: "You will not oil and dry a carbon blade after every wet trip, or you want the cheapest knife that will do the job."
-orderSentence: "Ranked for what happens when a blade breaks in the field, not for edge retention. Two knives are sourced: one buys a breakage warranty, the other buys stainless steel for $55 less."
+orderSentence: "Ranked for what happens when a blade breaks in the field, not for edge retention. Two knives are sourced: one buys a breakage warranty, the other buys stainless steel for roughly a third less."
 thinComparison: false
 lastReviewed: 2026-12-01
 ---

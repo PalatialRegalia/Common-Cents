@@ -13,7 +13,7 @@ scores:
     basis: "Five components and a hinge, with no seals, springs or electronics beyond the insert."
   value:
     score: 5
-    basis: "At $22.46 against an Exotac at $74.95, with free hinge repair behind it, the cost per decade of use is the lowest in this niche."
+    basis: "At the checked price it costs a third less than the Exotac and has a factory hinge repair behind it, which gives it the lowest cost per decade in this niche."
   repairability:
     score: 5
     basis: "Hinge and insert are both serviceable by the factory, and the company's repair program is the reason these lighters outlive owners."

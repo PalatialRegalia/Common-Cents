@@ -21,7 +21,7 @@ lastReviewed: 2026-12-01
 ## The trade, stated plainly
 
 The two bottles here disagree in an honest way. The 27 oz steel bottle weighs 213.6 g and will dent
-rather than crack; the 32 oz plastic bottle weighs 177 g, costs $3.72 less, and holds five more ounces.
+rather than crack; the 32 oz plastic bottle weighs 177 g, costs about $9 less, and holds five more ounces.
 If you drop bottles on rock, buy steel. If you count grams or want the larger size, buy plastic.
 
 ## What neither bottle is

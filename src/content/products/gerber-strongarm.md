@@ -16,7 +16,7 @@ scores:
     basis: "The sheath is replaceable and the blade is covered against defects, but there is no published paid refurbishment service of the kind Buck offers."
   value:
     score: 4
-    basis: "At $87.99 it is $55.51 cheaper than the ESEE-4 and made in the same country, with a defects warranty instead of a breakage warranty."
+    basis: "At the checked price it is roughly a third cheaper than the ESEE-4 and made in the same country, with a defects warranty instead of a breakage warranty."
   warranty:
     score: 3
     basis: "Covers material and manufacturing defects, excludes loss and theft, and publishes a 7–10 business day processing time; postage responsibility was not verified."
@@ -33,7 +33,7 @@ unknowns:
 sourceIds:
   - gerber-strongarm
   - gerber-warranty
-buyIf: "You want a stainless fixed blade that will not rust, at $55 less than the carbon-steel alternative, and defects-only coverage is enough for you."
+buyIf: "You want a stainless fixed blade that will not rust, roughly a third cheaper than the carbon-steel alternative, and defects-only coverage is enough for you."
 skipIf: "You want a maker that replaces a broken blade outright, or you specifically want carbon steel's sharpenability."
 lastReviewed: 2026-12-01
 ---
@@ -47,5 +47,8 @@ would make you neglect a knife.
 
 ## Where the money went instead of the warranty
 
-$55.51 separates this knife from the ESEE-4, and most of that difference is the breakage warranty. If you
-never break a blade, you have paid for insurance you did not use. If you do break one, you will notice.
+Most of the gap between this knife and the ESEE-4 is the breakage warranty. If you never break a blade,
+you have paid for insurance you did not use. If you do break one, you will notice.
+
+*Prices move; the dated figure at the top of this page is the one to trust, not the proportion in this
+paragraph.*

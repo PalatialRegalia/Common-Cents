@@ -30,7 +30,8 @@ Both policies cover the vacuum and stop short of the closure. The Stanley does i
 on the vessel; Zojirushi does it with five years naming heat retention specifically. Neither answer tells
 you what a replacement lid costs in year six.
 
-## The availability caveat
+## Stock and price move faster than reviews
 
-Every colour of the Stanley was out of stock at the manufacturer when this page was last checked. A
-cheaper pick you cannot buy today is still the cheaper pick, but it belongs in the record.
+Both bottles have changed price and availability between checks — one went out of stock everywhere and came
+back higher, the other has colour-dependent pricing. That is why every figure on these pages carries the date
+it was read. A comparison that quotes a price without a date is a comparison you cannot trust in a fortnight.

@@ -30,7 +30,7 @@
         "regex": "\\$\\s?([0-9,]+\\.\\d{2})",
         "linkId": "victorinox-huntsman"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-11-30",
@@ -68,7 +68,7 @@
         "url": "https://www.kctool.com/products/knipex-cobra-xs-pliers",
         "linkId": "knipex-cobra-xs-dealer"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-11-30",
@@ -106,7 +106,7 @@
         "url": "https://www.stanley1913.com/products/classic-legendary-bottle-1-0-qt",
         "linkId": "stanley-classic-1qt"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-11-30",
@@ -115,6 +115,12 @@
           "available": false,
           "method": "manufacturer store; colour-dependent pricing",
           "note": "Hammertone Green and Black 2.0 $29.25; Rose Quartz 2.0 and Hammertone Lake $39.00. Every colour was out of stock at check."
+        },
+        {
+          "on": "2026-12-02",
+          "amount": 39,
+          "method": "shopify-json (checked 2026-12-02)",
+          "available": true
         }
       ]
     },
@@ -127,7 +133,7 @@
         "variantMatch": "Cushion / Black / M",
         "linkId": "darntough-1466"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-11-30",
@@ -147,7 +153,7 @@
         "variantMatch": "21L / Black",
         "linkId": "goruck-gr1"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-11-30",
@@ -167,7 +173,7 @@
         "variantMatch": "Black",
         "linkId": "redoxx-air-boss"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-11-30",
@@ -187,7 +193,7 @@
         "variantMatch": "M61 / Standard / Standard",
         "linkId": "malkoff-mdx2"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-11-30",
@@ -207,7 +213,7 @@
         "regex": "\"price\"\\s*:\\s*\"?([0-9]+(?:\\.\\d{2})?)",
         "linkId": "vortex-diamondback-hd-10x42"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-11-30",
@@ -226,7 +232,7 @@
         "url": "https://zippo.com/products/armor-brushed-brass",
         "linkId": "zippo-armor-brushed-brass"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-11-30",
@@ -234,6 +240,12 @@
           "available": true,
           "method": "manufacturer store",
           "note": "The Armor Brushed Chrome is a separate product at $18.71. Armor cases are 1.5 times thicker than the standard case, per Zippo."
+        },
+        {
+          "on": "2026-12-02",
+          "amount": 29.95,
+          "method": "shopify-json (checked 2026-12-02)",
+          "available": true
         }
       ]
     },
@@ -246,7 +258,7 @@
         "variantMatch": "Black",
         "linkId": "exotac-titanlight"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-11-30",
@@ -303,7 +315,7 @@
         "url": "https://www.kleankanteen.com/products/water-bottle-wide-mouth-27-oz",
         "linkId": "kleankanteen-27oz"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-12-01",
@@ -311,6 +323,12 @@
           "available": true,
           "method": "manufacturer store",
           "note": "Non-insulated single-wall, 90% post-consumer recycled 18/8 stainless, dishwasher safe. Listed weight 7.5 oz (213.6 g)."
+        },
+        {
+          "on": "2026-12-02",
+          "amount": 21.95,
+          "method": "shopify-json (checked 2026-12-02)",
+          "available": true
         }
       ]
     },
@@ -322,7 +340,7 @@
         "url": "https://www.zojirushi.com/products/sjtg10",
         "linkId": "zojirushi-sjtg10"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-12-01",
@@ -342,7 +360,7 @@
         "variantMatch": "Black / S",
         "linkId": "point6-essential-crew"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-12-01",
@@ -361,7 +379,7 @@
         "url": "https://www.gerbergear.com/products/strongarm-black-plain-edge-30-001038n",
         "linkId": "gerber-strongarm"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-12-01",
@@ -369,6 +387,12 @@
           "available": true,
           "method": "manufacturer store",
           "note": "Full tang 420HC, made in USA, molded sheath with snap-in retention. Blade length and weight are published but were not captured in a form that was verified."
+        },
+        {
+          "on": "2026-12-02",
+          "amount": 109.99,
+          "method": "shopify-json (checked 2026-12-02)",
+          "available": true
         }
       ]
     },
@@ -380,7 +404,7 @@
         "url": "https://www.leatherman.com/products/wingman",
         "linkId": "leatherman-wingman"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-12-01",
@@ -399,7 +423,7 @@
         "url": "https://www.kctool.com/products/knipex-5-cobra-pliers-plastic-grip",
         "linkId": "knipex-cobra-125-dealer"
       },
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "observations": [
         {
           "on": "2026-12-01",
@@ -407,6 +431,52 @@
           "available": true,
           "method": "authorized dealer; KNIPEX publishes no US price",
           "note": "The 125 mm Cobra costs $1.55 more than the 100 mm XS at the same dealer, and opens wider."
+        }
+      ]
+    },
+    "victorinox-fibrox-chef": {
+      "currency": "USD",
+      "variant": "Fibrox Chef's Knife Extra Wide, 8 in (5.2063.20)",
+      "target": {
+        "adapter": "html-regex",
+        "url": "https://www.swissarmy.com/us/en//Cutlery/Chefs-Knives/Fibrox-Pro-8-Inch-Chefs-Knife/p/5.2063.20",
+        "regex": "\\$\\s?([0-9,]+\\.\\d{2})",
+        "linkId": "victorinox-fibrox-chef"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 67,
+          "available": true,
+          "method": "US manufacturer store",
+          "note": "Blade 7.9 in, thermoplastic elastomer handle, dishwasher safe. The blade alloy is not published on the product page."
+        }
+      ]
+    },
+    "wusthof-classic-chef": {
+      "currency": "USD",
+      "variant": "Classic 8 in chef's knife (1040100120)",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.wusthof.com/products/wusthof-classic-8-cooks-knife-1040100120",
+        "variantMatch": "Black",
+        "linkId": "wusthof-classic-chef"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 129,
+          "available": true,
+          "method": "manufacturer store",
+          "note": "Forged, with a limited lifetime warranty against manufacturer defects. The alloy is described only as WUSTHOF steel; no grade is published."
+        },
+        {
+          "on": "2026-12-02",
+          "amount": 170,
+          "method": "shopify-json (checked 2026-12-02)",
+          "available": true
         }
       ]
     }

@@ -39,7 +39,22 @@ re-fetched since the research was written; an entry that is missing entirely app
 | Seal and flint-wheel status for current production | Exotac titanLIGHT | two owner-reported problems remain open |
 | Ingress rating confirmation in Pelican's own words | Pelican 1200 | IP67 came from the product page, not a recovered certificate |
 
-## Decisions recorded deliberately
+## Resolved in this cycle
+
+- **Osprey Daylite Plus fabric** — closed. The manufacturer specifies 600D recycled polyester on the main
+  body and bottom, 200D recycled lining, PFAS-free DWR, 20 L, 0.61 kg. The pack is now scored and ranked.
+- **Five stale prices** — the checker caught a sale ending across Stanley, Zippo, Klean Kanteen and Gerber,
+  and a Wüsthof colourway that had been the only one at the lower price. All five corrections are in
+  `updates.json`, and prose no longer restates exact figures, so the next drift does not falsify a sentence.
+
+## Gaps opened by this cycle
+
+| Fact | Product | Why it matters |
+| --- | --- | --- |
+| Blade alloy | Victorinox Fibrox and WÜSTHOF Classic | neither manufacturer publishes a grade; no steel claim is made in the chef's-knife niche |
+| Knife weight | both chef's knives | weight affects fatigue and was not published in a verified form |
+| Osprey claim postage and lead time | Daylite Plus | coverage is documented, logistics are not |
+
 
 - **Klean Kanteen has no 32 oz hot-capable bottle.** Their Chug and Twist caps are specified for cold
   or neutral liquids only, and the loop-cap version is 64 oz. The 32 oz hot-drink comparison therefore

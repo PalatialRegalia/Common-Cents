@@ -6,21 +6,22 @@ variant: Driftshade, one size
 priceId: osprey-daylite-plus
 scores:
   durability:
-    score: "n/a"
-    basis: "Fabric weight for the current model year was not verified, so construction cannot be scored."
+    score: 3
+    basis: "600D recycled polyester on the main body and bottom with a PFAS-free DWR — respectable for a 20 L pack, not overbuilt; a two-year review reported abrasion, fraying and a detached internal stiffener."
   repairability:
-    score: "n/a"
-    basis: "The US guarantee promises broad repair, but the claim steps for this specific model were not verified end to end."
+    score: 4
+    basis: "The US guarantee promises repair or replacement for damaged fabric, buckles and zippers, though the claim steps for this model were not verified end to end."
   warranty:
-    score: "n/a"
-    basis: "The reviewed US guarantee is broad, but postage, lead time and model-specific eligibility were not confirmed, so no score is given."
+    score: 4
+    basis: "Broad written coverage, but postage responsibility and lead time were not verified — enough to score, not enough to score top."
   simplicity:
-    score: "n/a"
-    basis: "Not scored: nothing on this page is scored until the model's specification is verified."
+    score: 4
+    basis: "One main compartment, a front shove-it pocket, a laptop sleeve and two side pockets; no frame and no adjustable suspension."
   weight:
-    score: "n/a"
-    basis: "Weight for the current production model was not verified."
-rankStatus: unranked
+    score: 5
+    basis: "0.61 kg for a 20 L pack with a laptop sleeve is light without looking fragile."
+rankStatus: ranked
+rank: 1
 warrantySummary: "The reviewed US All Mighty Guarantee covers damaged fabric, buckles and zippers through repair or replacement. Several safety-related product families carry explicit time limits, so the Daylite policy should not be generalised across the brand. Postage and lead time were not verified."
 warrantyLinkId: osprey-all-mighty
 warrantyChecked: 2026-11-30
@@ -30,9 +31,9 @@ failures:
   - summary: "A separate owner reports a sternum buckle failing after years of use, replaced through a repair request."
     scope: related model
 unknowns:
-  - "Fabric weight and composition for the current production model."
-  - "The exact claim steps and postage responsibility for this model."
+  - "Where the claim is sent and who pays postage for this model."
   - "Whether the reviewed guarantee wording applies unchanged to this pack in 2026."
+  - "No model-specific failure report for the current production generation was verified."
 sourceIds:
   - osprey-daylite-plus
 buyIf: "You are reading this as background rather than as a recommendation: the pack is here because a research trail exists, not because it has been verified and scored."

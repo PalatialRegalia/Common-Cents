@@ -10,21 +10,22 @@ axesWhy:
   - "Simplicity decides whether the pack is one bag or a system of straps."
   - "Weight matters because a daypack is carried on the body, not in a vehicle."
 verdict:
-  skipIf: "You need a ranked pick today. The price is verified, but this model's fabric and claim steps are not, so nothing here is scored."
-orderSentence: Not ranked. This niche holds one unranked reference until the model's fabric, price and claim steps are verified.
+  best: osprey-daylite-plus
+  skipIf: "You need to carry more than about eight kilos, or you want a pack built from heavier fabric."
+orderSentence: "Ranked on what the fabric can take and what the guarantee actually promises, not on price. One pack is scored, so this is a starting point rather than a survey."
 thinComparison: true
-lastReviewed: 2026-11-30
+lastReviewed: 2026-12-02
 ---
 
-## Why nothing here is scored
+## What changed on this page
 
-The Daylite Plus is on the page because a real research trail exists for it, not because it has been
-verified to the standard used elsewhere on this site. The price is verified — $85.00 at Osprey's own
-store — but the fabric specification and the exact claim steps for this specific model are not, so it
-is not scored and no pick is published. One verified fact is not a research pass.
+This pack was an unscored stub because nobody had confirmed what it is made of. That gap is now closed
+from the manufacturer's own specification: **600D recycled polyester** on the main body and bottom, a 200D
+recycled lining, a PFAS-free DWR, 20 litres, and **0.61 kg**. With the fabric and the weight verified, all
+five axes can be scored honestly and the pack can be ranked.
 
-## What would fix it
+## What is still thin
 
-Confirm the model year and its fabric weight, and walk the repair request process far enough to
-describe it accurately. Then the five axes can be scored and this page can take its place alongside
-the others.
+One scored pack is not a comparison. The repair claim is also only half-documented: what the guarantee
+covers is clear, but where a claim goes and who pays postage for this model are not. Both facts are
+recorded on the product page rather than smoothed over.

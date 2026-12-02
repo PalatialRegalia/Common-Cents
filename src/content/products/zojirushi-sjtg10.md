@@ -16,7 +16,7 @@ scores:
     basis: "A screw lid and stopper assembly rather than a single cap; the exact seal layout was not verified, so this is scored conservatively."
   value:
     score: 2
-    basis: "At $64.99 it costs more than twice the Stanley's listed price, and the premium buys measured retention rather than a longer guarantee."
+    basis: "At the checked price it is well above the Stanley's, and the premium buys measured retention rather than a longer guarantee."
   warranty:
     score: 4
     basis: "A written five-year warranty naming vacuum heat retention specifically — shorter than a lifetime claim but matched to the failure that matters."

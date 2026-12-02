@@ -2,6 +2,20 @@
   "_readme": "Short, dated notes. One entry per change to a score, a price or a warranty fact. Newest first on /updates/.",
   "updates": [
     {
+      "date": "2026-12-02",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "chefs-knife",
+      "summary": "New niche: 8-inch chef's knife, compared as forged WÜSTHOF Classic at $129.00 against the Victorinox Fibrox at $67.00. Neither brand publishes its blade alloy, so no steel grade is claimed anywhere in the comparison."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "daypacks",
+      "summary": "The Osprey Daylite Plus is now scored and ranked. Its fabric is verified as 600D recycled polyester with a PFAS-free DWR, weight 0.61 kg, capacity 20 L — the gap that kept this page an unscored stub."
+    },
+    {
       "date": "2026-12-01",
       "kind": "score",
       "targetType": "niche",

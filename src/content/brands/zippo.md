@@ -17,5 +17,5 @@ shipping:
 lastReviewed: 2026-11-30
 ---
 
-The hinge is the part that fails, and the hinge is what the guarantee covers. That is why a $22.46 lighter can
-be a multi-decade purchase.
+The hinge is the part that fails, and the hinge is what the guarantee covers. That is why a lighter that
+costs less than a takeaway meal can be a multi-decade purchase.
