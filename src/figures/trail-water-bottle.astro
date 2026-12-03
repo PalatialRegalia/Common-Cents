@@ -1,72 +1,8 @@
 ---
-import Blueprint from '../components/Blueprint.astro';
-
-const parts = [
-  {
-    label: 'Loop cap',
-    note: 'one moulded part with a hinge-free loop; the loop is what a carabiner clips to',
-    x: 556,
-    y: 110,
-    to: [446, 116] as [number, number],
-  },
-  {
-    label: 'Gasket',
-    note: 'the soft seal inside the cap, lifted out here; it is the part that wears and the part to inspect first',
-    x: 556,
-    y: 164,
-    to: [436, 145] as [number, number],
-  },
-  {
-    label: 'Threads',
-    note: 'wide, shallow and coarse on a bottle meant to be opened with gloves or cold hands',
-    x: 556,
-    y: 210,
-    to: [434, 176] as [number, number],
-  },
-  {
-    label: 'Wide mouth',
-    note: 'wide enough to fill from a stream and to take ice; the trade is weight at the cap end',
-    x: 250,
-    y: 146,
-    to: [348, 156] as [number, number],
-  },
-  {
-    label: 'Neck and shoulder',
-    note: 'the transition that carries the load when the bottle is full and dropped on its side',
-    x: 250,
-    y: 198,
-    to: [322, 200] as [number, number],
-  },
-  {
-    label: 'Wall, one layer',
-    note: 'steel in section: one wall, no vacuum gap and no coating, which is why a dent is the failure to expect',
-    x: 250,
-    y: 330,
-    to: [303, 330] as [number, number],
-  },
-  {
-    label: 'Inside surface',
-    note: 'bare stainless, not a liner; nothing to flake and nothing to taste',
-    x: 250,
-    y: 250,
-    to: [336, 250] as [number, number],
-  },
-  {
-    label: 'Base corner',
-    note: 'where a drop on rock shows first; steel dents and keeps holding, plastic cracks and does not',
-    x: 556,
-    y: 342,
-    to: [470, 362] as [number, number],
-  },
-];
+import Wireframe from '../components/Wireframe.astro';
 ---
 
-<Blueprint
-  title="Single-wall trail bottle, exploded neck"
-  view="Elevation · cap and gasket lifted off the neck"
-  parts={parts}
-  scope="Generic single-wall bottle construction, not a measured drawing of either bottle on this page. Capacities and weights are printed from the maker's own figures, never scaled off this plate."
->
+<Wireframe>
   <!-- loop -->
   <path class="bp-line" d="M356 96 C356 68 424 68 424 96" />
 
@@ -94,4 +30,4 @@ const parts = [
 
   <!-- the wall in section, at the left -->
   <path class="bp-hatch" d="M300 222 L306 222 L306 380 L300 380 Z" />
-</Blueprint>
+</Wireframe>

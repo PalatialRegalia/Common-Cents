@@ -1,72 +1,8 @@
 ---
-import Blueprint from '../components/Blueprint.astro';
-
-const parts = [
-  {
-    label: 'Lid shell',
-    note: 'one moulding with a rim land, lifted off here; in a section it is the wall, not the face, that carries the seal',
-    x: 200,
-    y: 92,
-    to: [300, 124] as [number, number],
-  },
-  {
-    label: 'Gasket',
-    note: 'a compressed O-ring, drawn as two round sections because the case is cut through; it is the only soft part in the seal',
-    x: 150,
-    y: 236,
-    to: [246, 239] as [number, number],
-  },
-  {
-    label: 'Latch',
-    note: 'the part that fails on cases like this, ahead of the shell; a latch that pops in a pack is the whole problem',
-    x: 540,
-    y: 392,
-    to: [482, 396] as [number, number],
-  },
-  {
-    label: 'Hinge',
-    note: 'a pin through two moulded lugs; the second hardware failure after the latches',
-    x: 170,
-    y: 320,
-    to: [234, 268] as [number, number],
-  },
-  {
-    label: 'Pressure valve',
-    note: 'an automatic purge that equalises pressure so the lid still opens after a flight or a temperature change',
-    x: 470,
-    y: 236,
-    to: [386, 258] as [number, number],
-  },
-  {
-    label: 'Base shell',
-    note: 'the deep half; wall thickness here is what survives being stood on, and it is not a warranty question',
-    x: 150,
-    y: 392,
-    to: [252, 376] as [number, number],
-  },
-  {
-    label: 'Foam',
-    note: 'pick-and-pluck foam, optional and not part of the rating; it protects the contents from shock, not from water',
-    x: 400,
-    y: 258,
-    to: [400, 294] as [number, number],
-  },
-  {
-    label: 'Seal face',
-    note: 'the flat land the gasket compresses against; a grain of sand on this line is a leak that no rating covers',
-    x: 556,
-    y: 120,
-    to: [510, 196] as [number, number],
-  },
-];
+import Wireframe from '../components/Wireframe.astro';
 ---
 
-<Blueprint
-  title="Small protective case, cut through the seal"
-  view="Section through the latch axis · lid exploded above"
-  parts={parts}
-  scope="Generic moulded case construction, not a drawing of the case on this page. An IP rating is a claim for a specific model and is recorded on that product's page only where the maker states it."
->
+<Wireframe>
   <!-- lid, cut through: walls shown solid -->
   <path class="bp-hatch" d="M240 120 L520 120 L520 200 L508 200 L508 132 L252 132 L252 200 L240 200 Z" />
 
@@ -99,4 +35,4 @@ const parts = [
   <circle class="bp-solid" cx="384" cy="258" r="10" />
   <path class="bp-edge" d="M378 252 L378 264 M384 250 L384 266 M390 252 L390 264" />
   <line class="bp-hidden" x1="384" y1="268" x2="384" y2="286" />
-</Blueprint>
+</Wireframe>

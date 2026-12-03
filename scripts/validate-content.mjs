@@ -136,36 +136,40 @@ for (const u of updates) {
   if (!known) errors.push(`updates.json: target "${u.targetId}" (${u.targetType}) does not exist`);
 }
 
-/* ---------- 5. every niche carries a construction drawing ---------- */
+/* ---------- 5. every niche carries a background wireframe ---------- */
 
-// The plates are keyed by niche id, so a missing or misnamed file is a page that
-// silently renders no drawing. The site's rule is one plate per niche; this is
-// where that rule is enforced instead of remembered.
+// The drawings are keyed by niche id, so a missing or misnamed file is a page
+// that silently renders no wireframe. The site's rule is one drawing per niche;
+// this is where that rule is enforced instead of remembered.
 let figureFiles = [];
 try {
   figureFiles = readdirSync(join(ROOT, 'src/figures'))
     .filter((f) => f.endsWith('.astro'))
     .map((f) => f.replace(/\.astro$/, ''));
 } catch {
-  errors.push('src/figures/ is missing — every niche needs a construction plate');
+  errors.push('src/figures/ is missing — every niche needs a wireframe');
 }
 
 const figureSlugs = new Set(figureFiles);
 for (const niche of nicheIds) {
   if (!figureSlugs.has(niche)) {
-    errors.push(`src/figures/${niche}.astro: missing — every niche carries a construction plate`);
+    errors.push(`src/figures/${niche}.astro: missing — every niche carries a wireframe`);
   }
 }
 for (const figure of figureFiles) {
   if (!nicheIds.has(figure)) {
-    errors.push(`src/figures/${figure}.astro: no niche has this id (plates are keyed by niche id)`);
+    errors.push(`src/figures/${figure}.astro: no niche has this id (drawings are keyed by niche id)`);
     continue;
   }
   const text = readFileSync(join(ROOT, 'src/figures', `${figure}.astro`), 'utf8');
-  const labelled = (text.match(/^\s*label:/gm) ?? []).length;
-  if (labelled < 5) {
+  // The rule guards against a forgotten or empty drawing, not against a simple
+  // one: a section is a single outline and is still a real wireframe. So the bar
+  // is "an outline plus something else", not a shape count that punishes
+  // drawings of simple objects.
+  const shapes = (text.match(/<(path|rect|line|circle|ellipse|polyline|polygon)\b/g) ?? []).length;
+  if (shapes < 5 || !/<path\b/.test(text)) {
     errors.push(
-      `src/figures/${figure}.astro: ${labelled} labelled parts — a plate with fewer than five is not a construction drawing`
+      `src/figures/${figure}.astro: ${shapes} drawn elements and ${/<path\b/.test(text) ? 'an' : 'no'} outline path — the drawing looks unfinished`
     );
   }
 }

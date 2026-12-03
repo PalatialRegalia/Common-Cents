@@ -1,72 +1,8 @@
 ---
-import Blueprint from '../components/Blueprint.astro';
-
-const parts = [
-  {
-    label: 'Backpanel foam',
-    note: 'a sheet of foam against the back; it is what the load presses into, and it is the first thing to flatten',
-    x: 630,
-    y: 150,
-    to: [630, 196] as [number, number],
-  },
-  {
-    label: 'Shoulder strap',
-    note: 'webbing over foam, with the same anchor problem as any pack: the bar-tack carries the weight',
-    x: 200,
-    y: 118,
-    to: [212, 196] as [number, number],
-  },
-  {
-    label: 'Sternum strap',
-    note: 'a thin band across the chest; it stops the straps separating on a long descent',
-    x: 252,
-    y: 246,
-    to: [236, 250] as [number, number],
-  },
-  {
-    label: 'Mesh side pocket',
-    note: 'elastic mesh, and the least durable fabric on the pack; a bottle dropped in hard is what splits it',
-    x: 240,
-    y: 334,
-    to: [288, 292] as [number, number],
-  },
-  {
-    label: 'Front pocket',
-    note: 'the stretch face panel: useful, and one more seam and zip on a bag meant to be light',
-    x: 400,
-    y: 396,
-    to: [400, 332] as [number, number],
-  },
-  {
-    label: 'Main zip',
-    note: 'the single closure the gear of the day depends on; a coil zip over a soft edge rather than a rigid one',
-    x: 450,
-    y: 118,
-    to: [450, 168] as [number, number],
-  },
-  {
-    label: 'Haul loop',
-    note: 'one webbing loop at the top, the part that gets used every time the pack leaves the ground',
-    x: 330,
-    y: 106,
-    to: [388, 158] as [number, number],
-  },
-  {
-    label: 'Body fabric',
-    note: 'the panel in section; a lightweight denier is a deliberate trade, not an oversight',
-    x: 542,
-    y: 300,
-    to: [508, 300] as [number, number],
-  },
-];
+import Wireframe from '../components/Wireframe.astro';
 ---
 
-<Blueprint
-  title="Daypack, backpanel exploded"
-  view="Front elevation · backpanel and shoulder straps separated"
-  parts={parts}
-  scope="Generic frameless daypack construction, not a drawing of the pack on this page. Fabric denier and weight are printed from the maker's specification only, never inferred from this plate."
->
+<Wireframe>
   <!-- body -->
   <path
     class="bp-line"
@@ -102,4 +38,4 @@ const parts = [
   <path class="bp-solid" d="M150 170 C190 180 198 240 186 300 L208 306 C224 240 214 178 168 158 Z" />
   <path class="bp-solid" d="M212 160 C252 172 262 236 250 302 L272 306 C288 236 272 170 230 148 Z" />
   <path class="bp-tone" d="M186 244 L280 250 L280 262 L186 256 Z" />
-</Blueprint>
+</Wireframe>

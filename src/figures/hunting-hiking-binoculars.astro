@@ -1,86 +1,8 @@
 ---
-import Blueprint from '../components/Blueprint.astro';
-
-const parts = [
-  {
-    label: 'Objective lens',
-    note: 'the big front glass; its coating and figure are what the money buys, and it is the surface most often scratched',
-    x: 80,
-    y: 120,
-    to: [110, 180] as [number, number],
-  },
-  {
-    label: 'Roof prism',
-    note: 'two prisms folding the image, cut open here; the prism, not the lens, is what makes a barrel slim',
-    x: 196,
-    y: 120,
-    to: [196, 198] as [number, number],
-  },
-  {
-    label: 'Focusing lens',
-    note: 'the element that moves when you turn the wheel; the mechanism that carries it is a wear point',
-    x: 300,
-    y: 120,
-    to: [312, 196] as [number, number],
-  },
-  {
-    label: 'Eyepiece',
-    note: 'the rear glass you look through; eye relief is set here, which is why glasses wearers care about it',
-    x: 382,
-    y: 120,
-    to: [382, 196] as [number, number],
-  },
-  {
-    label: 'Eyecup',
-    note: 'rubber or twist-up; the part that hits the face and the part that tears first',
-    x: 444,
-    y: 120,
-    to: [424, 196] as [number, number],
-  },
-  {
-    label: 'Hinge and bridge',
-    note: 'the joint the two barrels pivot on to set the eye width; a hinge that loosens turns a binocular into two monoculars',
-    x: 200,
-    y: 336,
-    to: [200, 286] as [number, number],
-  },
-  {
-    label: 'Focus wheel',
-    note: 'one central wheel moving both focusing lenses; the only control a hunter works with gloves on',
-    x: 320,
-    y: 348,
-    to: [320, 288] as [number, number],
-  },
-  {
-    label: 'Dioptre ring',
-    note: 'the adjustable eyepiece that corrects a difference between your eyes; it must hold its setting',
-    x: 430,
-    y: 330,
-    to: [360, 240] as [number, number],
-  },
-  {
-    label: 'Rubber armour',
-    note: 'the outer skin, shown dashed around the barrel; it absorbs knocks and hides the chassis it covers',
-    x: 118,
-    y: 322,
-    to: [100, 258] as [number, number],
-  },
-  {
-    label: 'Tripod socket',
-    note: 'the threaded bush under the bridge; the part that makes glass shareable on a rest',
-    x: 268,
-    y: 350,
-    to: [268, 300] as [number, number],
-  },
-];
+import Wireframe from '../components/Wireframe.astro';
 ---
 
-<Blueprint
-  title="10x42 roof-prism binocular, cutaway"
-  view="Half section through one barrel · eyepiece end to the right"
-  parts={parts}
-  scope="Generic roof-prism construction, not a drawing of the binocular on this page. Optical figures — magnification, objective size, field of view — are quoted from the maker, never measured off this plate."
->
+<Wireframe>
   <!-- barrel outline -->
   <path class="bp-line" d="M96 172 L320 186 L366 194 L366 246 L320 254 L96 272 Z" />
 
@@ -118,4 +40,4 @@ const parts = [
 
   <!-- armour, dashed around the barrel -->
   <path class="bp-hidden" d="M86 164 L322 178 L376 188 L376 252 L322 262 L86 280" />
-</Blueprint>
+</Wireframe>

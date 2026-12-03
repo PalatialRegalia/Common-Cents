@@ -1,72 +1,8 @@
 ---
-import Blueprint from '../components/Blueprint.astro';
-
-const parts = [
-  {
-    label: 'Coated body fabric',
-    note: 'the tube of the bag; on a duffel this face takes the van floor, and the coating is what stops it drinking water',
-    x: 62,
-    y: 150,
-    to: [160, 216] as [number, number],
-  },
-  {
-    label: 'End panel',
-    note: 'one piece closing the tube, lifted off here; the seam around it is the largest seam on the bag',
-    x: 660,
-    y: 344,
-    to: [660, 320] as [number, number],
-  },
-  {
-    label: 'Wrap-around handle',
-    note: 'webbing that continues under the bag, so the load is carried by the strap rather than by a stitch line',
-    x: 280,
-    y: 116,
-    to: [280, 176] as [number, number],
-  },
-  {
-    label: 'Box-X stitch',
-    note: 'magnified: a box with an X inside, the stitch pattern that stops a webbing end from pulling out',
-    x: 556,
-    y: 96,
-    to: [600, 112] as [number, number],
-  },
-  {
-    label: 'Coil zipper',
-    note: 'a continuous coil rather than interlocking metal teeth; it bends around a soft corner without kinking',
-    x: 100,
-    y: 274,
-    to: [200, 212] as [number, number],
-  },
-  {
-    label: 'Slider and pull',
-    note: 'the moving part, and the only part of the bag that wears out with use rather than abuse',
-    x: 430,
-    y: 152,
-    to: [360, 208] as [number, number],
-  },
-  {
-    label: 'D-ring',
-    note: 'a metal ring on a webbing tab: the anchor for a shoulder strap, and a stress point in its own right',
-    x: 62,
-    y: 320,
-    to: [146, 282] as [number, number],
-  },
-  {
-    label: 'Base panel',
-    note: 'the second layer at the bottom; an unstructured bag has nothing else there to protect the fabric',
-    x: 300,
-    y: 396,
-    to: [300, 332] as [number, number],
-  },
-];
+import Wireframe from '../components/Wireframe.astro';
 ---
 
-<Blueprint
-  title="Overbuilt duffel, end panel exploded"
-  view="Side elevation · end panel and stitch detail separated"
-  parts={parts}
-  scope="Generic soft-sided duffel construction, not a drawing of the duffel on this page. Fabric weight, zip size and hardware are printed only where the maker publishes them."
->
+<Wireframe>
   <!-- body tube -->
   <rect class="bp-solid" x="120" y="200" width="440" height="140" rx="18" />
 
@@ -99,4 +35,4 @@ const parts = [
   <path class="bp-edge" d="M618 96 L698 144 M698 96 L618 144" />
   <path class="bp-edge" d="M614 90 L702 90 M614 150 L702 150" />
   <line class="bp-hidden" x1="600" y1="120" x2="558" y2="196" />
-</Blueprint>
+</Wireframe>

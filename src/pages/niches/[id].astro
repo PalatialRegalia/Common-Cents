@@ -48,7 +48,23 @@ const whyPairs = d.axesWhy;
 const Figure = figureFor(niche.id);
 ---
 
-<Base title={d.title} description={`${d.job} What breaks, which materials matter, and what is worth buying.`}>
+<Base
+  title={d.title}
+  description={`${d.job} What breaks, which materials matter, and what is worth buying.`}
+  mainClass="niche-page"
+>
+  {
+    /* A hairline wireframe, set into the empty right-hand space behind the
+       opening text. Decorative: it carries no numbers and no caption, and it is
+       hidden from assistive tech, so it cannot be mistaken for a labelled
+       diagram of either product. */
+    Figure && (
+      <div class="niche-wire" aria-hidden="true">
+        <Figure />
+      </div>
+    )
+  }
+
   <p class="stamp"><a href="/niches/">Niches</a> / {d.title}</p>
   <h1>{d.title}</h1>
   <p class="muted">
@@ -64,24 +80,6 @@ const Figure = figureFor(niche.id);
     skipIf={d.verdict.skipIf}
     orderSentence={d.orderSentence}
   />
-
-  <h2>How it is built</h2>
-  {
-    Figure ? (
-      <>
-        <p class="callout">
-          Construction drawing, not product photography: the parts that decide the scores on this
-          page, numbered so the failure evidence below can name them.
-        </p>
-        <Figure />
-      </>
-    ) : (
-      <p class="callout">
-        No drawing has been made for this niche yet. That is a gap on the site, not a claim about
-        how the product is built.
-      </p>
-    )
-  }
 
   <h2>What usually breaks</h2>
   {

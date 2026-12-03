@@ -1,79 +1,8 @@
 ---
-import Blueprint from '../components/Blueprint.astro';
-
-const parts = [
-  {
-    label: 'Tip',
-    note: 'where the edge meets the spine; the first place a tip-down drop bends or chips',
-    x: 40,
-    y: 178,
-    to: [62, 238] as [number, number],
-  },
-  {
-    label: 'Spine',
-    note: 'the unsharpened back of the blade, and the part you rest a guiding hand on',
-    x: 200,
-    y: 146,
-    to: [200, 219] as [number, number],
-  },
-  {
-    label: 'Edge and bevel',
-    note: 'two ground faces meeting at the edge; the bevel is what sharpening restores',
-    x: 300,
-    y: 350,
-    to: [300, 288] as [number, number],
-  },
-  {
-    label: 'Heel',
-    note: 'the back corner of the edge, where the cutting starts on a board and where a chip shows first',
-    x: 398,
-    y: 372,
-    to: [424, 291] as [number, number],
-  },
-  {
-    label: 'Bolster',
-    note: 'the thick joint between blade and handle; forged knives carry it into the blade',
-    x: 486,
-    y: 206,
-    to: [446, 230] as [number, number],
-  },
-  {
-    label: 'Full tang',
-    note: 'blade steel running the length of the handle, exposed here because the scales are lifted off',
-    x: 604,
-    y: 206,
-    to: [604, 234] as [number, number],
-  },
-  {
-    label: 'Handle scale',
-    note: 'one of two slabs fixed to the tang; a moulded scale cannot be re-riveted, a riveted one can loosen',
-    x: 722,
-    y: 138,
-    to: [692, 158] as [number, number],
-  },
-  {
-    label: 'Rivet',
-    note: 'passes through scale, tang and second scale; the joint that eventually works loose',
-    x: 622,
-    y: 68,
-    to: [640, 96] as [number, number],
-  },
-  {
-    label: 'Butt',
-    note: 'the end of the handle; the surface that takes the force in a two-handed chop',
-    x: 722,
-    y: 248,
-    to: [700, 243] as [number, number],
-  },
-];
+import Wireframe from '../components/Wireframe.astro';
 ---
 
-<Blueprint
-  title="8-inch chef's knife, exploded"
-  view="Side elevation · handle exploded on the rivet axis"
-  parts={parts}
-  scope="Generic construction for a forged or stamped chef's knife, not a drawing of either product on this page. Nothing here is measured; a blade length printed on a product page comes from that page, never from this plate."
->
+<Wireframe>
   <!-- construction: the rivet axis the handle parts are exploded along -->
   <line class="bp-centre" x1="452" y1="96" x2="452" y2="344" />
   <line class="bp-centre" x1="576" y1="70" x2="576" y2="120" />
@@ -107,8 +36,4 @@ const parts = [
   <line class="bp-hidden" x1="640" y1="102" x2="640" y2="252" />
 
   <!-- blade length, the one dimension worth marking -->
-  <line class="bp-dim" x1="62" y1="250" x2="62" y2="400" />
-  <line class="bp-dim" x1="424" y1="300" x2="424" y2="400" />
-  <line class="bp-dim" x1="62" y1="394" x2="424" y2="394" marker-start="url(#bp-arrow)" marker-end="url(#bp-arrow)" />
-  <text class="bp-note" x="243" y="388" text-anchor="middle">8 in · 203 mm nominal</text>
-</Blueprint>
+</Wireframe>

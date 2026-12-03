@@ -46,8 +46,8 @@ over `http://`, which is what `dev` and `preview` do.
 | Path | What it is |
 | --- | --- |
 | `src/content/niches/*.md` | One page per buying job. Picks exactly five axes. |
-| `src/figures/<niche>.astro` | One construction plate per niche, keyed by niche id. |
-| `src/components/Blueprint.astro` | The plate frame: sheet, grid, numbered callouts, legend. |
+| `src/figures/<niche>.astro` | One background wireframe per niche, keyed by niche id. |
+| `src/components/Wireframe.astro` | The SVG wrapper: no frame, no labels, no legend. |
 | `src/content/products/*.md` | One page per model or named variant. Scores + basis sentences. |
 | `src/content/brands/*.md` | Warranty scope, claim steps, exclusions, conflicts. |
 | `src/content/materials/*.md` | Short material explainers. |
@@ -67,12 +67,11 @@ single-product pages: each cycle adds one new niche **and** lifts one thin niche
 
 1. Create `src/content/niches/<slug>.md`. Pick exactly five axes from the nine allowed, and write one
    sentence per axis explaining why it matters for that job.
-2. Create `src/figures/<slug>.astro` — the construction plate. Pass a `parts` array where each entry
-   has a `label`, a `note`, the balloon position (`x`, `y`) and the point it names (`to`). The frame
-   generates the balloons and the legend from that one array, so numbering cannot drift; a plate with
-   fewer than five labelled parts, or no plate at all, fails the build. Keep the drawing schematic:
-   no measured dimensions — the only size marks allowed are nominal ones the category is sold by
-   (an 8-inch blade, a 12-inch pan), and the plate's `scope` line must say it is not to scale.
+2. Create `src/figures/<slug>.astro` — the background wireframe. Draw it with `<path>`, `<rect>`,
+   `<line>` and `<circle>` inside `<Wireframe>`; a niche with no drawing, or a drawing keyed to a
+   niche id that does not exist, fails the build. It is decoration, so it carries no labels, no
+   dimensions and no fills: the stylesheet turns every shape into a hairline, drops it behind the
+   text, and hides it below 960px and in print.
 3. Set `verdict.best` to a product id, or omit it. A pick is only rendered if that product is ranked.
 4. Say in one sentence what the order is for ("Ranked for hard field use, not for lowest price").
 5. Leave `thinComparison: true` until more than one product is ranked.
@@ -92,7 +91,7 @@ single-product pages: each cycle adds one new niche **and** lifts one thin niche
 - a score without a basis sentence
 - a rank number on an unranked product, or a ranked product without a rank
 - a link id, brand id, niche id or price id that does not exist
-- a niche with no construction plate, or a plate keyed to a niche id that does not exist
+- a niche with no wireframe, or a drawing keyed to a niche id that does not exist
 - a raw URL or an affiliate tag inside a Markdown content file
 - a price older than 90 days (`--strict`)
 

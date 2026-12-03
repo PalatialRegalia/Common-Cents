@@ -1,72 +1,8 @@
 ---
-import Blueprint from '../components/Blueprint.astro';
-
-const parts = [
-  {
-    label: 'Grab handle',
-    note: 'stitched through the body and the lining together; the handle takes the whole weight of a packed bag',
-    x: 410,
-    y: 104,
-    to: [410, 132] as [number, number],
-  },
-  {
-    label: 'Main zipper',
-    note: 'the part owner reports cluster on, ahead of the fabric; a failed slider or a torn tape is a bag with one compartment instead of two',
-    x: 240,
-    y: 240,
-    to: [298, 252] as [number, number],
-  },
-  {
-    label: 'Zipper tape and binding',
-    note: 'the tape is sewn to the body, and this seam is where a track tears away from the fabric',
-    x: 240,
-    y: 302,
-    to: [300, 318] as [number, number],
-  },
-  {
-    label: 'Clamshell body',
-    note: 'one opening that lays the whole bag flat; fewer openings means fewer seams to fail',
-    x: 430,
-    y: 396,
-    to: [430, 352] as [number, number],
-  },
-  {
-    label: 'Shoulder-strap pad',
-    note: 'padded and bar-tacked at the anchor; the anchor, not the foam, is what lets go',
-    x: 680,
-    y: 168,
-    to: [600, 190] as [number, number],
-  },
-  {
-    label: 'Webbing and adjuster',
-    note: 'nylon webbing through a metal or plastic ladder lock; the wear part you can replace yourself',
-    x: 680,
-    y: 336,
-    to: [608, 334] as [number, number],
-  },
-  {
-    label: 'Bar-tack',
-    note: 'the dense stitch block where a strap meets the body; a single row of stitching there is the cheapest thing a maker can skip',
-    x: 240,
-    y: 178,
-    to: [324, 192] as [number, number],
-  },
-  {
-    label: 'Bottom panel',
-    note: 'the face that touches the ground and the truck bed; double-layered on bags built for this job',
-    x: 250,
-    y: 392,
-    to: [300, 350] as [number, number],
-  },
-];
+import Wireframe from '../components/Wireframe.astro';
 ---
 
-<Blueprint
-  title="Carry-all rucksack, front panel exploded"
-  view="Front elevation · clamshell panel lifted off, strap assembly separated"
-  parts={parts}
-  scope="Generic simple-construction rucksack, not a drawing of either pack on this page. Fabric denier, zip size and strap hardware differ by model and are printed only where the maker publishes them."
->
+<Wireframe>
   <!-- front panel, lifted off to the left -->
   <path class="bp-solid" d="M300 170 L206 152 L196 332 L300 344 Z" />
   <line class="bp-hidden" x1="300" y1="176" x2="262" y2="168" />
@@ -103,4 +39,4 @@ const parts = [
   <!-- bar-tack, magnified at the anchor -->
   <rect class="bp-edge" x="316" y="186" width="14" height="10" />
   <path class="bp-edge" d="M316 186 L330 196 M330 186 L316 196" />
-</Blueprint>
+</Wireframe>

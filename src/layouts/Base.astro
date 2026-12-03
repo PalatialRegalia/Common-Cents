@@ -5,9 +5,11 @@ import { SITE } from '../lib/site';
 interface Props {
   title: string;
   description?: string;
+  /** Extra class on <main>, for a page that needs its own positioning context. */
+  mainClass?: string;
 }
 
-const { title, description = SITE.description } = Astro.props;
+const { title, description = SITE.description, mainClass } = Astro.props;
 
 // Don't render "Common Cents · Common Cents" on the home page.
 const pageTitle = title === SITE.name ? title : `${title} · ${SITE.name}`;
@@ -44,7 +46,7 @@ const nav = [
       </div>
     </header>
 
-    <main id="main" class="wrap">
+    <main id="main" class:list={['wrap', mainClass]}>
       <slot />
     </main>
 

@@ -1,86 +1,8 @@
 ---
-import Blueprint from '../components/Blueprint.astro';
-
-const parts = [
-  {
-    label: 'Scale',
-    note: 'the outer slab, and the only part you see; it holds the toothpick and the tweezers in slots',
-    x: 700,
-    y: 62,
-    to: [618, 72] as [number, number],
-  },
-  {
-    label: 'Toothpick',
-    note: 'a friction-fit plastic strip: no spring, no pin, and it falls out when the scale is worn',
-    x: 400,
-    y: 32,
-    to: [440, 44] as [number, number],
-  },
-  {
-    label: 'Tweezers',
-    note: 'the second slot part; both are the first things lost, which is why replacement sets are sold',
-    x: 570,
-    y: 26,
-    to: [536, 44] as [number, number],
-  },
-  {
-    label: 'Main blade',
-    note: 'one layer, one pivot: the simplest tool in the stack and the one that gets used most',
-    x: 600,
-    y: 96,
-    to: [560, 118] as [number, number],
-  },
-  {
-    label: 'Wood saw',
-    note: 'a separate layer with its own spring; on a pocket tool it cuts small wood, not firewood',
-    x: 600,
-    y: 148,
-    to: [560, 158] as [number, number],
-  },
-  {
-    label: 'Scissors',
-    note: 'two blades, a bow spring and a pivot of their own; the most moving parts in the stack',
-    x: 360,
-    y: 248,
-    to: [360, 220] as [number, number],
-  },
-  {
-    label: 'Backspring',
-    note: 'one leaf spring per layer, inside the frame; the tension that keeps a tool open or shut',
-    x: 600,
-    y: 252,
-    to: [560, 242] as [number, number],
-  },
-  {
-    label: 'Can opener and screwdriver',
-    note: 'the opener layer: a hook, a lever and a 3 mm driver, stacked to share one spring',
-    x: 360,
-    y: 322,
-    to: [348, 288] as [number, number],
-  },
-  {
-    label: 'Pivot bushing',
-    note: 'every layer pivots on the same two rivets; grit here is what makes a tool stiff, not the blades',
-    x: 106,
-    y: 300,
-    to: [166, 277] as [number, number],
-  },
-  {
-    label: 'Key ring',
-    note: 'the lug is a hole through the scale, so it cannot pull out the way a screwed-on clip can',
-    x: 86,
-    y: 322,
-    to: [136, 319] as [number, number],
-  },
-];
+import Wireframe from '../components/Wireframe.astro';
 ---
 
-<Blueprint
-  title="Pocket multitool knife, layer stack"
-  view="Side elevation · layers separated on the pivot axis"
-  parts={parts}
-  scope="The layer order, not a count: which tools a model carries, and in what order, differs between models in the same family. Nothing here is measured."
->
+<Wireframe>
   <!-- the two rivets the whole stack pivots on -->
   <line class="bp-centre" x1="170" y1="52" x2="170" y2="342" />
   <line class="bp-centre" x1="600" y1="52" x2="600" y2="342" />
@@ -126,4 +48,4 @@ const parts = [
   <rect class="bp-solid" x="150" y="308" width="470" height="22" rx="6" />
   <circle class="bp-edge" cx="170" cy="319" r="6" />
   <circle class="bp-solid" cx="136" cy="319" r="9" />
-</Blueprint>
+</Wireframe>

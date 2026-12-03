@@ -1,0 +1,9 @@
+---
+// A background wireframe, not a figure with a caption: no sheet, no frame, no
+// numbers, no legend. Decoration, so it is hidden from assistive tech and cannot
+// be clicked, selected or focused. Geometry comes from src/figures/<niche>.astro,
+// and every shape inside is turned into a hairline by .niche-wire in global.css.
+---
+<svg class="wire" viewBox="0 0 760 420" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <slot />
+</svg>

@@ -1,65 +1,8 @@
 ---
-import Blueprint from '../components/Blueprint.astro';
-
-const parts = [
-  {
-    label: 'Jaw tips',
-    note: 'the part that reaches into a nut; the drawn gap is the shape of the opening, not a capacity figure',
-    x: 56,
-    y: 118,
-    to: [124, 152] as [number, number],
-  },
-  {
-    label: 'Self-locking teeth',
-    note: 'angled so the grip tightens as the handles close; that is the difference between these and a plain wrench',
-    x: 258,
-    y: 128,
-    to: [250, 186] as [number, number],
-  },
-  {
-    label: 'Box joint',
-    note: 'the rectangular joint two forged halves run through; play here is what a worn-out pair feels like',
-    x: 470,
-    y: 172,
-    to: [414, 194] as [number, number],
-  },
-  {
-    label: 'Push-button adjuster',
-    note: 'lifted out here with its spring: press to slide the jaw, release and the setting locks',
-    x: 300,
-    y: 330,
-    to: [386, 300] as [number, number],
-  },
-  {
-    label: 'Adjustment steps',
-    note: 'the serrated channel inside the joint; the number of positions is a published figure, the wear is not',
-    x: 500,
-    y: 336,
-    to: [424, 236] as [number, number],
-  },
-  {
-    label: 'Gripping face',
-    note: 'a second set of teeth in the jaw channel, for pipe and round stock',
-    x: 150,
-    y: 336,
-    to: [150, 252] as [number, number],
-  },
-  {
-    label: 'Forged handles',
-    note: 'one forging per half, no pivot but the box joint; the coating is cosmetic and the teeth are hardened',
-    x: 620,
-    y: 92,
-    to: [624, 158] as [number, number],
-  },
-];
+import Wireframe from '../components/Wireframe.astro';
 ---
 
-<Blueprint
-  title="Water-pump pliers, jaws open"
-  view="Side elevation · push-button adjuster exploded"
-  parts={parts}
-  scope="Generic water-pump plier construction, not a measured drawing of either Knipex tool on this page. Jaw capacity and adjustment positions are printed only where the maker publishes them."
->
+<Wireframe>
   <!-- one forged half: upper jaw, lower handle -->
   <path class="bp-solid" d="M120 150 L300 168 L392 196 L700 300 L700 318 L404 214 L300 196 L130 168 Z" />
 
@@ -86,4 +29,4 @@ const parts = [
   <circle class="bp-solid" cx="388" cy="292" r="11" />
   <path class="bp-edge" d="M388 281 L388 268 M380 268 L396 268 M382 262 L394 262" />
   <line class="bp-hidden" x1="388" y1="281" x2="388" y2="270" />
-</Blueprint>
+</Wireframe>

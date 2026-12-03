@@ -1,93 +1,8 @@
 ---
-import Blueprint from '../components/Blueprint.astro';
-
-const parts = [
-  {
-    label: 'Bezel and lens',
-    note: 'the front seal and the glass; a scratched lens costs light, not reliability',
-    x: 76,
-    y: 138,
-    to: [76, 196] as [number, number],
-  },
-  {
-    label: 'Reflector',
-    note: 'shapes the beam; the part that decides whether the light is a spot or a flood',
-    x: 154,
-    y: 146,
-    to: [154, 202] as [number, number],
-  },
-  {
-    label: 'Emitter board',
-    note: 'the LED on its metal-core board, pressed to the body for heat; the hottest small part in the light',
-    x: 202,
-    y: 112,
-    to: [202, 214] as [number, number],
-  },
-  {
-    label: 'Potted driver',
-    note: 'the circuit board, filled with potting compound so a drop cannot shake a solder joint loose',
-    x: 238,
-    y: 136,
-    to: [238, 208] as [number, number],
-  },
-  {
-    label: 'O-ring',
-    note: 'the seal at every joint that opens; a dry or nicked O-ring is the usual path for water',
-    x: 266,
-    y: 106,
-    to: [266, 214] as [number, number],
-  },
-  {
-    label: 'Body and knurling',
-    note: 'the tube that carries the cell and the heat; knurling is what stops the hand slipping when wet',
-    x: 318,
-    y: 150,
-    to: [318, 202] as [number, number],
-  },
-  {
-    label: 'Cell',
-    note: 'one rechargeable or primary cell; contacts at both ends are part of the circuit, not a detail',
-    x: 424,
-    y: 140,
-    to: [424, 204] as [number, number],
-  },
-  {
-    label: 'Mechanical switch',
-    note: 'a forward clicky with no electronics in the path; the reason a dead-simple light still lights',
-    x: 500,
-    y: 140,
-    to: [500, 196] as [number, number],
-  },
-  {
-    label: 'Tailcap',
-    note: 'threads, another O-ring and the switch housing; the joint that gets opened most often',
-    x: 552,
-    y: 122,
-    to: [552, 202] as [number, number],
-  },
-  {
-    label: 'Tail spring',
-    note: 'takes up the cell length and keeps contact under recoil and drops',
-    x: 606,
-    y: 152,
-    to: [606, 222] as [number, number],
-  },
-  {
-    label: 'Pocket clip',
-    note: 'a wear part: bent clips are the most common owner complaint that is not about the light itself',
-    x: 336,
-    y: 110,
-    to: [336, 172] as [number, number],
-  },
-];
+import Wireframe from '../components/Wireframe.astro';
 ---
 
-<Blueprint
-  title="Single-cell EDC flashlight, exploded"
-  view="Longitudinal section · parts separated along the cell axis"
-  parts={parts}
-  scope="Generic single-cell light construction, not a drawing of either product on this page. Whether a specific light is potted, and what its switch is rated for, is recorded on that product's page only where the maker states it."
->
+<Wireframe>
   <!-- the cell axis every part is threaded on -->
   <line class="bp-centre" x1="44" y1="230" x2="736" y2="230" />
 
@@ -138,4 +53,4 @@ const parts = [
 
   <!-- clip, above the body -->
   <path class="bp-solid" d="M300 202 C300 182 314 172 334 172 L362 172 L362 182 L338 182 C322 182 312 190 312 202 Z" />
-</Blueprint>
+</Wireframe>

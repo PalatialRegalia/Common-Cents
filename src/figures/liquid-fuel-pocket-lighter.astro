@@ -1,72 +1,8 @@
 ---
-import Blueprint from '../components/Blueprint.astro';
-
-const parts = [
-  {
-    label: 'Lid',
-    note: 'one pressing with the case, on a single hinge; the seam is not a seal and the fuel will leave through it',
-    x: 604,
-    y: 330,
-    to: [558, 342] as [number, number],
-  },
-  {
-    label: 'Hinge',
-    note: 'the only moving joint in the object, and the part the factory rebuilds when it wears; a loose lid is the usual end of a working lighter',
-    x: 520,
-    y: 254,
-    to: [444, 300] as [number, number],
-  },
-  {
-    label: 'Chimney',
-    note: 'the perforated wind guard around the wick; it is what keeps a flame alive in moving air, and it is not sealed',
-    x: 240,
-    y: 150,
-    to: [316, 164] as [number, number],
-  },
-  {
-    label: 'Wick',
-    note: 'cotton, fed through the packing and trimmed by the user; replaceable in minutes with no tools',
-    x: 240,
-    y: 96,
-    to: [350, 112] as [number, number],
-  },
-  {
-    label: 'Flint wheel',
-    note: 'the hardened wheel that shaves the flint; a wheel worn smooth is a lighter that will not light',
-    x: 560,
-    y: 150,
-    to: [458, 158] as [number, number],
-  },
-  {
-    label: 'Flint',
-    note: 'a consumable, and the reason the lighter is not permanently fuelled or permanently sparking',
-    x: 560,
-    y: 206,
-    to: [460, 194] as [number, number],
-  },
-  {
-    label: 'Flint spring and screw',
-    note: 'the screw that doubles as the floor of the flint tube; it lifts for a flint change and takes the whole spring with it',
-    x: 604,
-    y: 240,
-    to: [516, 192] as [number, number],
-  },
-  {
-    label: 'Case body',
-    note: 'the fuel reservoir, drawn open at the top; a case that is not sealed is why this lighter needs refilling weekly, not yearly',
-    x: 250,
-    y: 350,
-    to: [304, 350] as [number, number],
-  },
-];
+import Wireframe from '../components/Wireframe.astro';
 ---
 
-<Blueprint
-  title="Liquid-fuel pocket lighter, insert withdrawn"
-  view="Side elevation · insert lifted out of the case, lid exploded"
-  parts={parts}
-  scope="Generic flip-top petrol lighter construction, not a drawing of either lighter on this page. Fuel capacity, burn time and finish are properties of a specific model and are not inferred from this plate."
->
+<Wireframe>
   <!-- case body -->
   <path class="bp-solid" d="M300 290 L420 290 L420 386 C420 392 414 396 408 396 L312 396 C306 396 300 392 300 386 Z" />
 
@@ -96,4 +32,4 @@ const parts = [
   <rect class="bp-solid" x="436" y="296" width="16" height="12" rx="5" />
   <rect class="bp-solid" x="404" y="282" width="18" height="12" rx="5" />
   <line class="bp-hidden" x1="434" y1="302" x2="422" y2="288" />
-</Blueprint>
+</Wireframe>
