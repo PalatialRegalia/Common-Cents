@@ -19,17 +19,20 @@ of "most searched" would be invented, and this file will not do that.
 
 ## The build rule
 
-Each cycle does **two** things:
+A niche is published when it has **three** sourced products, compared on its five axes. Two products is a
+pair, not a comparison; one is a product page with a niche written around it.
 
-- **one new niche** from Tier A, with at least two ranked products
-- **one thin niche lifted** from one product to two
+Each cycle therefore does one of two things:
+
+- **one new niche** from Tier A, built straight to three products
+- **one thin niche lifted** to the floor of three
 
 That keeps breadth growing without leaving a trail of single-product pages, which is the failure mode
 that makes a directory feel empty.
 
 ## Definition of done for a niche
 
-- two or more products ranked against each other, each with five scored axes and a basis sentence
+- three or more products ranked against each other, each with five scored axes and a basis sentence
 - every price verified from a primary source with a check date, and a purchase link (affiliate if a
   programme exists, manufacturer otherwise)
 - warranty terms, claim steps, exclusions and postage captured on the brand page
@@ -63,18 +66,33 @@ that makes a directory feel empty.
 | Wallet (bifold) | already researched in the source notes (Saddleback) |
 | EDC pen | already researched in the source notes (Fisher Space Pen) |
 
-## Tier C — finish before starting new niches
+## Coverage floor — three products per niche
 
-Existing niches with only one product. Each of these is a page that currently says "comparison is thin".
+Current state, and what the next product is. A storefront that blocks automated checks is not a dead end,
+but it costs a manual price capture, so those sit last.
 
-| Niche | Have | Add |
-| --- | --- | --- |
-| EDC flashlight | Malkoff MDX2 M61 at $194.99 | **Fenix PD36R V2.0 verified at $99.95** (Shopify price confirmed) — blocked only on Fenix's warranty text, which needs a Firecrawl pass because the storefront refuses direct requests |
-| Traditional folding hunter | Buck 110 | a rival with a verifiable warranty — Case's warranty pages returned 404, Buck 119's steel is client-rendered; find a US source or leave it single |
-| Overbuilt duffel | Red Oxx Air Boss | Filson or a verified alternative |
-| Carry-all rucksack | GORUCK GR1 | Mystery Ranch 2DAP — their storefront is not Shopify, so the price needs a Firecrawl pass |
-| Binoculars | Vortex Diamondback HD 10x42 | a rival plus the chassis spec that keeps Vortex's durability at n/a |
-| Small protective case | Pelican 1200 | a second case, and Pelican's operative warranty text |
+| Niche | Have | Next product | Status |
+| --- | --- | --- | --- |
+| EDC flashlight | 3 | — | at floor |
+| Hard-use camp knife | 3 | — | at floor |
+| Pocket multitool knife | 3 | — | at floor |
+| Trail water bottle | 3 | — | at floor |
+| Hiking socks | 3 | — | at floor |
+| Pocket pliers | 2 | Knipex Cobra 150 mm — capacity beats the 125 mm at the same price, so it enters at #1 and renumbers the niche | queued (feed readable) |
+| Liquid-fuel pocket lighter | 2 | Zippo 1941 Replica | queued (feed readable) |
+| Hot-drink vacuum bottle | 2 | Stanley Classic 1.1 qt | queued (feed readable) |
+| Chefs knife (8 in) | 2 | Wüsthof Classic Ikon 8 in — same job, different handle geometry | queued (feed readable) |
+| Carry-all rucksack | 2 | GORUCK GR2 26L | queued (feed readable) |
+| Cast iron skillet (12 in) | 2 | needs a third *12-inch* maker: Lodge and Stargazer are already here | queued (needs a readable 12 in storefront) |
+| Daypacks | 1 | GORUCK Bullet Ruck 15L, plus one more | blocked on Osprey/Mystery Ranch storefronts |
+| Binoculars | 1 | a second 10x42 | blocked: Vortex product feed returns 404 |
+| Overbuilt duffel | 1 | GORUCK Kit Bag, plus one more | blocked: Red Oxx returns 403, Mystery Ranch 404 |
+| Small protective case | 1 | Pelican 1120 or 1450 | blocked: Pelican returns 403 — manual capture |
+| Traditional folding hunter | 1 | Buck 112 Ranger | blocked: Buck returns 404 — manual capture |
+
+The five niches at the floor were lifted by adding: Fenix E12 V3.0, Gerber LMF II Infantry, Leatherman
+Skeletool, Klean Kanteen 40oz Wide, Darn Tough Hiker Boot Full Cushion. Every price above came from the
+maker's own product feed on 2026-12-02 and re-verified by `npm run prices:check`.
 
 ## Known dead ends
 

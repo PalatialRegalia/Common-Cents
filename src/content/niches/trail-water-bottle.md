@@ -13,24 +13,27 @@ verdict:
   best: kleankanteen-27oz
   cheaper: nalgene-32oz
   skipIf: "You count grams, you need the full 32 oz, or you want a hot drink to stay hot."
-orderSentence: "Ranked for surviving years of drops on rock, not for the lowest weight. Two bottles are sourced: steel wins on longevity and loses on grams, plastic wins on price and loses on impact."
+orderSentence: "Ranked for surviving years of drops on rock, not for the lowest weight. Three bottles are sourced: steel wins on longevity and loses on grams, plastic wins on price and loses on impact, and the largest steel bottle loses on both."
 thinComparison: false
 lastReviewed: 2026-12-01
 ---
 
 ## The trade, stated plainly
 
-The two bottles here disagree in an honest way. The 27 oz steel bottle weighs 213.6 g and will dent
+The bottles here disagree in an honest way. The 27 oz steel bottle weighs 213.6 g and will dent
 rather than crack; the 32 oz plastic bottle weighs 177 g, costs about $9 less, and holds five more ounces.
-If you drop bottles on rock, buy steel. If you count grams or want the larger size, buy plastic.
+The 40 oz steel bottle holds eight ounces more than the plastic one and weighs 275 g doing it, for about $19 more.
+If you drop bottles on rock, buy steel. If you count grams or want the most water for the least money, buy plastic.
 
-## What neither bottle is
+## What none of these bottles is
 
-Neither is unbreakable, neither keeps a drink cold, and neither filters anything. A shatter report that
+None is unbreakable, none keeps a drink cold, and none filters anything. A shatter report that
 circulates for the 48 oz plastic size is a report about a different bottle, and this page does not borrow
 it for the 32 oz one.
 
-## What would change the order
+## What is still missing
 
-A third bottle with a verified weight and a documented warranty against leaks would make this a real
-field rather than a pair. Until then, two sourced products is what the evidence supports.
+Leak warranty terms. Two of the three brands publish a lifetime policy against defects; Nalgene's terms were
+never verified, and none of the three says plainly, in terms read for this page, whether a failed cap gasket
+counts as a defect in year five. Until that is written down, the page can rank the bottles but cannot tell you
+what a leak costs you.

@@ -12,26 +12,29 @@ axesWhy:
 verdict:
   best: darntough-1466
   skipIf: "You will not post socks back, or you are buying seconds and expecting the guarantee to cover them."
-orderSentence: "Ranked on what happens when the sock wears out, not on wool percentage. Both pairs cost $26 and both promise a lifetime; only one publishes how to claim it."
+orderSentence: "Ranked on what happens when the sock wears out, not on wool percentage. Three pairs are sourced: two carry a published lifetime claim, and only one of those publishes the steps to use it."
 thinComparison: false
 lastReviewed: 2026-12-01
 ---
 
-## A tie broken on paperwork
+## Two ties, broken on paperwork
 
-These two socks cost the same $26, both contain merino, both are made for hiking, and both carry a
-lifetime guarantee. The difference is that one brand publishes the claim form, the postage rule and a
-list of exclusions, and the other publishes the phrase "no questions asked".
+Two of these socks cost $26 and the third costs $30. All three contain merino, all three are made for hiking,
+and all three carry a lifetime guarantee. The difference is that one brand publishes the claim form, the
+postage rule and a list of exclusions, and the other publishes the phrase "no questions asked".
 
-For a product that is expected to wear out, the process is the product. That is the whole basis for the
-order, and it is a judgement about documentation rather than about knit quality.
+For a product that is expected to wear out, the process is the product. That is the whole basis for the order,
+and it is a judgement about documentation rather than about knit quality. The most expensive sock here ranks
+second because it carries the documented process in a heavier knit, not because anything suggests it lasts
+longer.
 
 ## What the wool percentage tells you
 
-One sock is 61% merino, the other 72%. That is a real difference in warmth and moisture handling. It is
-not a prediction of which heel lasts longer, and no brand publishes that.
+Two socks publish their blend: 61% and 72% merino. That is a real difference in warmth and moisture handling.
+It is not a prediction of which heel lasts longer, and no brand publishes that. The third sock's fibre
+composition is not on its product data at all, which is recorded as a gap rather than guessed.
 
-## What would change this page
+## What is still missing
 
-A third sock with a documented claim process and a verified weight. Two products is a comparison; three
-is a field.
+Sock weights and knit densities, for all three. Without them the durability scores are judgements about yarn
+and construction rather than measurements.

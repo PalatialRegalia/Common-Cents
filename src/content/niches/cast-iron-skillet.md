@@ -13,7 +13,7 @@ verdict:
   best: lodge-12-skillet
   skipIf: "You need a lighter pan, or you want the manufacturer to publish what the premium buys."
 orderSentence: "Ranked on verified specifications, not on what the premium is supposed to feel like. One pan publishes its weight and the other does not, which is a large part of why the cheap one wins."
-thinComparison: false
+thinComparison: true
 lastReviewed: 2026-12-02
 ---
 

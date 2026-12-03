@@ -14,7 +14,7 @@ verdict:
   cheaper: knipex-cobra-xs
   skipIf: "You need the smallest possible tool, or you expect either warranty to cover worn teeth."
 orderSentence: "Ranked for gripping capacity that still fits a pocket, not for compactness. $1.55 separates the two, and it buys the ability to open fasteners the smaller tool cannot."
-thinComparison: false
+thinComparison: true
 lastReviewed: 2026-12-01
 ---
 

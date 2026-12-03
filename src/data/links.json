@@ -56,7 +56,12 @@
     { "id": "aff-rei-stanley-1qt", "label": "Check price at REI", "url": "https://www.rei.com/search?q=stanley%20classic%20legendary%201%20qt&aff_id=REPLACE_ME", "affiliate": true, "retailer": "REI", "verified": false },
     { "id": "aff-rei-darntough-1466", "label": "Check price at REI", "url": "https://www.rei.com/search?q=darn%20tough%20hiker%20micro%20crew%20cushion&aff_id=REPLACE_ME", "affiliate": true, "retailer": "REI", "verified": false },
     { "id": "aff-rei-osprey-daylite-plus", "label": "Check price at REI", "url": "https://www.rei.com/search?q=osprey%20daylite%20plus&aff_id=REPLACE_ME", "affiliate": true, "retailer": "REI", "verified": false },
-    { "id": "aff-amazon-buck-110", "label": "Check price at Amazon", "url": "https://www.amazon.com/s?k=buck%20110%20folding%20hunter&aff_id=REPLACE_ME", "affiliate": true, "retailer": "Amazon", "verified": false }
+    { "id": "aff-amazon-buck-110", "label": "Check price at Amazon", "url": "https://www.amazon.com/s?k=buck%20110%20folding%20hunter&aff_id=REPLACE_ME", "affiliate": true, "retailer": "Amazon", "verified": false },
+    { "id": "fenix-e12-v3", "label": "E12 V3.0 AA flashlight page", "url": "https://www.fenixlighting.com/products/fenix-e12-v3-aa-powered-edc-flashlight", "affiliate": false, "retailer": "Fenix Lighting (US distributor)", "verified": true },
+    { "id": "gerber-lmf-ii", "label": "LMF II Infantry, black", "url": "https://www.gerbergear.com/products/lmf-ii-infantry-black-22-01629n", "affiliate": false, "retailer": "Gerber (manufacturer)", "verified": true },
+    { "id": "leatherman-skeletool", "label": "Skeletool multi-tool", "url": "https://www.leatherman.com/products/skeletool", "affiliate": false, "retailer": "Leatherman (manufacturer)", "verified": true },
+    { "id": "kleankanteen-40oz", "label": "40oz Wide with Loop Cap", "url": "https://www.kleankanteen.com/products/water-bottle-wide-mouth-40-oz", "affiliate": false, "retailer": "Klean Kanteen (manufacturer)", "verified": true },
+    { "id": "darntough-hiker-boot-full-cushion", "label": "Hiker Boot Full Cushion Midweight", "url": "https://darntough.com/products/mens-merino-wool-hiker-boot-full-cushion-midweight-hiking-socks", "affiliate": false, "retailer": "Darn Tough (manufacturer)", "verified": true }
   ]
 }
 

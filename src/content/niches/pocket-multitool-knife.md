@@ -13,22 +13,24 @@ verdict:
   best: victorinox-huntsman
   cheaper: leatherman-wingman
   skipIf: "You need pliers more than you need a saw, or you want the smallest possible tool in a pocket."
-orderSentence: "Ranked for breadth in a pocket, not for pliers strength. The Leatherman wins the warranty comparison outright and still places second, because a good warranty does not add a saw."
+orderSentence: "Ranked for breadth in a pocket, not for pliers strength. Both Leatherman tools win the warranty comparison outright and neither places first, because a good warranty does not add a saw."
 thinComparison: false
 lastReviewed: 2026-12-01
 ---
 
-## A saw versus a pair of pliers
+## A saw, a pair of pliers, and five ounces
 
-These two cost $52.00 and $49.95 and answer different halves of the same question. One fits a saw, scissors
-and drivers into 91 mm. The other fits real pliers, wire cutters and a one-hand blade into a slightly
-bigger frame and drops the saw.
+Three tools, three prices: $52.00, $49.95 and $89.95. One fits a saw, scissors and drivers into 91 mm. The
+second fits real pliers, wire cutters and a one-hand blade into a slightly bigger frame and drops the saw. The
+third drops the saw, the scissors and most of the weight, and puts pliers in a five-ounce package that clips to
+a pocket.
 
-Neither choice is wrong, which is why the order is decided on the stated job — breadth in a pocket — rather
-than on which tool is more capable in isolation.
+None of the three is wrong, which is why the order is decided on the stated job — breadth in a pocket — rather
+than on which tool is more capable in isolation. The lightest tool here is also the narrowest, and the job asks
+for breadth.
 
 ## The warranty gap is the widest on the site
 
-One policy is 25 years with a named postage rule and exclusions that anticipate rust and lost tools. The
-other is a lifetime defects warranty that starts with a retailer or country representative. That is a five
-versus three, and it did not move the ranking.
+One policy is a lifetime defects warranty that starts with a retailer or country representative. The other two
+are 25-year warranties with a named postage rule and exclusions that anticipate rust and lost tools. That is
+two fives and a three, and it did not move the ranking: a good warranty does not add a saw.

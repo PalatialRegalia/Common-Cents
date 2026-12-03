@@ -14,7 +14,7 @@ verdict:
   cheaper: victorinox-fibrox-chef
   skipIf: "You want the cheapest knife that a professional kitchen would accept, or you will not sharpen it."
 orderSentence: "Ranked for the knife you keep and sharpen for thirty years, not for the best knife per dollar. The forged knife costs more than twice as much, and what it buys is construction and a written lifetime defect warranty."
-thinComparison: false
+thinComparison: true
 lastReviewed: 2026-12-02
 ---
 

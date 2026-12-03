@@ -21,7 +21,7 @@ scores:
     score: 4
     basis: "A stated lifetime guarantee with no questions asked, but the brand publishes no claim steps or exclusion list, which costs it the top score."
 rankStatus: ranked
-rank: 2
+rank: 3
 warrantySummary: "A lifetime guarantee described as covering every pair with no questions asked, plus a 30-day return window. Claim instructions, postage responsibility and exclusions were not published in the material reviewed."
 warrantyLinkId: point6-faq
 warrantyChecked: 2026-12-01

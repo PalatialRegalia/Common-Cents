@@ -13,22 +13,23 @@ verdict:
   best: malkoff-mdx2-m61
   cheaper: fenix-pd36r
   skipIf: "You want maximum output for the money, or you need a warranty that covers the electronics in writing."
-orderSentence: "Ranked for the first thirty seconds of a problem, not for lumens. The cheaper light wins on output and the expensive one wins on the parts that stop working."
+orderSentence: "Ranked for the first thirty seconds of a problem, not for lumens. Three lights are sourced: a potted mechanical light, a rechargeable one that wins on output, and a $30 AA light that wins on simplicity and loses on brightness."
 thinComparison: false
 lastReviewed: 2026-12-02
 ---
 
-## Two philosophies, one pocket
+## Three lights, three arguments
 
 One light is a mechanical switch, two levels and a potted driver, sold on the idea that nothing between the
-battery and the emitter can come loose. The other is a rechargeable light with modes, a side switch and a
-five-year free-repair term, sold on being brighter and cheaper.
+battery and the emitter can come loose. The second is a rechargeable light with modes, a side switch and a
+five-year free-repair term, sold on being brighter and cheaper. The third is a $29.95 AA light with one tail
+switch and three levels, sold on needing nothing but a battery you can buy anywhere.
 
 The order follows the job description at the top of this page. A light you need in the dark should fail as
 rarely as possible, and complexity is the enemy of that — which is why the pricier, dimmer light still ranks
-first.
+first. The AA light is the simplest object here and ranks last, because 200 lumens is a close-range beam.
 
-## What the cheaper light does not publish
+## What the rechargeable light does not publish
 
 Whether its driver is potted. That is the single construction detail that decides whether a drop kills the
 electronics, and it is absent from the specification, so it is recorded as a gap rather than assumed either

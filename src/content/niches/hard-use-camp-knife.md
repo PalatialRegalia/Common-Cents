@@ -13,22 +13,25 @@ verdict:
   best: esee-4
   cheaper: gerber-strongarm
   skipIf: "You will not oil and dry a carbon blade after every wet trip, or you want the cheapest knife that will do the job."
-orderSentence: "Ranked for what happens when a blade breaks in the field, not for edge retention. Two knives are sourced: one buys a breakage warranty, the other buys stainless steel for roughly a third less."
+orderSentence: "Ranked for what happens when a blade breaks in the field, not for edge retention. Three knives are sourced: one buys a breakage warranty, one buys stainless steel for roughly a third less, and one buys weight and fittings for the most money."
 thinComparison: false
 lastReviewed: 2026-12-01
 ---
 
-## The two arguments in this niche
+## Three arguments in this niche
 
 One knife is 1095 carbon steel with a warranty that replaces broken blades without arguing about how they
-broke. The other is 420HC stainless at $55.51 less, made in the same country, with a defects-only
-guarantee. Everything else in this comparison follows from that split.
+broke. The second is 420HC stainless at $55.51 less, made in the same country, with a defects-only guarantee.
+The third is a 24 oz stainless survival knife at $159.99 that adds a hammering butt cap and a sheath sharpener
+and costs more than either. Everything else in this comparison follows from those three splits.
 
 Steel choice decides how you own the knife. Carbon steel takes a keener edge and rusts if you neglect it;
 stainless gives up a little sharpening response and forgives a wet pack. If you know which of those two
-people you are, the ranking is already decided.
+people you are, the ranking is already decided — the third knife does not change that question, it only
+answers a different one about mass.
 
-## What would change this page
+## What is still missing
 
-A third fixed blade with verified steel, hardness and a documented field-failure record. Two products is a
-comparison; three would make it a field.
+Blade hardness. None of the three makers publishes it, so the 420HC in two of these knives cannot be compared
+on heat treatment, and the field-failure record for all three is thin enough that this page still has no
+model-specific breakage report to point at.

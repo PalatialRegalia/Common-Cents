@@ -14,7 +14,7 @@ verdict:
   cheaper: stanley-classic-1qt
   skipIf: "You want the cheapest bottle that keeps tea warm, or you want a warranty that names the lid."
 orderSentence: "Ranked on published heat retention and on what the warranty actually covers, not on price. Two bottles are sourced; the expensive one is the only one that publishes numbers."
-thinComparison: false
+thinComparison: true
 lastReviewed: 2026-12-01
 ---
 

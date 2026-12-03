@@ -14,7 +14,7 @@ verdict:
   cheaper: exotac-titanlight
   skipIf: "You need the fuel to survive months of not being used, or you want ignition without two working hands."
 orderSentence: Ranked for repairable simplicity and low cost, not for sealing. Two products are sourced, and the second is not ranked above the first on sealing claims alone.
-thinComparison: false
+thinComparison: true
 lastReviewed: 2026-11-30
 ---
 

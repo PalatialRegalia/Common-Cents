@@ -14,7 +14,7 @@ verdict:
   cheaper: mystery-ranch-2dap
   skipIf: "You want a light pack, an organised pack, or the cheapest bag that survives abuse — the cheaper option here wins on price and loses on paperwork."
 orderSentence: "Ranked on what happens when a zipper fails in year four, not on fabric weight. The cheaper pack has the lighter 500D build and no published warranty; the dearer one publishes a guarantee that covers wear."
-thinComparison: false
+thinComparison: true
 lastReviewed: 2026-12-02
 ---
 

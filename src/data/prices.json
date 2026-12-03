@@ -556,6 +556,101 @@
           "note": "All eight colour and size combinations list at $249.00. Storefront blocks automated checks, so this is a manual reading recorded with its date."
         }
       ]
+    },
+    "fenix-e12-v3": {
+      "currency": "USD",
+      "variant": "E12 V3.0, black, single AA cell",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.fenixlighting.com/products/fenix-e12-v3-aa-powered-edc-flashlight",
+        "linkId": "fenix-e12-v3"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 29.95,
+          "available": true,
+          "method": "shopify-json (checked 2026-12-02)",
+          "note": "One variant only. MSRP is listed at $40.00, so this is a standing discount rather than a check-time anomaly."
+        }
+      ]
+    },
+    "gerber-lmf-ii": {
+      "currency": "USD",
+      "variant": "LMF II Infantry, black, partially serrated, 22-01629N",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.gerbergear.com/products/lmf-ii-infantry-black-22-01629n",
+        "linkId": "gerber-lmf-ii"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 159.99,
+          "available": true,
+          "method": "shopify-json (checked 2026-12-02)",
+          "note": "Coyote brown and FG504 green list at the same $159.99."
+        }
+      ]
+    },
+    "leatherman-skeletool": {
+      "currency": "USD",
+      "variant": "Skeletool, stainless steel",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.leatherman.com/products/skeletool",
+        "linkId": "leatherman-skeletool"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 89.95,
+          "available": true,
+          "method": "shopify-json (checked 2026-12-02)",
+          "note": "The Sublime colourway lists at $74.95 and read as sold out at check; the price here is the stainless variant."
+        }
+      ]
+    },
+    "kleankanteen-40oz": {
+      "currency": "USD",
+      "variant": "40oz Wide, brushed, loop cap, single-wall",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.kleankanteen.com/products/water-bottle-wide-mouth-40-oz",
+        "linkId": "kleankanteen-40oz"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 31.95,
+          "available": true,
+          "method": "shopify-json (checked 2026-12-02)",
+          "note": "Brushed is the only colour offered on this listing. The bottle is single-wall and not insulated."
+        }
+      ]
+    },
+    "darntough-hiker-boot-full-cushion": {
+      "currency": "USD",
+      "variant": "Men's Hiker Boot Full Cushion, midweight",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://darntough.com/products/mens-merino-wool-hiker-boot-full-cushion-midweight-hiking-socks",
+        "linkId": "darntough-hiker-boot-full-cushion"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 30,
+          "available": true,
+          "method": "shopify-json (checked 2026-12-02)",
+          "note": "Seventeen colour and size combinations, all at $30.00. Price is per pair, not per pack."
+        }
+      ]
     }
   }
 }
