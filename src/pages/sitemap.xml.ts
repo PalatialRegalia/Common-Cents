@@ -13,6 +13,8 @@ const INDEX_PAGES = [
   '/materials/',
   '/methodology/',
   '/disclosure/',
+  '/about/',
+  '/privacy/',
   '/updates/',
 ];
 

@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import { formatDate } from '../lib/site';
+
+// Written out rather than derived: this page changes when the arrangement
+// changes, not when the build runs.
+const reviewed = '2026-12-03';
+---
+
+<Base
+  title="Privacy"
+  description="This site runs no scripts, sets no cookies and collects nothing. What the affiliate links do is on this page."
+>
+  <p class="stamp"><a href="/">Home</a> / Privacy</p>
+  <h1>Privacy</h1>
+
+  <p class="prose">
+    This site is a set of static files. It runs no client-side JavaScript, sets no cookies, has no accounts,
+    no forms and no newsletter. There is nothing here to consent to, because nothing here collects anything.
+  </p>
+
+  <h2>What the site itself collects</h2>
+  <p class="prose">
+    Nothing. There is no analytics tag, no pixel, no font or script loaded from a third party, and no
+    tracking parameter on any link other than the affiliate tag described below.
+  </p>
+
+  <h2>What the server may record</h2>
+  <p class="prose">
+    Whichever machine delivers these pages may keep a standard access log — the kind that records an address,
+    a time and a page. That log belongs to the host, not to this site. The host will be named on this page
+    once the site is deployed; until then the honest answer is that the arrangement is not yet in place.
+  </p>
+
+  <h2>Affiliate links</h2>
+  <p class="prose">
+    Some outbound links carry an affiliate tag. Clicking one takes you to a retailer, and that retailer may
+    set its own cookies and applies its own privacy policy. This site receives a commission if you buy, and
+    receives nothing about you: no name, no address, no basket. Which links are affiliate links is recorded in
+    one file and <a href="/disclosure/">disclosed on the pages that carry them</a>.
+  </p>
+
+  <h2>Other outbound links</h2>
+  <p class="prose">
+    Links to manufacturers, warranty documents and dealer pages are plain links. They are not wrapped in
+    redirects and carry no tracking parameters, so following one tells the destination only what your browser
+    tells every site it visits.
+  </p>
+
+  <p class="stamp">
+    Last reviewed <b><time datetime={reviewed}>{formatDate(reviewed)}</time></b> ·
+    <a href="/about/">who runs this site</a>
+  </p>
+</Base>
