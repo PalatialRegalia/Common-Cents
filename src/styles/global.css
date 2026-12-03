@@ -8,7 +8,7 @@
   --bg-sunk: #efebe0;
   --ink: #16181a;
   --ink-2: #4a4f55;
-  --ink-3: #6f747a;
+  --ink-3: #656a70;
   --rule: #ded8ca;
   --rule-2: #c3bba9;
   --accent: #6f5c34;
@@ -216,7 +216,7 @@ code {
 
 .verdict dt {
   font-family: var(--mono);
-  font-size: 0.66rem;
+  font-size: 0.7rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-3);
@@ -305,7 +305,7 @@ code {
 .tag {
   display: inline-block;
   font-family: var(--mono);
-  font-size: 0.64rem;
+  font-size: 0.68rem;
   line-height: 1.5;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -386,7 +386,7 @@ code {
 
 .matrix thead th {
   font-family: var(--mono);
-  font-size: 0.63rem;
+  font-size: 0.68rem;
   font-weight: 400;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -425,11 +425,30 @@ code {
 }
 
 .matrix td.s {
+  position: relative;
   text-align: center;
   font-family: var(--mono);
   font-variant-numeric: tabular-nums;
   font-weight: 600;
   width: 3.2rem;
+  padding-bottom: 1.15rem;
+}
+
+/* A hairline meter under the number. Five bars' worth of width, filled to the
+   score, so a column can be read without reading the digits. */
+.matrix td.s::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0.5rem;
+  transform: translateX(-50%);
+  width: 2.4rem;
+  height: 3px;
+  background: linear-gradient(
+    to right,
+    var(--accent) calc(var(--v, 0) * 20%),
+    var(--rule) 0
+  );
 }
 
 .matrix td.s.na { font-weight: 400; color: var(--ink-3); }
@@ -554,7 +573,7 @@ code {
 
 .ledger .state {
   font-family: var(--mono);
-  font-size: 0.66rem;
+  font-size: 0.7rem;
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: var(--ink-3);
@@ -630,6 +649,10 @@ p.stamp { display: block; max-width: var(--prose); }
   font-size: 0.9rem;
 }
 
+/* A table whose columns carry real content rather than a few words: let it use
+   the whole measure instead of wrapping every cell three times. */
+.plain.wide { max-width: none; }
+
 .plain th,
 .plain td {
   text-align: left;
@@ -640,7 +663,7 @@ p.stamp { display: block; max-width: var(--prose); }
 
 .plain thead th {
   font-family: var(--mono);
-  font-size: 0.63rem;
+  font-size: 0.68rem;
   font-weight: 400;
   letter-spacing: 0.08em;
   text-transform: uppercase;

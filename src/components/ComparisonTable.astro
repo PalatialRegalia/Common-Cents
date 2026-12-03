@@ -59,7 +59,11 @@ const priceFor = (id: string) => {
               const s = p.data.scores[axis];
               const value = s?.score ?? 'n/a';
               return (
-                <td class:list={['s', { na: value === 'n/a' }]} aria-label={`${axisLabel(axis)}: ${value}`}>
+                <td
+                  class:list={['s', { na: value === 'n/a' }]}
+                  style={`--v:${value === 'n/a' ? 0 : value}`}
+                  aria-label={`${axisLabel(axis)}: ${value}`}
+                >
                   {value === 'n/a' ? '—' : value}
                 </td>
               );

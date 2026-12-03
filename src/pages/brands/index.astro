@@ -5,6 +5,15 @@ import { formatDate, isoDate } from '../../lib/site';
 
 const { brands, products } = await loadSite();
 const rows = [...brands].sort((a, b) => a.data.name.localeCompare(b.data.name));
+
+const countFor = (brandId: string) => products.filter((p) => p.data.brand === brandId).length;
+
+// The full summary is a paragraph and belongs on the brand page. The index needs
+// the one sentence a reader would use to decide whether to open it.
+function firstSentence(text: string): string {
+  const match = text.match(/^.*?[.!?](\s|$)/);
+  return (match ? match[0] : text).trim();
+}
 ---
 
 <Base title="Brands" description="Warranty scope, claim steps, exclusions and conflicts, by brand.">
@@ -12,29 +21,44 @@ const rows = [...brands].sort((a, b) => a.data.name.localeCompare(b.data.name));
   <h1>Brands</h1>
   <p class="prose">
     What the warranty actually says, who pays postage, and where two official statements
-    disagree. A generous headline is not a generous policy; the exclusions are listed.
+    disagree. A generous headline is not a generous policy, which is why the exclusion count
+    sits next to the summary: the detail is on each brand page.
   </p>
 
-  <ul class="card-grid">
-    {
-      rows.map((b) => {
-        const own = products.filter((p) => p.data.brand === b.id);
-        return (
-          <li class="card">
-            <h3><a href={`/brands/${b.id}/`}>{b.data.name}</a></h3>
-            <p>{b.data.warrantySummary}</p>
-            <p class="stamp">
-              {own.length} product{own.length === 1 ? '' : 's'} · checked{' '}
-              <b>
-                <time datetime={isoDate(b.data.warrantyChecked)}>
-                  {formatDate(b.data.warrantyChecked)}
-                </time>
-              </b>
-              {b.data.conflict ? ' · statements conflict' : ''}
-            </p>
-          </li>
-        );
-      })
-    }
-  </ul>
+  <table class="plain wide">
+    <thead>
+      <tr>
+        <th scope="col">Brand</th>
+        <th scope="col">The policy, in one line</th>
+        <th scope="col">Excl.</th>
+        <th scope="col">Postage</th>
+        <th scope="col">Prods</th>
+        <th scope="col">Checked</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        rows.map((b) => (
+          <tr>
+            <th scope="row">
+              <a href={`/brands/${b.id}/`}>{b.data.name}</a>
+              {b.data.conflict && <span class="tag stale">conflict</span>}
+            </th>
+            <td data-label="Policy">{firstSentence(b.data.warrantySummary)}</td>
+            <td class="num" data-label="Exclusions">
+              {b.data.exclusions.length}
+            </td>
+            <td data-label="Postage">
+              {b.data.shipping.who}
+              {!b.data.shipping.verified && <span class="tag unverified">unverified</span>}
+            </td>
+            <td class="num" data-label="Products">{countFor(b.id)}</td>
+            <td class="num" data-label="Checked">
+              <time datetime={isoDate(b.data.warrantyChecked)}>{formatDate(b.data.warrantyChecked)}</time>
+            </td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
 </Base>
