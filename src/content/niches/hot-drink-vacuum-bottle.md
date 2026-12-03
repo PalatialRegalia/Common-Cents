@@ -31,9 +31,3 @@ Stanley's performance score rests on construction rather than measurement.
 Both policies cover the vacuum and stop short of the closure. The Stanley does it with a lifetime term
 on the vessel; Zojirushi does it with five years naming heat retention specifically. Neither answer tells
 you what a replacement lid costs in year six.
-
-## Stock and price move faster than reviews
-
-Both bottles have changed price and availability between checks — one went out of stock everywhere and came
-back higher, the other has colour-dependent pricing. That is why every figure on these pages carries the date
-it was read. A comparison that quotes a price without a date is a comparison you cannot trust in a fortnight.

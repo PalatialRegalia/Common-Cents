@@ -30,15 +30,11 @@ niche whose fifth axis is warranty cannot rank an unknown above a documented pro
 evidence rather than the price. The waxed-canvas GR2 sits last because it costs $60 more than the GR1, adds
 organisation this niche counts as a liability, and asks to be re-waxed.
 
-## The failure both packs share
+## The failure all three share
 
-Zippers. Owner reports for the more expensive pack cluster on the zipper track rather than the fabric, and
-that is precisely why the warranty question decides this niche rather than the denier number.
-
-## Where this pack is weak
-
-The zippers. Owner reports cluster on zipper-track fabric tears and failed compartments, even where the same
-owners report more than a decade of use. The fabric is not the question; the zipper is.
+Zippers, not fabric. Owner reports cluster on zipper-track tears and failed compartments even where the same
+owners report more than a decade of use, which is why the warranty question decides this niche rather than the
+denier number.
 
 ## Why the price needs its own paragraph
 

@@ -17,13 +17,6 @@ thinComparison: true
 lastReviewed: 2026-12-02
 ---
 
-## What changed on this page
-
-This pack was an unscored stub because nobody had confirmed what it is made of. That gap is now closed
-from the manufacturer's own specification: **600D recycled polyester** on the main body and bottom, a 200D
-recycled lining, a PFAS-free DWR, 20 litres, and **0.61 kg**. With the fabric and the weight verified, all
-five axes can be scored honestly and the pack can be ranked.
-
 ## What is still thin
 
 One scored pack is not a comparison. The repair claim is also only half-documented: what the guarantee

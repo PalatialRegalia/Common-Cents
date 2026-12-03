@@ -26,12 +26,8 @@ That is the entire decision, and it is a real one — a tool you leave behind be
 capacity. The ranking follows capacity because the job is grip, and says plainly that the largest tool is a
 jacket-pocket object rather than a jeans-pocket one.
 
-## Why this niche has three axes, not five
+## Three axes, because there are only three questions
 
-All three tools carry the same US terms, the same forged alloy, the same tooth hardness and the same
-push-button joint. Warranty, durability and simplicity would each print one identical number three times, so
-they were cut rather than filled in. The warranty itself has not changed; it is written out on every product
-page and on the brand page.
-
-What is left is the real decision: how much jaw reach you get, how well it grips, and what that costs. One
-design in three lengths has three questions, not five.
+Same US terms, same forged alloy, same tooth hardness, same push-button joint at every size: warranty,
+durability and simplicity would each print one number three times. What separates the tools is reach, grip on
+a rounded fastener, and what that costs — so those are the three axes.

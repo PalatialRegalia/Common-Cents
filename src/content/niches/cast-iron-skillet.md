@@ -26,21 +26,15 @@ handle holder. Verified against verified, the premium has nothing to beat it wit
 That is not a claim that the expensive pan is worse. It is a claim that a site which refuses to guess cannot
 rank an unpublished advantage above a published one.
 
-## Warranty is deliberately not an axis
+## Three axes, and no warranty axis
 
-Cast iron rarely fails in a way a warranty fixes — it rusts, and you reseason it. Adding a warranty axis would
-reward paperwork in a niche where the material already outlives the owner, so the five axes here measure the
-pan instead.
+Cast iron rarely fails in a way a warranty fixes: it rusts, and you reseason it. A warranty axis would reward
+paperwork in a category where the material outlives the owner, and the same test removed two more rows — a
+performance row would score the same for both pans and a repairability row would repeat itself. They were cut
+rather than filled with identical numbers. What is left — how long the pan lasts, what it costs, and whether
+you can lift it — is the whole decision.
 
 ## What would change the order
 
 A published pan weight and a stated cooking-surface finish from the premium maker. Either would let the
 expensive pan compete on the axis it is actually sold on.
-
-## Why this niche has three axes, not five
-
-Cast iron is cast iron. Both pans are one piece of sand-cast metal with a baked seasoning and no coating, so a
-performance row would score the same for both and a repairability row would say the same thing twice. Those
-axes were cut rather than filled with identical numbers. What is left — how long the pan lasts, what it costs,
-and whether you can lift it — is the actual decision, and durability still scores level because neither maker
-publishes a figure that separates them.

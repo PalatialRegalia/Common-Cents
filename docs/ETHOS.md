@@ -31,6 +31,17 @@ In practice:
 - The build refuses what the rules forbid: a score without a basis, an axis that separates nothing, a price
   that is ancient, a bare URL in prose, a link that is not in the link file.
 
+## Content
+
+The same two ideas apply to the prose.
+
+- Every section answers a buying question. A section that explains the method belongs on the methodology page,
+  not in the body of a niche.
+- A change to a price, a score or a warranty fact belongs in the update log, not in the niche that was changed.
+- No two sections may make the same point in different words. If two headings could be swapped without loss,
+  one of them is spare.
+- Short is not the goal. Nothing spare is. A 120-word page that answers the question is finished.
+
 ## Five tests before shipping a change
 
 1. What does this add, and what does it replace?
