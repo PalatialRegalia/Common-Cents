@@ -88,30 +88,32 @@ rucksack, liquid-fuel lighter, cast iron skillet, hot-drink vacuum bottle.
 ## Scoring debt — the real backlog
 
 The build reports every axis that scores identically for all products in its niche, because a flat row does no
-ranking work. Current count: **4 flat rows across three niches.** A niche may keep a flat row only by writing
-down why in `flatAxesAcknowledged`; an unexplained one warns on every build.
+ranking work. **Unacknowledged flat rows: 0.** A niche may keep a flat row only by recording why in
+`flatAxesAcknowledged`, and those reasons are collected here so the next reviewer can argue with them rather
+than rediscover them.
 
-| Niche | Flat axes |
-| --- | --- |
-| Hot-drink vacuum bottle | durability 4, simplicity 3 |
-| Trail water bottle | reliability 4 |
-| Hard-use camp knife | durability 4 |
+| Niche | Axis | Recorded reason |
+| --- | --- | --- |
+| Cast iron skillet | durability, performance, repairability | one piece of sand-cast iron each; no published hardness, wall thickness, surface finish or thermal figure |
+| Hot-drink vacuum bottle | durability | both 18/8 double-wall vacuum; no wall thickness or vacuum test published by either maker |
+| Hard-use camp knife | durability | 1095 against 420HC, but no published hardness and too little field-failure evidence |
+| Pocket pliers | durability, simplicity | one design in three lengths; the joint and the teeth do not change with size |
+| Trail water bottle | reliability | no leak test or guarantee published by any of the three; Nalgene's own site returned 403 |
 
-Cleared on 2026-12-02:
+Re-scored or rotated on 2026-12-02, each from published evidence:
 
-- **Hiking socks** — three of five axes were flat. The page now derives durability from nylon share (36% vs
-  23%) and performance from wool share (61% vs 72%), with ergonomics replacing the reliability axis that no
-  brand published enough to separate. All five discriminate. The boot sock's unpublished blend shows as two
-  dashes with the gap named rather than a number inferred.
+- **Hiking socks** — durability now derives from nylon share (36% vs 23%) and performance from wool share
+  (61% vs 72%), with ergonomics replacing the reliability axis no brand published enough to separate. All five
+  discriminate. The boot sock's unpublished blend shows as two dashes with the gap named.
+- **Pocket multitool knife** — reliability had no published evidence for any of the three tools, so it was
+  rotated out for ergonomics (clip, one-hand opening). Value separated on price: $89.95 against $49.95 and
+  $52.00, for fewer tools.
+- **Hot-drink vacuum bottle** — simplicity separated on the published stopper design: a twist-and-pour stopper
+  with an insulated cup lid against a one-touch button mechanism with a spring.
 - **Pocket pliers** — warranty was the same narrow policy at all three sizes, so it was rotated out for
-  capacity. Durability and simplicity stay identical because the three tools are one design in three lengths;
-  that reason is now recorded instead of left as a warning.
-- **Cast iron skillet** — durability, performance and repairability are identical because both pans are one
-  piece of sand-cast iron and neither maker publishes a hardness, thickness or thermal figure. All three rows
-  carry recorded reasons and the page states plainly that price and weight are what separate the pans.
-- **Pocket multitool knife** — reliability had no published evidence for any of the three tools, so the axis
-  was rotated out for ergonomics (clip, one-hand opening, how it carries). Value also separated: the
-  Skeletool's $89.95 now scores 3 against $49.95 and $52.00 for more tools.
+  capacity; durability and simplicity stay identical and are recorded above.
+- **Cast iron skillet** — the three identical rows are recorded above, and the page states plainly that price
+  and weight are what separate the pans.
 
 A dead axis, where every product in a multi-product niche reads n/a, fails the build outright. Colourways and
 capacity variants are the same product and never count as a second.

@@ -15,6 +15,8 @@ verdict:
   skipIf: "You will not oil and dry a carbon blade after every wet trip, or you want the cheapest knife that will do the job."
 orderSentence: "Ranked for what happens when a blade breaks in the field, not for edge retention. Three knives are sourced: one buys a breakage warranty, one buys stainless steel for roughly a third less, and one buys weight and fittings for the most money."
 thinComparison: false
+flatAxesAcknowledged:
+  durability: "The steels differ — 1095 carbon in the ESEE against 420HC stainless in both Gerbers — but no maker publishes a hardness figure and the field-failure evidence is too thin to separate them. A difference here would be invented rather than found."
 lastReviewed: 2026-12-01
 ---
 

@@ -12,8 +12,8 @@ scores:
     score: 4
     basis: "The steel body takes knocks better than thin-walled bottles; the vacuum is the fragile part if the body is punctured or badly dented."
   simplicity:
-    score: 3
-    basis: "The stopper assembly adds seals and a pour spout, which is more to clean than a single screw cap."
+    score: 4
+    basis: "A twist-and-pour stopper and an insulated lid that doubles as a cup: two parts and no button mechanism to jam, against the one-touch spring stopper on the other bottle."
   value:
     score: 4
     basis: "At the checked price the cost per year of daily use is low; the caveat is that the seals are the parts that wear and the warranty stops short of them."

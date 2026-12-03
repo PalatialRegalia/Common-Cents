@@ -15,6 +15,8 @@ verdict:
   skipIf: "You want the cheapest bottle that keeps tea warm, or you want a warranty that names the lid."
 orderSentence: "Ranked on published heat retention and on what the warranty actually covers, not on price. Two bottles are sourced; the expensive one is the only one that publishes numbers."
 thinComparison: false
+flatAxesAcknowledged:
+  durability: "Both are 18/8 stainless double-wall vacuum bodies. Neither publishes a wall thickness or a vacuum test, and the Stanley's 'drop-proof' is catalogue wording rather than a rating, so no published figure separates them."
 lastReviewed: 2026-12-01
 ---
 

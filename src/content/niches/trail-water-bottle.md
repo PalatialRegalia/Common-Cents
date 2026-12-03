@@ -15,6 +15,8 @@ verdict:
   skipIf: "You count grams, you need the full 32 oz, or you want a hot drink to stay hot."
 orderSentence: "Ranked for surviving years of drops on rock, not for the lowest weight. Three bottles are sourced: steel wins on longevity and loses on grams, plastic wins on price and loses on impact, and the largest steel bottle loses on both."
 thinComparison: false
+flatAxesAcknowledged:
+  reliability: "None of the three publishes a leak test or a leak guarantee, and Nalgene's own site returned 403 to this review, so the seals cannot be compared on evidence. All three are a gasket inside a screw cap, which is why the row is identical."
 lastReviewed: 2026-12-01
 ---
 
