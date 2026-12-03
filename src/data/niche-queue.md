@@ -73,26 +73,31 @@ but it costs a manual price capture, so those sit last.
 
 | Niche | Have | Next product | Status |
 | --- | --- | --- | --- |
+| Carry-all rucksack | 3 | — | at floor |
+| Chef's knife (8 in) | 3 | — | at floor |
 | EDC flashlight | 3 | — | at floor |
 | Hard-use camp knife | 3 | — | at floor |
-| Pocket multitool knife | 3 | — | at floor |
-| Trail water bottle | 3 | — | at floor |
 | Hiking socks | 3 | — | at floor |
-| Pocket pliers | 2 | Knipex Cobra 150 mm — capacity beats the 125 mm at the same price, so it enters at #1 and renumbers the niche | queued (feed readable) |
-| Liquid-fuel pocket lighter | 2 | Zippo 1941 Replica | queued (feed readable) |
-| Hot-drink vacuum bottle | 2 | Stanley Classic 1.1 qt | queued (feed readable) |
-| Chefs knife (8 in) | 2 | Wüsthof Classic Ikon 8 in — same job, different handle geometry | queued (feed readable) |
-| Carry-all rucksack | 2 | GORUCK GR2 26L | queued (feed readable) |
-| Cast iron skillet (12 in) | 2 | needs a third *12-inch* maker: Lodge and Stargazer are already here | queued (needs a readable 12 in storefront) |
+| Liquid-fuel pocket lighter | 3 | — | at floor (two ranked, one listed as a reference because it ties on every axis) |
+| Pocket multitool knife | 3 | — | at floor |
+| Pocket pliers | 3 | — | at floor |
+| Trail water bottle | 3 | — | at floor |
+| Cast iron skillet (12 in) | 2 | a third **12-inch** maker. Lodge's other 12 in SKUs are graphic variants of the same pan and Field's No.12 is not in its catalogue | blocked |
+| Hot-drink vacuum bottle | 2 | a third brand that publishes retention figures. Stanley and Zojirushi only offer capacity/colour variants of the models already here | blocked |
 | Daypacks | 1 | GORUCK Bullet Ruck 15L, plus one more | blocked on Osprey/Mystery Ranch storefronts |
 | Binoculars | 1 | a second 10x42 | blocked: Vortex product feed returns 404 |
 | Overbuilt duffel | 1 | GORUCK Kit Bag, plus one more | blocked: Red Oxx returns 403, Mystery Ranch 404 |
 | Small protective case | 1 | Pelican 1120 or 1450 | blocked: Pelican returns 403 — manual capture |
 | Traditional folding hunter | 1 | Buck 112 Ranger | blocked: Buck returns 404 — manual capture |
 
-The five niches at the floor were lifted by adding: Fenix E12 V3.0, Gerber LMF II Infantry, Leatherman
-Skeletool, Klean Kanteen 40oz Wide, Darn Tough Hiker Boot Full Cushion. Every price above came from the
-maker's own product feed on 2026-12-02 and re-verified by `npm run prices:check`.
+Nine niches are at the floor. The products that got them there, all with prices read from the maker's own
+feed on 2026-12-02 and re-verified by `npm run prices:check`: Fenix E12 V3.0, Gerber LMF II Infantry,
+Leatherman Skeletool, Klean Kanteen 40oz Wide, Darn Tough Hiker Boot Full Cushion, Knipex Cobra 150 mm,
+WÜSTHOF Classic 8 in half bolster, GORUCK GR2 waxed canvas, Zippo Classic Brushed Chrome.
+
+The pattern in the two "blocked" rows above the storefront list is worth recording: a niche defined narrowly
+(12-inch pan, 8-inch knife, 10x42 optic) is limited by how many makers sell *that* product, not by how many
+makers exist. Colourways and capacity variants are the same product and do not count.
 
 ## Known dead ends
 

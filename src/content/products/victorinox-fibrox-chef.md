@@ -21,7 +21,7 @@ scores:
     score: 4
     basis: "One blade and a moulded handle, with no rivets to loosen and no bolster to work around when sharpening."
 rankStatus: ranked
-rank: 2
+rank: 3
 warrantySummary: "Covered by Victorinox's lifetime protection against material or manufacturing defects appearing in normal use, claimed through the retailer or the country service centre. Covered repairs and return shipment are free; non-covered servicing can incur a charge."
 warrantyLinkId: victorinox-global-warranty
 warrantyChecked: 2026-12-02

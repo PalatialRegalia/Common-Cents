@@ -61,7 +61,11 @@
     { "id": "gerber-lmf-ii", "label": "LMF II Infantry, black", "url": "https://www.gerbergear.com/products/lmf-ii-infantry-black-22-01629n", "affiliate": false, "retailer": "Gerber (manufacturer)", "verified": true },
     { "id": "leatherman-skeletool", "label": "Skeletool multi-tool", "url": "https://www.leatherman.com/products/skeletool", "affiliate": false, "retailer": "Leatherman (manufacturer)", "verified": true },
     { "id": "kleankanteen-40oz", "label": "40oz Wide with Loop Cap", "url": "https://www.kleankanteen.com/products/water-bottle-wide-mouth-40-oz", "affiliate": false, "retailer": "Klean Kanteen (manufacturer)", "verified": true },
-    { "id": "darntough-hiker-boot-full-cushion", "label": "Hiker Boot Full Cushion Midweight", "url": "https://darntough.com/products/mens-merino-wool-hiker-boot-full-cushion-midweight-hiking-socks", "affiliate": false, "retailer": "Darn Tough (manufacturer)", "verified": true }
+    { "id": "darntough-hiker-boot-full-cushion", "label": "Hiker Boot Full Cushion Midweight", "url": "https://darntough.com/products/mens-merino-wool-hiker-boot-full-cushion-midweight-hiking-socks", "affiliate": false, "retailer": "Darn Tough (manufacturer)", "verified": true },
+    { "id": "knipex-cobra-150-dealer", "label": "Knipex 6 in Cobra at KC Tool", "url": "https://www.kctool.com/products/knipex-6-cobra-pliers-plastic-grip", "affiliate": false, "retailer": "KC Tool (authorized dealer)", "verified": true },
+    { "id": "wusthof-classic-half-bolster", "label": "Classic 8 in half bolster chef's knife", "url": "https://www.wusthof.com/products/classic-8-inch-half-bolster-chefs-knife", "affiliate": false, "retailer": "WÜSTHOF (manufacturer)", "verified": true },
+    { "id": "goruck-gr2-waxed", "label": "GR2, waxed canvas", "url": "https://www.goruck.com/products/gr2-waxed-canvas", "affiliate": false, "retailer": "GORUCK (manufacturer)", "verified": true },
+    { "id": "zippo-classic-chrome", "label": "Classic Brushed Chrome", "url": "https://zippo.com/products/classic-brushed-chrome", "affiliate": false, "retailer": "Zippo (manufacturer)", "verified": true }
   ]
 }
 

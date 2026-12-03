@@ -21,7 +21,7 @@ scores:
     score: 2
     basis: "The same narrow US terms as the XS: original purchaser only, wear and misuse excluded, shipping not covered."
 rankStatus: ranked
-rank: 1
+rank: 2
 warrantySummary: "A US limited lifetime policy against defects, for the original end-user purchaser only. Wear, misuse, abuse, alteration and accidents are excluded, and shipping costs are not covered."
 warrantyLinkId: knipex-dealer-warranty
 warrantyChecked: 2026-12-01

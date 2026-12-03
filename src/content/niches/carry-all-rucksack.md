@@ -13,20 +13,22 @@ verdict:
   best: goruck-gr1
   cheaper: mystery-ranch-2dap
   skipIf: "You want a light pack, an organised pack, or the cheapest bag that survives abuse — the cheaper option here wins on price and loses on paperwork."
-orderSentence: "Ranked on what happens when a zipper fails in year four, not on fabric weight. The cheaper pack has the lighter 500D build and no published warranty; the dearer one publishes a guarantee that covers wear."
-thinComparison: true
+orderSentence: "Ranked on what happens when a zipper fails in year four, not on fabric weight. Three packs are sourced: the cheaper one has no published warranty, and the dearest is the same guarantee in a fabric that needs maintaining."
+thinComparison: false
 lastReviewed: 2026-12-02
 ---
 
-## Two overbuilt packs, one documented promise
+## Three overbuilt packs, one documented promise
 
-Both packs are made of fabric that will not be the failure point, and both cost real money. The difference
-is what each maker promises after the sale: one publishes a guarantee that covers being worn out through
-use, and the other publishes nothing this review could find.
+All three packs are made of fabric that will not be the failure point, and all three cost real money. The
+difference is what each maker promises after the sale: one publishes a guarantee that covers being worn out
+through use, another publishes nothing this review could find, and the third is the same guarantee in a
+different cloth.
 
-The cheaper pack is not worse. It is $146 less and carries a more elaborate suspension. But a niche whose
-fifth axis is warranty cannot rank an unknown above a documented promise, so the order follows the evidence
-rather than the price.
+The cheapest pack is not worse. It is $146 less than the GR1 and carries a more elaborate suspension. But a
+niche whose fifth axis is warranty cannot rank an unknown above a documented promise, so the order follows the
+evidence rather than the price. The waxed-canvas GR2 sits last because it costs $60 more than the GR1, adds
+organisation this niche counts as a liability, and asks to be re-waxed.
 
 ## The failure both packs share
 

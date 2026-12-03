@@ -21,7 +21,7 @@ scores:
     score: 2
     basis: "Limited lifetime cover for the original purchaser only, with wear, misuse and abuse excluded and shipping costs not covered."
 rankStatus: ranked
-rank: 2
+rank: 3
 warrantySummary: "A US limited lifetime policy against defects, applying to the original end-user purchaser. Wear, misuse, abuse, alteration and accidents are excluded. Claims go through Knipex Tools LP or an authorised dealer with proof of purchase, and shipping is not covered."
 warrantyLinkId: knipex-dealer-warranty
 warrantyChecked: 2026-11-30

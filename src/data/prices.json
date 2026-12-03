@@ -651,6 +651,82 @@
           "note": "Seventeen colour and size combinations, all at $30.00. Price is per pair, not per pack."
         }
       ]
+    },
+    "knipex-cobra-150": {
+      "currency": "USD",
+      "variant": "6 in / 150 mm Cobra, plastic grip",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.kctool.com/products/knipex-6-cobra-pliers-plastic-grip",
+        "linkId": "knipex-cobra-150-dealer"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 35.24,
+          "available": true,
+          "method": "shopify-json (checked 2026-12-02)",
+          "note": "Authorised-dealer price; KNIPEX publishes no US price. One variant only."
+        }
+      ]
+    },
+    "wusthof-classic-half-bolster": {
+      "currency": "USD",
+      "variant": "Classic 8 in chef's knife, half bolster",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.wusthof.com/products/classic-8-inch-half-bolster-chefs-knife",
+        "linkId": "wusthof-classic-half-bolster"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 170,
+          "available": true,
+          "method": "shopify-json (checked 2026-12-02)",
+          "note": "Same price as the full-bolster Classic 8 in on the same store, which is what makes the comparison worth printing."
+        }
+      ]
+    },
+    "goruck-gr2-waxed": {
+      "currency": "USD",
+      "variant": "GR2 waxed canvas, 26L, Dark Oak",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.goruck.com/products/gr2-waxed-canvas",
+        "linkId": "goruck-gr2-waxed"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 455,
+          "available": true,
+          "method": "shopify-json (checked 2026-12-02)",
+          "note": "All ten colour and size combinations list at $455.00; only four were in stock at check, including 26L Dark Oak."
+        }
+      ]
+    },
+    "zippo-classic-chrome": {
+      "currency": "USD",
+      "variant": "Classic Brushed Chrome, standard case",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://zippo.com/products/classic-brushed-chrome",
+        "linkId": "zippo-classic-chrome"
+      },
+      "lastChecked": "2026-12-02",
+      "observations": [
+        {
+          "on": "2026-12-02",
+          "amount": 20.95,
+          "available": true,
+          "method": "shopify-json (checked 2026-12-02)",
+          "note": "The Armor Brushed Chrome, the thicker case, is a separate product at $24.95."
+        }
+      ]
     }
   }
 }

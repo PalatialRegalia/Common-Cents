@@ -21,7 +21,7 @@ scores:
     score: 3
     basis: "A forged blade with a full bolster: good for knuckles, awkward at the heel where the bolster blocks a full sharpening pass."
 rankStatus: ranked
-rank: 1
+rank: 2
 warrantySummary: "Limited lifetime warranty against manufacturer defects. Claims are US-only and require the online form with a valid email. The customer ships the knives insured at their own discretion, and the company states it is not responsible for loss or damage in transit."
 warrantyLinkId: wusthof-warranty
 warrantyChecked: 2026-12-02
