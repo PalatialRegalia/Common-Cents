@@ -5,7 +5,7 @@
 // Putting the sentence inside the matrix cells is what made the old table
 // unreadable: seven columns of prose. On narrow screens the matrix is hidden and
 // the blocks below are the card view, carrying every field.
-import { axisLabel, currentPrice, money, formatDate } from '../lib/site';
+import { axisLabel, currentPrice, money, formatDate, isoDate, stockFor } from '../lib/site';
 
 interface ProductLike {
   id: string;
@@ -71,7 +71,12 @@ const priceFor = (id: string) => {
                   {price.amountHigh && price.amountHigh > price.amount
                     ? `–${money(price.amountHigh)}`
                     : ''}
-                  <span class="stamp">checked {formatDate(price.on)}</span>
+                  <span class="stamp">
+                    checked <time datetime={isoDate(price.on)}>{formatDate(price.on)}</time>
+                  </span>
+                  {stockFor(p.data.priceId) === 'out-of-stock' && (
+                    <span class="tag stale">out of stock</span>
+                  )}
                 </>
               ) : (
                 <span class="tag unverified">not verified</span>
@@ -94,7 +99,14 @@ const priceFor = (id: string) => {
             <a href={`/products/${p.id}/`}>{p.data.model}</a>
             <span class="stamp">
               {p.data.rankStatus === 'ranked' ? `ranked #${p.data.rank}` : 'unranked'}
-              {price ? ` · price checked ${formatDate(price.on)}` : ' · no verified price'}
+              {price ? (
+                <>
+                  {' · price checked '}
+                  <time datetime={isoDate(price.on)}>{formatDate(price.on)}</time>
+                </>
+              ) : (
+                ' · no verified price'
+              )}
             </span>
           </h3>
           <dl>

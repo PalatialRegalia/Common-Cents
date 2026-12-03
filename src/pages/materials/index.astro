@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { loadSite } from '../../lib/integrity';
-import { formatDate } from '../../lib/site';
+import { formatDate, isoDate } from '../../lib/site';
 
 const { materials } = await loadSite();
 const rows = [...materials].sort((a, b) => a.data.title.localeCompare(b.data.title));
@@ -22,7 +22,12 @@ const rows = [...materials].sort((a, b) => a.data.title.localeCompare(b.data.tit
         <li class="card">
           <h3><a href={`/materials/${m.id}/`}>{m.data.title}</a></h3>
           <p>{m.data.goodAt}</p>
-          <p class="stamp">reviewed <b>{formatDate(m.data.lastReviewed)}</b></p>
+          <p class="stamp">
+            reviewed{' '}
+            <b>
+              <time datetime={isoDate(m.data.lastReviewed)}>{formatDate(m.data.lastReviewed)}</time>
+            </b>
+          </p>
         </li>
       ))
     }

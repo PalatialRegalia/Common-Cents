@@ -20,6 +20,17 @@ npm run prices:check   # dry run: report price changes, write nothing
 npm run prices:update  # append any changes to src/data/prices.json
 ```
 
+Set `SITE_URL` when building for a real host. Until it is set, `astro.config.mjs` carries
+`https://commoncents.example`, and the build deliberately omits the canonical tag, `og:url` and the
+sitemap pointer in `robots.txt` rather than publish a URL nobody owns:
+
+```bash
+SITE_URL=https://your-domain.example npm run build
+```
+
+`/sitemap.xml` and `/robots.txt` are static endpoints generated from the same collections as the
+pages, so a new niche or product appears in both without a second list to maintain.
+
 ## Testing it locally
 
 ```bash

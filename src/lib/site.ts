@@ -8,6 +8,18 @@ export const SITE = {
     'A small research library of durable goods: what breaks, which materials matter, what is worth buying, and what is still unverified.',
 };
 
+/**
+ * The site URL in astro.config.mjs is a placeholder until a domain exists.
+ * Nothing that would be wrong on the live site (canonical, og:url, a sitemap
+ * pointer in robots.txt) is emitted while this host is still in use.
+ */
+export const PLACEHOLDER_HOST = 'commoncents.example';
+
+/** True only when astro.config.mjs was built with a real SITE_URL. */
+export function isConfigured(site: URL | undefined): site is URL {
+  return Boolean(site) && site!.hostname !== PLACEHOLDER_HOST;
+}
+
 export type Link = {
   id: string;
   label: string;
@@ -110,6 +122,57 @@ export function axisReason(axis: string, sentence: string): string {
   const label = axisLabel(axis);
   const strip = new RegExp(`^${label}\\s+(is|are|means|matters|covers|decides)\\s+`, 'i');
   return sentence.replace(strip, '').replace(/^./, (c) => c.toLowerCase());
+}
+
+/**
+ * A meta description is truncated by search engines around 155–160 characters,
+ * so the tail is cut here at a word boundary instead of mid-word in the SERP.
+ */
+export function metaDescription(text: string, limit = 155): string {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (clean.length <= limit) return clean;
+  const cut = clean.slice(0, limit);
+  const space = cut.lastIndexOf(' ');
+  const head = (space > 60 ? cut.slice(0, space) : cut).replace(/[,;:.\u2014\u2013-]+$/, '');
+  return `${head}…`;
+}
+
+export type Stock = 'in-stock' | 'out-of-stock' | 'unknown';
+
+/**
+ * Availability comes from the same observation as the price, so a page can
+ * never show a number and a stock state that were recorded on different days.
+ * "unknown" is the default: most observations record a price, not a stock level.
+ */
+export function stockFor(priceId: string): Stock {
+  const observations = prices[priceId]?.observations ?? [];
+  const latest = observations[observations.length - 1];
+  if (!latest || latest.available === undefined) return 'unknown';
+  return latest.available ? 'in-stock' : 'out-of-stock';
+}
+
+/**
+ * The link a buyer should be sent to: a registered retailer/affiliate link if
+ * one exists, otherwise the source the price was read from (a manufacturer
+ * page), so a page never ends without a next step.
+ */
+export function offerIdFor(priceId: string, affiliateLinkIds: string[] = []): string | undefined {
+  if (affiliateLinkIds.length > 0) return affiliateLinkIds[0];
+  return prices[priceId]?.target?.linkId;
+}
+
+/**
+ * How a rank may be described. A product that is the only one sourced for its
+ * niche has not been compared against anything, so calling it "#1" would be the
+ * invented order this site refuses to print.
+ */
+export function rankPhrase(
+  product: { rankStatus: 'ranked' | 'unranked'; rank?: number },
+  totalRanked: number
+): string {
+  if (product.rankStatus !== 'ranked') return 'unranked reference';
+  if (totalRanked < 2) return 'only product sourced';
+  return `ranked #${product.rank} of ${totalRanked}`;
 }
 
 /** Text, not colour, carries the meaning of a score. */

@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import PriceBlock from '../../components/PriceBlock.astro';
 import Outbound from '../../components/Outbound.astro';
 import { loadSite } from '../../lib/integrity';
-import { getLink, formatDate, axisLabel, scoreWord, prices } from '../../lib/site';
+import { getLink, formatDate, isoDate, axisLabel, scoreWord, prices } from '../../lib/site';
 
 export async function getStaticPaths() {
   const { products, niches, brands } = await loadSite();
@@ -14,17 +14,26 @@ export async function getStaticPaths() {
       product,
       niche: niches.find((n) => n.id === product.data.niche)!,
       brand: brands.find((b) => b.id === product.data.brand)!,
+      // How many products are ranked against this one. A "#1" with nothing
+      // behind it is an invented order, so the page has to know the count.
+      rankedInNiche: products.filter(
+        (p) => p.data.niche === product.data.niche && p.data.rankStatus === 'ranked'
+      ).length,
     },
   }));
 }
 
-const { product, niche, brand } = Astro.props;
+const { product, niche, brand, rankedInNiche } = Astro.props;
 const { Content } = await render(product);
 const d = product.data;
 const axes = niche.data.axes;
 const warrantyLink = getLink(d.warrantyLinkId);
 const rankText =
-  d.rankStatus === 'ranked' ? `Ranked #${d.rank} of ${niche.data.title.toLowerCase()}` : 'Listed as an unranked reference';
+  d.rankStatus === 'ranked'
+    ? rankedInNiche > 1
+      ? `Ranked #${d.rank} of ${rankedInNiche} in ${niche.data.title}`
+      : `Only product sourced for ${niche.data.title} — not a ranking`
+    : 'Listed as an unranked reference';
 
 // Every product must offer a way to check the price, even when no affiliate
 // programme exists: fall back to the source the price was read from.
@@ -47,7 +56,12 @@ const buyLinks = [
     {d.variant ? ` · ${d.variant}` : ''} · {rankText}
   </p>
 
-  <p class="stamp">Last reviewed <b>{formatDate(d.lastReviewed)}</b></p>
+  <p class="stamp">
+    Last reviewed{' '}
+    <b>
+      <time datetime={isoDate(d.lastReviewed)}>{formatDate(d.lastReviewed)}</time>
+    </b>
+  </p>
 
   <div class="verdict">
     <dl>
@@ -116,8 +130,12 @@ const buyLinks = [
   <h2>Warranty</h2>
   <p>{d.warrantySummary}</p>
   <p class="stamp">
-    Warranty checked <b>{formatDate(d.warrantyChecked)}</b> ·
-    {' '}<a href={`/brands/${brand.id}/`}>claim steps and exclusions for {brand.data.name}</a>
+    Warranty checked{' '}
+    <b>
+      <time datetime={isoDate(d.warrantyChecked)}>{formatDate(d.warrantyChecked)}</time>
+    </b>{' '}
+    ·{' '}
+    <a href={`/brands/${brand.id}/`}>claim steps and exclusions for {brand.data.name}</a>
   </p>
   {warrantyLink && <Outbound ids={[d.warrantyLinkId!]} heading="Official warranty document" />}
 
@@ -137,7 +155,11 @@ const buyLinks = [
   {d.sourceIds.length > 0 && <Outbound ids={d.sourceIds} heading="Sources" />}
 
   <p class="stamp">
-    Last reviewed <b>{formatDate(d.lastReviewed)}</b> ·{' '}
+    Last reviewed{' '}
+    <b>
+      <time datetime={isoDate(d.lastReviewed)}>{formatDate(d.lastReviewed)}</time>
+    </b>{' '}
+    ·{' '}
     <a href="/methodology/">how scores work</a>
   </p>
 </Base>

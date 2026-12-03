@@ -48,8 +48,14 @@ const lastChecked = Object.values(prices)
           <a href={`/niches/${niche.id}/`}>
             <span class="name">{niche.data.title}</span>
             <span class="job">{niche.data.job}</span>
-            <span class:list={['state', { picked: ranked > 0 }]}>
-              {ranked > 0 ? `${ranked} ranked` : 'no pick yet'}
+            <span class:list={['state', { picked: ranked > 0 && count > 1 }]}>
+              {
+                count > 1 && ranked > 0
+                  ? `${ranked} ranked`
+                  : count === 1
+                    ? 'only product sourced'
+                    : 'no pick yet'
+              }
               <br />
               {count} sourced · {formatDate(niche.data.lastReviewed)}
             </span>

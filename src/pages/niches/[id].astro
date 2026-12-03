@@ -6,7 +6,14 @@ import ComparisonTable from '../../components/ComparisonTable.astro';
 import Outbound from '../../components/Outbound.astro';
 import { loadSite, productsInNiche } from '../../lib/integrity';
 import { figureFor } from '../../lib/figures';
-import { formatDate, axisLabel, axisReason } from '../../lib/site';
+import {
+  formatDate,
+  isoDate,
+  axisLabel,
+  axisReason,
+  stockFor,
+  offerIdFor,
+} from '../../lib/site';
 
 export async function getStaticPaths() {
   const { niches, products, materials } = await loadSite();
@@ -36,6 +43,27 @@ const best = candidate?.data.rankStatus === 'ranked' ? candidate : undefined;
 const cheaper = d.verdict.cheaper
   ? inNiche.find((p) => p.id === d.verdict.cheaper && p.data.rankStatus === 'ranked')
   : undefined;
+
+/** The shape VerdictBox renders: the product, its price id and one link to check it. */
+const pickOf = (p: (typeof inNiche)[number]) => ({
+  name: p.data.model,
+  variant: p.data.variant,
+  slug: p.id,
+  why: p.data.buyIf,
+  priceId: p.data.priceId,
+  offerId: offerIdFor(p.data.priceId, p.data.affiliateLinkIds),
+});
+
+const bestPick = best ? pickOf(best) : undefined;
+const cheaperPick = cheaper ? pickOf(cheaper) : undefined;
+
+// If the pick cannot be bought, the reader needs somewhere to go from the same
+// box. Only a product with no recorded stock-out is offered, so the box never
+// implies availability that was not observed.
+const alternative =
+  best && stockFor(best.data.priceId) === 'out-of-stock'
+    ? ranked.filter((p) => p.id !== best.id && stockFor(p.data.priceId) !== 'out-of-stock').map(pickOf)[0]
+    : undefined;
 
 const failures = inNiche.flatMap((p) =>
   p.data.failures.map((f) => ({ product: p.data.model, ...f }))
@@ -68,15 +96,19 @@ const Figure = figureFor(niche.id);
   <p class="stamp"><a href="/niches/">Niches</a> / {d.title}</p>
   <h1>{d.title}</h1>
   <p class="muted">
-    Last reviewed <b>{formatDate(d.lastReviewed)}</b>
+    Last reviewed{' '}
+    <b>
+      <time datetime={isoDate(d.lastReviewed)}>{formatDate(d.lastReviewed)}</time>
+    </b>
   </p>
 
   <p>{d.job}</p>
   <p class="callout"><strong>Not for:</strong> {d.notFor}</p>
 
   <VerdictBox
-    best={best ? { name: best.data.model, variant: best.data.variant, slug: best.id, why: best.data.buyIf } : undefined}
-    cheaper={cheaper ? { name: cheaper.data.model, variant: cheaper.data.variant, slug: cheaper.id, why: cheaper.data.buyIf } : undefined}
+    best={bestPick}
+    alternative={alternative}
+    cheaper={cheaperPick}
     skipIf={d.verdict.skipIf}
     orderSentence={d.orderSentence}
   />
@@ -175,7 +207,11 @@ const Figure = figureFor(niche.id);
   />
 
   <p class="stamp">
-    Last reviewed <b>{formatDate(d.lastReviewed)}</b> · prices are re-checked, not scraped once ·{' '}
+    Last reviewed{' '}
+    <b>
+      <time datetime={isoDate(d.lastReviewed)}>{formatDate(d.lastReviewed)}</time>
+    </b>{' '}
+    · prices are re-checked, not scraped once ·{' '}
     <a href="/methodology/">methodology</a>
     {
       materials.length === 0 && (

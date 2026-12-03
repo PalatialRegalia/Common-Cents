@@ -2,60 +2,123 @@
 // The verdict box: best pick, best cheaper pick if one exists, who should skip.
 // Everything here links into the comparison below — nothing is hidden behind a
 // sort control or a hover state.
+//
+// The pick now carries the price, the date that price was checked, the stock
+// state recorded at that same check, and one link to where the price can be
+// verified. That is the whole point of the box: a reader can act from the top
+// of the page instead of hunting for a text link at the bottom of it.
+import { currentPrice, money, formatDate, isoDate, stockFor, getLink } from '../lib/site';
+
 interface Pick {
   name: string;
   variant?: string;
   slug: string;
   why: string;
+  priceId: string;
+  /** A retailer link if one is registered, else the source the price was read from. */
+  offerId?: string;
 }
 
 interface Props {
   best?: Pick;
+  /** The next ranked product, used only when the best pick was out of stock. */
+  alternative?: Pick;
   cheaper?: Pick;
   skipIf: string;
   orderSentence: string;
 }
 
-const { best, cheaper, skipIf, orderSentence } = Astro.props;
+const { best, alternative, cheaper, skipIf, orderSentence } = Astro.props;
+
+const rows: Array<{ label: string; pick?: Pick; empty?: string }> = [
+  {
+    label: 'Best pick',
+    pick: best,
+    empty:
+      'No ranked pick yet. Nothing here has been compared against a second product, so an order would be invented. Anything sourced is listed below as an unranked reference.',
+  },
+  ...(alternative && alternative.slug !== cheaper?.slug
+    ? [
+        {
+          label: 'Next ranked',
+          pick: alternative,
+        },
+      ]
+    : []),
+  {
+    label: 'Cheaper pick',
+    pick: cheaper,
+    empty:
+      'None published. One product is sourced for this job, so a cheaper comparison would be invented rather than found.',
+  },
+];
+
+// The disclosure has to sit above the first affiliate link, and the first
+// affiliate link on the page may well be this one.
+const hasAffiliate = [best, alternative, cheaper].some(
+  (p) => (p?.offerId ? getLink(p.offerId)?.affiliate : false)
+);
 ---
 
 <section class="verdict" aria-label="Short verdict">
+  {
+    hasAffiliate && (
+      <p class="disclosure-line">
+        Some links below are affiliate links. If you buy through one, this site earns a commission
+        at no extra cost to you. Commission never changes a ranking.{' '}
+        <a href="/disclosure/">Full disclosure</a>.
+      </p>
+    )
+  }
   <dl>
-    <dt>Best pick</dt>
-    <dd>
-      {
-        best ? (
-          <>
-            <a class="pick" href={`/products/${best.slug}/`}>{best.name}</a>
-            {best.variant && <span class="variant">{best.variant}</span>}
-            <span class="why">{best.why}</span>
-          </>
-        ) : (
-          <span class="why">
-            No ranked pick yet. Nothing here has been compared against a second product, so an
-            order would be invented. Anything sourced is listed below as an unranked reference.
-          </span>
-        )
-      }
-    </dd>
-
-    <dt>Cheaper pick</dt>
-    <dd>
-      {
-        cheaper ? (
-          <>
-            <a class="pick" href={`/products/${cheaper.slug}/`}>{cheaper.name}</a>
-            {cheaper.variant && <span class="variant">{cheaper.variant}</span>}
-            <span class="why">{cheaper.why}</span>
-          </>
-        ) : (
-          <span class="why">
-            None published. One product is sourced for this job, so a cheaper comparison would be
-            invented rather than found.
-          </span>
-        )
-      }
-    </dd>
+    {
+      rows.map(({ label, pick, empty }) => (
+        <>
+          <dt>{label}</dt>
+          <dd>
+            {pick ? (
+              <>
+                <a class="pick" href={`/products/${pick.slug}/`}>
+                  {pick.name}
+                </a>
+                {pick.variant && <span class="variant">{pick.variant}</span>}
+                <span class="why">{pick.why}</span>
+                {(() => {
+                  const record = currentPrice(pick.priceId);
+                  const latest = record?.latest;
+                  if (!latest) return null;
+                  const offer = getLink(pick.offerId);
+                  return (
+                    <span class="offer">
+                      <span class="price">{money(latest.amount, record.entry.currency)}</span>
+                      <span class="stamp">
+                        checked <time datetime={isoDate(latest.on)}>{formatDate(latest.on)}</time>
+                      </span>
+                      {stockFor(pick.priceId) === 'out-of-stock' && (
+                        <span class="tag stale">out of stock at check</span>
+                      )}
+                      {offer && (
+                        <a
+                          class="cta"
+                          href={offer.url}
+                          rel={offer.affiliate ? 'sponsored noopener' : 'noopener'}
+                        >
+                          {offer.affiliate
+                            ? `Check price at ${offer.retailer.split(' (')[0]}`
+                            : `Product page · ${offer.retailer.split(' (')[0]}`}
+                        </a>
+                      )}
+                    </span>
+                  );
+                })()}
+              </>
+            ) : (
+              <span class="why">{empty}</span>
+            )}
+          </dd>
+        </>
+      ))
+    }
 
     <dt>Skip the pick if</dt>
     <dd>{skipIf}</dd>
@@ -64,3 +127,4 @@ const { best, cheaper, skipIf, orderSentence } = Astro.props;
     <dd>{orderSentence}</dd>
   </dl>
 </section>
+

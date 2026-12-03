@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { loadSite } from '../lib/integrity';
-import { formatDate } from '../lib/site';
+import { formatDate, isoDate } from '../lib/site';
 import updatesData from '../data/updates.json';
 
 type Update = {
@@ -53,7 +53,8 @@ const KIND_LABEL: Record<string, string> = {
         return (
           <li>
             <span class="stamp">
-              {formatDate(u.date)} · {KIND_LABEL[u.kind] ?? u.kind}
+              <time datetime={isoDate(u.date)}>{formatDate(u.date)}</time> ·{' '}
+              {KIND_LABEL[u.kind] ?? u.kind}
             </span>
             <span class="tag scope">{u.targetId}</span>
             {href ? <a href={href}>{u.summary}</a> : u.summary}

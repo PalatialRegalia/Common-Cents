@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { loadSite, productsInNiche } from '../../lib/integrity';
-import { formatDate, axisLabel } from '../../lib/site';
+import { formatDate, isoDate, axisLabel } from '../../lib/site';
 
 const { niches, products } = await loadSite();
 
@@ -32,8 +32,19 @@ const rows = niches
             <p>{niche.data.job}</p>
             <p class="stamp">
               {items.length} product{items.length === 1 ? '' : 's'}
-              {ranked.length === 0 ? ' · none ranked yet' : ` · ${ranked.length} ranked`} ·
-              reviewed <b>{formatDate(niche.data.lastReviewed)}</b>
+              {
+                items.length === 1
+                  ? ' · only product sourced, no comparison yet'
+                  : ranked.length === 0
+                    ? ' · none ranked yet'
+                    : ` · ${ranked.length} ranked`
+              }{' '}
+              · reviewed{' '}
+              <b>
+                <time datetime={isoDate(niche.data.lastReviewed)}>
+                  {formatDate(niche.data.lastReviewed)}
+                </time>
+              </b>
             </p>
             <p class="stamp">axes: {niche.data.axes.map((a) => axisLabel(a).toLowerCase()).join(', ')}</p>
           </li>

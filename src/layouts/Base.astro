@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE } from '../lib/site';
+import { SITE, isConfigured, metaDescription } from '../lib/site';
 
 interface Props {
   title: string;
@@ -14,6 +14,15 @@ const { title, description = SITE.description, mainClass } = Astro.props;
 // Don't render "Common Cents · Common Cents" on the home page.
 const pageTitle = title === SITE.name ? title : `${title} · ${SITE.name}`;
 
+// Search engines truncate around 155–160 characters; cut at a word here rather
+// than let the SERP cut mid-word.
+const metaDesc = metaDescription(description);
+
+// A canonical URL and an og:url are only correct once a real domain exists, and
+// a wrong canonical is worse than none: it points crawlers at someone else.
+const base = isConfigured(Astro.site) ? Astro.site : undefined;
+const canonical = base ? new URL(Astro.url.pathname, base).href : undefined;
+
 const nav = [
   ['/niches/', 'Niches'],
   ['/products/', 'Products'],
@@ -21,6 +30,10 @@ const nav = [
   ['/materials/', 'Materials'],
   ['/methodology/', 'Methodology'],
 ];
+
+// A section is current when the path is inside it; "/niches/" also covers
+// "/niches/edc-flashlight/".
+const isCurrent = (href: string) => Astro.url.pathname.startsWith(href);
 ---
 
 <!doctype html>
@@ -29,8 +42,14 @@ const nav = [
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
-    <meta name="description" content={description} />
-    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />
+    <meta name="description" content={metaDesc} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={metaDesc} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    <meta name="twitter:card" content="summary" />
     <meta name="color-scheme" content="light" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
@@ -41,7 +60,13 @@ const nav = [
       <div class="wrap">
         <a class="brand" href="/">Common Cents <span>durable goods research</span></a>
         <nav class="nav" aria-label="Sections">
-          {nav.map(([href, label]) => <a href={href}>{label}</a>)}
+          {
+            nav.map(([href, label]) => (
+              <a href={href} aria-current={isCurrent(href) ? 'page' : undefined}>
+                {label}
+              </a>
+            ))
+          }
         </nav>
       </div>
     </header>

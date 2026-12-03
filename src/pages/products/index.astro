@@ -1,10 +1,18 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { loadSite } from '../../lib/integrity';
-import { formatDate } from '../../lib/site';
+import { formatDate, isoDate, rankPhrase } from '../../lib/site';
 
 const { products, brands, niches } = await loadSite();
 const rows = [...products].sort((a, b) => a.data.model.localeCompare(b.data.model));
+
+// A rank only means something against a second product. Count the ranked
+// products per niche so a lone product is described as what it is.
+const rankedTotals = new Map<string, number>();
+for (const p of products) {
+  if (p.data.rankStatus !== 'ranked') continue;
+  rankedTotals.set(p.data.niche, (rankedTotals.get(p.data.niche) ?? 0) + 1);
+}
 ---
 
 <Base title="Products" description="Every product page on this site, with its niche and rank status.">
@@ -42,9 +50,11 @@ const rows = [...products].sort((a, b) => a.data.model.localeCompare(b.data.mode
                 </a>
               </td>
               <td data-label="Status">
-                {p.data.rankStatus === 'ranked' ? `ranked #${p.data.rank}` : 'unranked'}
+                {rankPhrase(p.data, rankedTotals.get(p.data.niche) ?? 0)}
               </td>
-              <td class="num" data-label="Reviewed">{formatDate(p.data.lastReviewed)}</td>
+              <td class="num" data-label="Reviewed">
+                <time datetime={isoDate(p.data.lastReviewed)}>{formatDate(p.data.lastReviewed)}</time>
+              </td>
             </tr>
           ))
         }

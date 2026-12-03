@@ -2,7 +2,7 @@
 // A price is only ever shown with the date it was checked, the variant it belongs
 // to, and any caveat recorded at check time. There is no path to render a number
 // without that context: currency, date and note come from the same record.
-import { currentPrice, priceHistory, money, formatDate, daysSince, getLink } from '../lib/site';
+import { currentPrice, priceHistory, money, formatDate, isoDate, daysSince, getLink } from '../lib/site';
 
 interface Props {
   priceId: string;
@@ -37,7 +37,7 @@ const pct = (amount: number) => {
             : ''}
         </span>
         <span class="stamp">
-          Price observed <b>{formatDate(latest.on)}</b>
+          Price checked <b><time datetime={isoDate(latest.on)}>{formatDate(latest.on)}</time></b>
         </span>
         {latest.available === false && <span class="tag stale">out of stock at check</span>}
         {stale && <span class="tag stale">check overdue — verify before buying</span>}

@@ -2,7 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { loadSite } from '../../lib/integrity';
-import { formatDate } from '../../lib/site';
+import { formatDate, isoDate } from '../../lib/site';
 
 export async function getStaticPaths() {
   const { materials, products } = await loadSite();
@@ -54,5 +54,10 @@ const m = material.data;
     )
   }
 
-  <p class="stamp">Last reviewed <b>{formatDate(m.lastReviewed)}</b></p>
+  <p class="stamp">
+    Last reviewed{' '}
+    <b>
+      <time datetime={isoDate(m.lastReviewed)}>{formatDate(m.lastReviewed)}</time>
+    </b>
+  </p>
 </Base>

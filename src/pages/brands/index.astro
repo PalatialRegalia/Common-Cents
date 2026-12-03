@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { loadSite } from '../../lib/integrity';
-import { formatDate } from '../../lib/site';
+import { formatDate, isoDate } from '../../lib/site';
 
 const { brands, products } = await loadSite();
 const rows = [...brands].sort((a, b) => a.data.name.localeCompare(b.data.name));
@@ -25,7 +25,11 @@ const rows = [...brands].sort((a, b) => a.data.name.localeCompare(b.data.name));
             <p>{b.data.warrantySummary}</p>
             <p class="stamp">
               {own.length} product{own.length === 1 ? '' : 's'} · checked{' '}
-              <b>{formatDate(b.data.warrantyChecked)}</b>
+              <b>
+                <time datetime={isoDate(b.data.warrantyChecked)}>
+                  {formatDate(b.data.warrantyChecked)}
+                </time>
+              </b>
               {b.data.conflict ? ' · statements conflict' : ''}
             </p>
           </li>

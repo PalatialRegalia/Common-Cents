@@ -3,21 +3,31 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Outbound from '../../components/Outbound.astro';
 import { loadSite } from '../../lib/integrity';
-import { formatDate, getLink } from '../../lib/site';
+import { formatDate, getLink, rankPhrase, isoDate } from '../../lib/site';
 
 export async function getStaticPaths() {
   const { brands, products, niches } = await loadSite();
+
+  // Ranked products per niche, so "ranked #1 of ..." is never claimed against
+  // a field of one.
+  const rankedTotals = new Map<string, number>();
+  for (const p of products) {
+    if (p.data.rankStatus !== 'ranked') continue;
+    rankedTotals.set(p.data.niche, (rankedTotals.get(p.data.niche) ?? 0) + 1);
+  }
+
   return brands.map((brand) => ({
     params: { id: brand.id },
     props: {
       brand,
       products: products.filter((p) => p.data.brand === brand.id),
       niches,
+      rankedTotals,
     },
   }));
 }
 
-const { brand, products } = Astro.props;
+const { brand, products, rankedTotals } = Astro.props;
 const { Content } = await render(brand);
 const b = brand.data;
 
@@ -29,7 +39,12 @@ const sourceUrl = (id: string) => getLink(id)?.url;
 <Base title={b.name} description={`${b.name}: warranty scope, claim steps, exclusions and known conflicts.`}>
   <p class="stamp"><a href="/brands/">Brands</a> / {b.name}</p>
   <h1>{b.name}</h1>
-  <p class="muted">Warranty checked <b>{formatDate(b.warrantyChecked)}</b></p>
+  <p class="muted">
+    Warranty checked{' '}
+    <b>
+      <time datetime={isoDate(b.warrantyChecked)}>{formatDate(b.warrantyChecked)}</time>
+    </b>
+  </p>
 
   <h2>Warranty in one paragraph</h2>
   <p>{b.warrantySummary}</p>
@@ -94,11 +109,16 @@ const sourceUrl = (id: string) => getLink(id)?.url;
         <li>
           <a href={`/products/${p.id}/`}>{p.data.model}</a>
           {p.data.variant ? ` (${p.data.variant})` : ''} —{' '}
-          {p.data.rankStatus === 'ranked' ? `ranked #${p.data.rank}` : 'unranked reference'}
+          {rankPhrase(p.data, rankedTotals.get(p.data.niche) ?? 0)}
         </li>
       ))
     }
   </ul>
 
-  <p class="stamp">Last reviewed <b>{formatDate(b.lastReviewed)}</b></p>
+  <p class="stamp">
+    Last reviewed{' '}
+    <b>
+      <time datetime={isoDate(b.lastReviewed)}>{formatDate(b.lastReviewed)}</time>
+    </b>
+  </p>
 </Base>

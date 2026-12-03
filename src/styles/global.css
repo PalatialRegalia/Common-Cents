@@ -106,6 +106,12 @@ body {
   border-bottom-color: var(--accent);
 }
 
+/* Which section you are in. Without this the masthead is the same on 83 pages. */
+.nav a[aria-current='page'] {
+  color: var(--ink);
+  border-bottom-color: var(--accent);
+}
+
 /* ---------- type ---------- */
 
 h1 {
@@ -248,6 +254,50 @@ code {
 @media (max-width: 34rem) {
   .verdict dl { grid-template-columns: 1fr; gap: 0.15rem; }
   .verdict dt { margin-top: 0.6rem; }
+}
+
+/* The price, the stock state recorded with it, and one way to act — inside the
+   verdict, so the reader never has to scroll to the bottom of the page to find
+   the only commercial link on it. */
+.verdict .offer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 0.7rem;
+  margin-top: 0.45rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid var(--rule);
+}
+
+.verdict .offer .price { font-size: 1rem; font-weight: 600; }
+
+/* A hairline rectangle that inverts on hover: the only button on the site, and
+   it is drawn with the same rule weight as a table. */
+.verdict .cta {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--ink);
+  padding: 0.22rem 0.5rem;
+  background: var(--bg);
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+@media (max-width: 34rem) {
+  /* The retailer name pushes the label past 390px; let it wrap rather than
+     overflow the box. */
+  .verdict .cta { white-space: normal; }
+}
+
+.verdict .cta:hover,
+.verdict .cta:focus-visible {
+  background: var(--ink);
+  color: var(--bg);
 }
 
 /* ---------- labels ---------- */
@@ -451,8 +501,15 @@ code {
      lost by dropping the grid rather than squeezing eight columns into 390px. */
   .matrix { display: none; }
   .detail { margin-top: 0.5rem; border-top: 0; }
-  .detail dl { grid-template-columns: 7.5rem 1.6rem; }
+  /* The label takes the free width and the number keeps a fixed column; the
+     basis spans both. A fixed label column here left the sentence two words
+     wide on a phone. */
+  .detail dl { grid-template-columns: 1fr 2rem; }
   .detail dd.basis { grid-column: 1 / -1; }
+  /* With the label no longer in a fixed column, the score groups need a gap
+     and a heavier label or they read as one long paragraph. */
+  .detail dt { margin-top: 0.6rem; font-weight: 650; color: var(--ink); }
+  .detail dl > dt:first-child { margin-top: 0; }
 }
 
 
