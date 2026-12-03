@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { loadSite } from '../lib/integrity';
-import { formatDate, prices, currentPrice, money, stockFor } from '../lib/site';
+import { formatDate, prices } from '../lib/site';
 import updatesData from '../data/updates.json';
 
 const { niches, products } = await loadSite();
@@ -10,9 +10,12 @@ const rows = [...niches]
   .map((n) => {
     const inNiche = products.filter((p) => p.data.niche === n.id);
     const ranked = inNiche.filter((p) => p.data.rankStatus === 'ranked');
-    const best = ranked.find((p) => p.data.rank === 1);
-    const price = best ? currentPrice(best.data.priceId)?.latest : undefined;
-    return { niche: n, count: inNiche.length, ranked: ranked.length, best, price };
+    return {
+      niche: n,
+      count: inNiche.length,
+      ranked: ranked.length,
+      best: ranked.find((p) => p.data.rank === 1),
+    };
   })
   .sort((a, b) => a.niche.data.title.localeCompare(b.niche.data.title));
 
@@ -45,7 +48,7 @@ const lastChecked = Object.values(prices)
   <h2>Niches</h2>
   <ul class="ledger">
     {
-      rows.map(({ niche, count, ranked, best, price }) => (
+      rows.map(({ niche, count, ranked, best }) => (
         <li>
           <a href={`/niches/${niche.id}/`}>
             <span class="name">{niche.data.title}</span>
@@ -61,14 +64,7 @@ const lastChecked = Object.values(prices)
               <br />
               {count} sourced · {formatDate(niche.data.lastReviewed)}
             </span>
-            {best && (
-              <span class="pick">
-                Pick · {best.data.model}
-                {price ? ` · ${money(price.amount)}` : ''}
-                {price ? ` (checked ${formatDate(price.on)})` : ''}
-                {best && stockFor(best.data.priceId) === 'out-of-stock' ? ' · out of stock at check' : ''}
-              </span>
-            )}
+            {best && <span class="pick">Pick · {best.data.model}</span>}
           </a>
         </li>
       ))

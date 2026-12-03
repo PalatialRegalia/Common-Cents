@@ -271,33 +271,25 @@ code {
 
 .verdict .offer .price { font-size: 1rem; font-weight: 600; }
 
-/* A hairline rectangle that inverts on hover: the only button on the site, and
-   it is drawn with the same rule weight as a table. */
+/* The action is a line of text with an arrow, not a button in a box. A boxed
+   control is the one piece of interface furniture on an otherwise printed page,
+   and it was pulling the eye away from the price it sits next to. */
 .verdict .cta {
   font-family: var(--mono);
-  font-size: 0.72rem;
-  line-height: 1.4;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--ink);
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--ink-2);
   text-decoration: none;
-  border: 1px solid var(--ink);
-  padding: 0.22rem 0.5rem;
-  background: var(--bg);
-  white-space: nowrap;
-  max-width: 100%;
+  border-bottom: 1px solid var(--rule-2);
+  padding-bottom: 1px;
 }
 
-@media (max-width: 34rem) {
-  /* The retailer name pushes the label past 390px; let it wrap rather than
-     overflow the box. */
-  .verdict .cta { white-space: normal; }
-}
+.verdict .cta::after { content: ' →'; }
 
 .verdict .cta:hover,
 .verdict .cta:focus-visible {
-  background: var(--ink);
-  color: var(--bg);
+  color: var(--ink);
+  border-bottom-color: var(--accent);
 }
 
 /* ---------- labels ---------- */
@@ -321,6 +313,16 @@ code {
 .tag.verified { border-color: var(--accent); background: var(--accent-tint); color: var(--accent); }
 .tag.unverified { border-style: dashed; color: var(--ink-3); }
 .tag.stale { border-color: var(--warn); background: var(--warn-tint); color: var(--warn); }
+
+/* A scope label is taxonomy, not a warning. Left as a chip it put five boxes on
+   every product page and made the one real alert look like more of the same, so
+   it reads as a caption instead. */
+.tag.scope {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--ink-3);
+}
 
 /* ---------- panels and callouts ---------- */
 
@@ -443,10 +445,10 @@ code {
   bottom: 0.5rem;
   transform: translateX(-50%);
   width: 2.4rem;
-  height: 3px;
+  height: 2px;
   background: linear-gradient(
     to right,
-    var(--accent) calc(var(--v, 0) * 20%),
+    var(--ink-2) calc(var(--v, 0) * 20%),
     var(--rule) 0
   );
 }
@@ -587,11 +589,11 @@ code {
    a product makes the reader open every page to find out what it recommends. */
 .ledger .pick {
   grid-column: 2;
-  margin-top: 0.15rem;
+  margin-top: 0.3rem;
   font-family: var(--mono);
   font-size: 0.72rem;
   line-height: 1.5;
-  color: var(--accent);
+  color: var(--ink-3);
 }
 
 .card .pick {
@@ -599,7 +601,7 @@ code {
   font-family: var(--mono);
   font-size: 0.72rem;
   line-height: 1.5;
-  color: var(--accent);
+  color: var(--ink-3);
 }
 
 @media (max-width: 46rem) {

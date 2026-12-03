@@ -50,7 +50,6 @@ function firstSentence(text: string): string {
             </td>
             <td data-label="Postage">
               {b.data.shipping.who}
-              {!b.data.shipping.verified && <span class="tag unverified">unverified</span>}
             </td>
             <td class="num" data-label="Products">{countFor(b.id)}</td>
             <td class="num" data-label="Checked">
