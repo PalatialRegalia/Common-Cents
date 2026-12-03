@@ -19,20 +19,22 @@ of "most searched" would be invented, and this file will not do that.
 
 ## The build rule
 
-A niche is published when it has **three** sourced products, compared on its five axes. Two products is a
-pair, not a comparison; one is a product page with a niche written around it.
+The shape of a niche is **a pick and a cheaper alternative**: two products, compared on five axes, with the
+page stating what the order is for. A third product is added only when it changes the decision — a different
+construction, a materially different price, a documented failure the others do not have.
+
+A colourway, a capacity variant, or a product added to reach a number is not a third product. Padding a page
+to look complete is the same failure as leaving it half-built: the reader cannot tell the difference, and the
+site's only asset is that they can.
 
 Each cycle therefore does one of two things:
 
-- **one new niche** from Tier A, built straight to three products
-- **one thin niche lifted** to the floor of three
-
-That keeps breadth growing without leaving a trail of single-product pages, which is the failure mode
-that makes a directory feel empty.
+- **one new niche** from Tier A, built to a pick and a cheaper alternative
+- **one thin niche lifted** from one product to two
 
 ## Definition of done for a niche
 
-- three or more products ranked against each other, each with five scored axes and a basis sentence
+- two or more products ranked against each other, each with five scored axes and a basis sentence
 - every price verified from a primary source with a check date, and a purchase link (affiliate if a
   programme exists, manufacturer otherwise)
 - warranty terms, claim steps, exclusions and postage captured on the brand page
@@ -66,38 +68,50 @@ that makes a directory feel empty.
 | Wallet (bifold) | already researched in the source notes (Saddleback) |
 | EDC pen | already researched in the source notes (Fisher Space Pen) |
 
-## Coverage floor — three products per niche
+## Coverage — where each niche stands
 
-Current state, and what the next product is. A storefront that blocks automated checks is not a dead end,
-but it costs a manual price capture, so those sit last.
+Eleven of sixteen niches have their pick and a cheaper alternative. Five still have a single product, so
+there is nothing to compare them against yet; each needs **one** more, not a third for the look of it.
 
-| Niche | Have | Next product | Status |
-| --- | --- | --- | --- |
-| Carry-all rucksack | 3 | — | at floor |
-| Chef's knife (8 in) | 3 | — | at floor |
-| EDC flashlight | 3 | — | at floor |
-| Hard-use camp knife | 3 | — | at floor |
-| Hiking socks | 3 | — | at floor |
-| Liquid-fuel pocket lighter | 3 | — | at floor (two ranked, one listed as a reference because it ties on every axis) |
-| Pocket multitool knife | 3 | — | at floor |
-| Pocket pliers | 3 | — | at floor |
-| Trail water bottle | 3 | — | at floor |
-| Cast iron skillet (12 in) | 2 | a third **12-inch** maker. Lodge's other 12 in SKUs are graphic variants of the same pan and Field's No.12 is not in its catalogue | blocked |
-| Hot-drink vacuum bottle | 2 | a third brand that publishes retention figures. Stanley and Zojirushi only offer capacity/colour variants of the models already here | blocked |
-| Daypacks | 1 | GORUCK Bullet Ruck 15L, plus one more | blocked on Osprey/Mystery Ranch storefronts |
-| Binoculars | 1 | a second 10x42 | blocked: Vortex product feed returns 404 |
-| Overbuilt duffel | 1 | GORUCK Kit Bag, plus one more | blocked: Red Oxx returns 403, Mystery Ranch 404 |
-| Small protective case | 1 | Pelican 1120 or 1450 | blocked: Pelican returns 403 — manual capture |
-| Traditional folding hunter | 1 | Buck 112 Ranger | blocked: Buck returns 404 — manual capture |
+| Niche | Products | Needs |
+| --- | --- | --- |
+| Daypacks | 1 | one cheaper alternative. Osprey and Mystery Ranch both block automated checks |
+| Binoculars | 1 | a second 10x42. Vortex feed returns 404 |
+| Overbuilt duffel | 1 | a cheaper alternative. Red Oxx returns 403, Mystery Ranch 404 |
+| Small protective case | 1 | a cheaper alternative. Pelican returns 403 — manual capture |
+| Traditional folding hunter | 1 | a cheaper alternative. Buck returns 404 — manual capture |
 
-Nine niches are at the floor. The products that got them there, all with prices read from the maker's own
-feed on 2026-12-02 and re-verified by `npm run prices:check`: Fenix E12 V3.0, Gerber LMF II Infantry,
-Leatherman Skeletool, Klean Kanteen 40oz Wide, Darn Tough Hiker Boot Full Cushion, Knipex Cobra 150 mm,
-WÜSTHOF Classic 8 in half bolster, GORUCK GR2 waxed canvas, Zippo Classic Brushed Chrome.
+The other eleven carry two or three products and are structurally complete: EDC flashlight, hard-use camp
+knife, pocket multitool knife, trail water bottle, hiking socks, pocket pliers, chef's knife, carry-all
+rucksack, liquid-fuel lighter, cast iron skillet, hot-drink vacuum bottle.
 
-The pattern in the two "blocked" rows above the storefront list is worth recording: a niche defined narrowly
-(12-inch pan, 8-inch knife, 10x42 optic) is limited by how many makers sell *that* product, not by how many
-makers exist. Colourways and capacity variants are the same product and do not count.
+## Scoring debt — the real backlog
+
+The build now reports every axis that scores identically for all products in its niche, because a flat row
+does no ranking work. Current count: **15 flat rows across the seven niches with more than one product.**
+
+| Niche | Flat axes |
+| --- | --- |
+| Hiking socks | durability 3, performance 4, reliability 4 — three of five abstain, so the order rests on value and warranty |
+| Pocket pliers | durability 4, simplicity 4, warranty 2 |
+| Cast iron skillet (12 in) | durability 5, performance 4, repairability 5 |
+| Pocket multitool knife | value 4, reliability 4 |
+| Hot-drink vacuum bottle | durability 4, simplicity 3 |
+| Trail water bottle | reliability 4 |
+| Hard-use camp knife | durability 4 |
+
+This is the next body of work, and it is research, not editing: each flat row has to be re-derived from
+published evidence that separates the two products, or the axis rotated out for one that the evidence can
+separate. Hiking socks goes first — it currently ranks on two axes out of five.
+
+A dead axis, where every product in a multi-product niche reads n/a, fails the build outright. A flat one
+warns on every build so it cannot be forgotten. Colourways and capacity variants are the same product and
+never count as a second.
+
+The nine additions made on 2026-12-02 all carry prices read from the maker's own feed and re-verified by
+`npm run prices:check`: Fenix E12 V3.0, Gerber LMF II Infantry, Leatherman Skeletool, Klean Kanteen 40oz
+Wide, Darn Tough Hiker Boot Full Cushion, Knipex Cobra 150 mm, WÜSTHOF Classic 8 in half bolster, GORUCK GR2
+waxed canvas, Zippo Classic Brushed Chrome.
 
 ## Known dead ends
 

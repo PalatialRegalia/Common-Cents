@@ -1,7 +1,9 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
-// The nine axes the site is allowed to use. Each niche picks exactly five.
+// The axis pool. Each niche picks exactly five from it, and rotates a pair of
+// axes in or out to suit the job: an axis only earns its place if the products
+// in that niche can differ on it and the published evidence can separate them.
 export const AXES = [
   'durability',
   'value',
@@ -12,6 +14,9 @@ export const AXES = [
   'repairability',
   'weight',
   'weather-resistance',
+  'capacity',
+  'cleanability',
+  'ergonomics',
 ] as const;
 
 const date = z.coerce.date();

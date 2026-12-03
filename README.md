@@ -74,7 +74,7 @@ over `http://`, which is what `dev` and `preview` do.
 
 `src/data/niche-queue.md` holds the plan of record: which niches come next, in what order, and why.
 Reorder it freely — nothing reads it at build time. The rule that keeps the site from filling up with
-single-product pages: each cycle adds one new niche **and** lifts one thin niche to three products.
+single-product pages: each cycle adds one new niche **and** lifts one thin niche to a second product.
 
 1. Create `src/content/niches/<slug>.md`. Pick exactly five axes from the nine allowed, and write one
    sentence per axis explaining why it matters for that job.
@@ -85,7 +85,7 @@ single-product pages: each cycle adds one new niche **and** lifts one thin niche
    text, and hides it below 960px and in print.
 3. Set `verdict.best` to a product id, or omit it. A pick is only rendered if that product is ranked.
 4. Say in one sentence what the order is for ("Ranked for hard field use, not for lowest price").
-5. Leave `thinComparison: true` until three products are ranked.
+5. Leave `thinComparison: true` until a second product is ranked.
 
 ## Adding a product
 

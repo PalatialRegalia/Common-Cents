@@ -107,6 +107,9 @@ export const AXIS_LABELS: Record<string, string> = {
   repairability: 'Repairability',
   weight: 'Weight',
   'weather-resistance': 'Weather resistance',
+  capacity: 'Capacity',
+  cleanability: 'Cleanability',
+  ergonomics: 'Ergonomics',
 };
 
 export function axisLabel(axis: string): string {

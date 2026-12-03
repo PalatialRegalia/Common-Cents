@@ -98,6 +98,29 @@ export async function loadSite() {
     }
   }
 
+  // An axis earns its place only if it can separate the products in its niche.
+  // A row that reads n/a for every product, or the same number for every
+  // product, is a column of noise rather than a comparison. Dead axes fail the
+  // build; flat ones are reported on every build so the scoring gets another
+  // look instead of the axis quietly doing nothing.
+  const flatAxes: string[] = [];
+  for (const n of niches) {
+    const rankeds = products.filter((p) => p.data.niche === n.id && p.data.rankStatus === 'ranked');
+    if (rankeds.length < 2) continue;
+    for (const axis of n.data.axes) {
+      const values = rankeds.map((p) => p.data.scores[axis]?.score);
+      if (values.every((v) => v === 'n/a')) {
+        problems.push(
+          `niche ${n.id}: axis "${axis}" is n/a for every ranked product — rotate it out for one the evidence can separate`
+        );
+      } else if (new Set(values).size === 1) {
+        flatAxes.push(
+          `niche ${n.id.padEnd(28)} ${axis.padEnd(20)} all ${values[0]} across ${rankeds.length} products`
+        );
+      }
+    }
+  }
+
   for (const b of brands) {
     if (b.data.warrantyLinkId && !linkIds.has(b.data.warrantyLinkId)) {
       problems.push(`brand ${b.id}: unknown warrantyLinkId "${b.data.warrantyLinkId}"`);
@@ -118,6 +141,16 @@ export async function loadSite() {
   if (problems.length) {
     throw new Error(
       `Content integrity check failed (${problems.length}):\n  - ` + problems.join('\n  - ')
+    );
+  }
+
+  // Not fatal, but worth seeing on every build: these axes are not separating
+  // anything, so the order below rests on the other ones.
+  if (flatAxes.length) {
+    console.warn(
+      `\n${flatAxes.length} axis row(s) score identically for every product in their niche:\n  ` +
+        flatAxes.join('\n  ') +
+        '\n  Either re-score from evidence, or rotate the axis out for one that discriminates.\n'
     );
   }
 
