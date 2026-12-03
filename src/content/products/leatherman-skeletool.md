@@ -12,11 +12,11 @@ scores:
     score: 3
     basis: "Real pliers and a bit driver in 5 oz, but the blade is short and there is no saw or scissors, so breadth — the job here — is thin."
   value:
-    score: 4
-    basis: "At $89.95 it is $40 more than the Wingman and buys weight and a pocket clip rather than more tools."
-  reliability:
-    score: 4
-    basis: "Fewer pivots and springs than a full multi-tool, and a 25-year warranty that implies the frame is expected to outlast the owner."
+    score: 3
+    basis: "At $89.95 it costs $37 more than the Huntsman and $40 more than the Wingman while offering fewer tools, so it is the weakest value here; the premium buys weight and a clip."
+  ergonomics:
+    score: 5
+    basis: "A removable pocket clip and a carabiner in a five-ounce body, plus a one-hand blade: the only tool here that carries clipped to a pocket."
   warranty:
     score: 5
     basis: "25 years, stated on the product page, from a factory in Portland — the same policy that scores top for the Wingman."

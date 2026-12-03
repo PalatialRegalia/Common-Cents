@@ -14,9 +14,9 @@ scores:
   value:
     score: 4
     basis: "At $52.00 from the manufacturer's US store, the cost per useful function is low and the defect warranty is lifetime."
-  reliability:
-    score: 4
-    basis: "No electronics and no battery; the recorded failure is a cracked scale on arrival, which is exterior and replaceable."
+  ergonomics:
+    score: 3
+    basis: "A 91 mm symmetric body with no pocket clip and no one-hand opening published: it rides loose in a pocket and needs two hands."
   warranty:
     score: 3
     basis: "Lifetime coverage for defects in normal use, but the claim starts with a retailer or country representative and several product categories are excluded."

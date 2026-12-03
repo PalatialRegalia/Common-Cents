@@ -14,9 +14,9 @@ scores:
   value:
     score: 4
     basis: "At $49.95 it is $2.05 cheaper than the Huntsman and adds pliers; it gives up the saw and the smaller footprint."
-  reliability:
+  ergonomics:
     score: 4
-    basis: "No electronics and a mechanical tool; the failure paths are springs and pivots, not software."
+    basis: "An outside-accessible blade that opens one-handed, in a body with no pocket clip published."
   warranty:
     score: 5
     basis: "25 years, a named postage rule — Leatherman pays the return — and exclusions that actually anticipate owner behaviour, including rust and lost tools."

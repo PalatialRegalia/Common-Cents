@@ -2,12 +2,12 @@
 title: Pocket multitool knife
 job: One pocketable object that covers a blade, scissors, a saw and the small drivers you actually reach for on a walk, in a campsite or at a desk drawer. The job is breadth in a pocket, not heavy work.
 notFor: Pry bars, batoning, or anything where the tool will be leaned on. A folding multi-tool is a collection of small compromises; it is not a substitute for a fixed blade or a real screwdriver.
-axes: [simplicity, performance, value, reliability, warranty]
+axes: [simplicity, performance, value, ergonomics, warranty]
 axesWhy:
   - "Simplicity is measured in joints: every extra function is another spring and pivot that can bind."
   - "Performance here means the tools that matter do their small jobs well, not that the whole thing is strong."
   - "Value is judged against how often the tool gets used, at a dated price."
-  - "Reliability means it still opens after a year in a pocket full of grit."
+  - "Ergonomics is how it carries and opens: a clip, a one-hand blade, or a lump in the bottom of a pocket."
   - "Warranty matters because the failure modes are repairable and the policies vary enormously."
 verdict:
   best: victorinox-huntsman

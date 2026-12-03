@@ -88,13 +88,11 @@ rucksack, liquid-fuel lighter, cast iron skillet, hot-drink vacuum bottle.
 ## Scoring debt — the real backlog
 
 The build reports every axis that scores identically for all products in its niche, because a flat row does no
-ranking work. Current count: **9 flat rows across five niches.** A niche may keep a flat row only by writing
+ranking work. Current count: **4 flat rows across three niches.** A niche may keep a flat row only by writing
 down why in `flatAxesAcknowledged`; an unexplained one warns on every build.
 
 | Niche | Flat axes |
 | --- | --- |
-| Cast iron skillet (12 in) | durability 5, performance 4, repairability 5 |
-| Pocket multitool knife | value 4, reliability 4 |
 | Hot-drink vacuum bottle | durability 4, simplicity 3 |
 | Trail water bottle | reliability 4 |
 | Hard-use camp knife | durability 4 |
@@ -108,6 +106,12 @@ Cleared on 2026-12-02:
 - **Pocket pliers** — warranty was the same narrow policy at all three sizes, so it was rotated out for
   capacity. Durability and simplicity stay identical because the three tools are one design in three lengths;
   that reason is now recorded instead of left as a warning.
+- **Cast iron skillet** — durability, performance and repairability are identical because both pans are one
+  piece of sand-cast iron and neither maker publishes a hardness, thickness or thermal figure. All three rows
+  carry recorded reasons and the page states plainly that price and weight are what separate the pans.
+- **Pocket multitool knife** — reliability had no published evidence for any of the three tools, so the axis
+  was rotated out for ergonomics (clip, one-hand opening, how it carries). Value also separated: the
+  Skeletool's $89.95 now scores 3 against $49.95 and $52.00 for more tools.
 
 A dead axis, where every product in a multi-product niche reads n/a, fails the build outright. Colourways and
 capacity variants are the same product and never count as a second.

@@ -14,6 +14,10 @@ verdict:
   skipIf: "You need a lighter pan, or you want the manufacturer to publish what the premium buys."
 orderSentence: "Ranked on verified specifications, not on what the premium is supposed to feel like. One pan publishes its weight and the other does not, which is a large part of why the cheap one wins."
 thinComparison: false
+flatAxesAcknowledged:
+  durability: "Both pans are one piece of sand-cast iron with a baked seasoning and nothing applied over it. Neither maker publishes a hardness, a wall thickness or a thermal-shock figure, so an identical score is the finding rather than an omission."
+  performance: "Neither maker publishes a surface finish or a thermal specification. One publishes weight and the other publishes cooking-surface diameter, so there is no common number, and the real difference lands on the weight axis instead."
+  repairability: "Stripping and reseasoning is the same procedure on both pans; the premium construction does not change the repair path."
 lastReviewed: 2026-12-02
 ---
 
@@ -36,3 +40,11 @@ pan instead.
 
 A published pan weight and a stated cooking-surface finish from the premium maker. Either would let the
 expensive pan compete on the axis it is actually sold on.
+
+## Why three of the five rows are identical
+
+Cast iron is cast iron. Both pans are one piece of sand-cast metal with a baked seasoning and no coating, so
+durability, performance and repairability score the same, and each of those rows carries a written reason
+rather than a manufactured one-point difference. What actually separates these two pans is price and the one
+weight figure that only one of them publishes. A five-axis comparison that pretends otherwise would be
+inventing precision, which is the thing this site exists not to do.
