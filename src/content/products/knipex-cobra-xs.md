@@ -17,9 +17,9 @@ scores:
   value:
     score: 4
     basis: "At $32.72 it replaces several fixed wrenches for small work, provided the work is small."
-  warranty:
+  capacity:
     score: 2
-    basis: "Limited lifetime cover for the original purchaser only, with wear, misuse and abuse excluded and shipping costs not covered."
+    basis: "100 mm of body is the shortest reach here: it grips small fasteners and nothing that needs the jaws open wider."
 rankStatus: ranked
 rank: 3
 warrantySummary: "A US limited lifetime policy against defects, applying to the original end-user purchaser. Wear, misuse, abuse, alteration and accidents are excluded. Claims go through Knipex Tools LP or an authorised dealer with proof of purchase, and shipping is not covered."
@@ -39,10 +39,10 @@ skipIf: "You need leverage, insulated handles, or a warranty that survives resal
 lastReviewed: 2026-11-30
 ---
 
-## Read the word 'lifetime' carefully
+## A pocket tool, not a small wrench
 
-Lifetime here means the life of the tool in the hands of the person who bought it, against defects, with
-postage on the customer. That is a narrower promise than the phrase suggests, and it is scored as such.
+100 mm of body is the whole point: it disappears into a pocket and still has self-locking teeth. What it does
+not have is leverage, and leverage is what a seized fastener needs.
 
 ## What was not transferred
 

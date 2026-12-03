@@ -114,6 +114,8 @@ export async function loadSite() {
           `niche ${n.id}: axis "${axis}" is n/a for every ranked product — rotate it out for one the evidence can separate`
         );
       } else if (new Set(values).size === 1) {
+        const reason = n.data.flatAxesAcknowledged?.[axis];
+        if (reason && reason.trim().length >= 20) continue; // recorded finding, not an oversight
         flatAxes.push(
           `niche ${n.id.padEnd(28)} ${axis.padEnd(20)} all ${values[0]} across ${rankeds.length} products`
         );

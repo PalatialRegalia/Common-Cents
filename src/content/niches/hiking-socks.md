@@ -2,17 +2,17 @@
 title: Hiking socks
 job: A cushioned merino-blend sock that survives boot friction, manages moisture over a long day and does not bunch under the arch. The job is one pair that works hard and can be replaced when it wears through.
 notFor: Dress wear, compression therapy, or anyone who wants a sock that lasts forever. Merino blends wear out; the question is what happens when they do.
-axes: [durability, performance, value, reliability, warranty]
+axes: [durability, performance, value, ergonomics, warranty]
 axesWhy:
-  - "Durability is where the honest answer is uncomfortable: knitwear wears through at the heel and ball."
-  - "Performance means moisture handling and cushioning under load, not thickness."
+  - "Durability is where the honest answer is uncomfortable: knitwear wears through at the heel and ball, and nylon share is the one published number that bears on it."
+  - "Performance here is the wool share, because moisture handling and warmth are what merino does and what the numbers can be compared on."
   - "Value has to include the replacement policy, because a $26 sock is expensive without one."
-  - "Reliability means no seams or bunching that cause blisters on the first long day."
+  - "Ergonomics is where the padding sits and how high the sock comes up, since a sock built for a trail shoe is the wrong sock inside a boot."
   - "Warranty is the entire commercial argument for this category, so the exclusions need reading."
 verdict:
   best: darntough-1466
   skipIf: "You will not post socks back, or you are buying seconds and expecting the guarantee to cover them."
-orderSentence: "Ranked on what happens when the sock wears out, not on wool percentage. Three pairs are sourced: two carry a published lifetime claim, and only one of those publishes the steps to use it."
+orderSentence: "Ranked on what happens when the sock wears out, not on how thick it feels. Three pairs are sourced: two carry a published lifetime claim, and only one of those publishes the steps to use it."
 thinComparison: false
 lastReviewed: 2026-12-01
 ---
@@ -28,13 +28,19 @@ and it is a judgement about documentation rather than about knit quality. The mo
 second because it carries the documented process in a heavier knit, not because anything suggests it lasts
 longer.
 
-## What the wool percentage tells you
+## One set of numbers, read twice
 
-Two socks publish their blend: 61% and 72% merino. That is a real difference in warmth and moisture handling.
-It is not a prediction of which heel lasts longer, and no brand publishes that. The third sock's fibre
-composition is not on its product data at all, which is recorded as a gap rather than guessed.
+Two socks publish their blend: 61% merino with 36% nylon, and 72% merino with 23% nylon. The same figures
+answer both of this page's technical axes from opposite ends. Nylon is the abrasion component, so the higher
+nylon share is scored as the more durable knit; merino is the moisture and warmth component, so the higher
+wool share is scored as the better performer. Neither brand publishes a wear test, so this is a reading of
+published content, not a laboratory result.
+
+The third sock, the boot-height one, does not publish its blend in the product data this page could read. Its
+durability and performance rows are therefore dashes with a reason attached, rather than a number inferred
+from the other two pairs in the same range.
 
 ## What is still missing
 
-Sock weights and knit densities, for all three. Without them the durability scores are judgements about yarn
-and construction rather than measurements.
+Sock weights and knit densities, for all three, and the boot sock's fibre composition. Without them the
+durability scores are reasoned from published blends rather than measured.

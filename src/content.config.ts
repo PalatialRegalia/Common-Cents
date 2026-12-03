@@ -58,6 +58,11 @@ const niches = defineCollection({
     }),
     orderSentence: z.string(), // "Ranked for hard field use, not lowest price"
     thinComparison: z.boolean().default(false),
+    // A flat axis — one that scores the same for every product — is reported on
+    // every build. If the products are genuinely identical on it, say why here
+    // and the warning stops. A recorded reason is the difference between a
+    // finding and an oversight.
+    flatAxesAcknowledged: z.record(z.string(), z.string()).default({}),
     lastReviewed: date,
   }),
 });

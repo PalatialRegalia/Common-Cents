@@ -87,26 +87,30 @@ rucksack, liquid-fuel lighter, cast iron skillet, hot-drink vacuum bottle.
 
 ## Scoring debt — the real backlog
 
-The build now reports every axis that scores identically for all products in its niche, because a flat row
-does no ranking work. Current count: **15 flat rows across the seven niches with more than one product.**
+The build reports every axis that scores identically for all products in its niche, because a flat row does no
+ranking work. Current count: **9 flat rows across five niches.** A niche may keep a flat row only by writing
+down why in `flatAxesAcknowledged`; an unexplained one warns on every build.
 
 | Niche | Flat axes |
 | --- | --- |
-| Hiking socks | durability 3, performance 4, reliability 4 — three of five abstain, so the order rests on value and warranty |
-| Pocket pliers | durability 4, simplicity 4, warranty 2 |
 | Cast iron skillet (12 in) | durability 5, performance 4, repairability 5 |
 | Pocket multitool knife | value 4, reliability 4 |
 | Hot-drink vacuum bottle | durability 4, simplicity 3 |
 | Trail water bottle | reliability 4 |
 | Hard-use camp knife | durability 4 |
 
-This is the next body of work, and it is research, not editing: each flat row has to be re-derived from
-published evidence that separates the two products, or the axis rotated out for one that the evidence can
-separate. Hiking socks goes first — it currently ranks on two axes out of five.
+Cleared on 2026-12-02:
 
-A dead axis, where every product in a multi-product niche reads n/a, fails the build outright. A flat one
-warns on every build so it cannot be forgotten. Colourways and capacity variants are the same product and
-never count as a second.
+- **Hiking socks** — three of five axes were flat. The page now derives durability from nylon share (36% vs
+  23%) and performance from wool share (61% vs 72%), with ergonomics replacing the reliability axis that no
+  brand published enough to separate. All five discriminate. The boot sock's unpublished blend shows as two
+  dashes with the gap named rather than a number inferred.
+- **Pocket pliers** — warranty was the same narrow policy at all three sizes, so it was rotated out for
+  capacity. Durability and simplicity stay identical because the three tools are one design in three lengths;
+  that reason is now recorded instead of left as a warning.
+
+A dead axis, where every product in a multi-product niche reads n/a, fails the build outright. Colourways and
+capacity variants are the same product and never count as a second.
 
 The nine additions made on 2026-12-02 all carry prices read from the maker's own feed and re-verified by
 `npm run prices:check`: Fenix E12 V3.0, Gerber LMF II Infantry, Leatherman Skeletool, Klean Kanteen 40oz

@@ -6,17 +6,17 @@ variant: "72% wool / 23% nylon / 5% elastic, medium cushion, made in USA"
 priceId: point6-essential-crew
 scores:
   durability:
-    score: 3
-    basis: "A wool-rich knit that will still thin and hole at the heel and ball under boot friction; 72% wool does not change what friction does to yarn."
+    score: 2
+    basis: "23% nylon is the lowest abrasion share here and 72% wool is the fibre that wears through, so the blend delays holes rather than resisting them."
   performance:
     score: 4
-    basis: "Medium cushioning with extra padding on the instep and around the leg, aimed at heavier boots on long days."
+    basis: "72% merino is the highest wool share on the page, which is the moisture and warmth component; neither brand publishes a measured drying or warmth figure."
   value:
     score: 4
     basis: "At $26.00 it costs exactly what the Darn Tough 1466 costs, with more wool in the blend and the same lifetime promise."
-  reliability:
+  ergonomics:
     score: 4
-    basis: "Nothing mechanical to fail; the seam and the fit are the variables, and no model-specific defect report was found."
+    basis: "Crew height to mid-calf with extra cushioning published for the instep and around the leg, which is aimed at pressure points from heavier boots."
   warranty:
     score: 4
     basis: "A stated lifetime guarantee with no questions asked, but the brand publishes no claim steps or exclusion list, which costs it the top score."

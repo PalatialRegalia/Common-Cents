@@ -6,17 +6,17 @@ variant: "1466, cushion, 61% merino wool / 36% nylon / 3% elastane"
 priceId: darntough-1466
 scores:
   durability:
-    score: 3
-    basis: "A merino-rich knit that will thin and hole at the heel and ball under boot friction; the blend delays it rather than preventing it."
-  performance:
     score: 4
-    basis: "Midweight cushioning underfoot and merino's moisture handling suit long days in boots; the micro crew height clears most boots without gaps."
+    basis: "36% nylon is the abrasion component of this blend and the highest share on the page, which is the one published fact that separates knitwear wear rates."
+  performance:
+    score: 3
+    basis: "61% merino is the lowest wool share here, so it manages moisture and warmth slightly less well than the 72% blend; no independent measurement of either was found."
   value:
     score: 3
     basis: "At $26.00 a pair it is expensive for a sock; the price only makes sense because wear-through is replaceable."
-  reliability:
-    score: 4
-    basis: "There is no mechanism to fail; the seam and the fit are consistent, and failures are wear rather than defects."
+  ergonomics:
+    score: 3
+    basis: "Micro crew height clears most boots without a gap, with midweight cushioning underfoot only; nothing is published about padding at the instep or the shaft."
   warranty:
     score: 5
     basis: "No-receipt lifetime replacement covering comfort, fit, wear-through and inadvertent damage, with seconds and certain alterations excluded."

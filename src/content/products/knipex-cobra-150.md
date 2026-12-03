@@ -10,16 +10,16 @@ scores:
     basis: "Forged, oil-hardened chrome-vanadium with induction-hardened teeth quoted at about 61 HRC and a box joint; not scored higher because the hardness figure is dealer copy, not an independent test."
   performance:
     score: 5
-    basis: "The same self-locking jaw in a 150 mm body, 25 mm longer than the 125 mm tool below it, so it reaches fasteners neither smaller tool can open."
+    basis: "Longer handles put more leverage behind the same self-locking jaw, so it bites and holds on fittings where the smaller sizes slip."
   simplicity:
     score: 4
     basis: "One joint, one push-button adjustment and a pinch guard; nothing to lose or misplace."
   value:
     score: 5
     basis: "At $35.24 it costs 97 cents more than the 125 mm for another 25 mm of reach, which is the cheapest capacity in the niche."
-  warranty:
-    score: 2
-    basis: "The same narrow US terms as the smaller sizes: original purchaser only, wear and misuse excluded, postage not covered."
+  capacity:
+    score: 5
+    basis: "The 150 mm body is the longest of the three, and published length is the only dimension the maker uses to separate their reach."
 rankStatus: ranked
 rank: 1
 warrantySummary: "A US limited lifetime policy against defects, for the original end-user purchaser only. Wear, misuse, abuse, alteration and accidents are excluded, and shipping costs are not covered."

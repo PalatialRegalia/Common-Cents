@@ -6,17 +6,17 @@ variant: "midweight, full cushion, terry loops cuff to toe"
 priceId: darntough-hiker-boot-full-cushion
 scores:
   durability:
-    score: 3
-    basis: "Terry loops from cuff to toe put more yarn where a boot rubs, but merino still thins at the heel; full cushion delays wear rather than preventing it."
+    score: 'n/a'
+    basis: "Fibre composition is not published in the product data this page could read, so its abrasion resistance cannot be placed against the 36% and 23% nylon blends here."
   performance:
-    score: 4
-    basis: "Full cushioning under the whole foot and up the shin is aimed squarely at boots, which is the job this page is written for."
+    score: 'n/a'
+    basis: "Wool share is not published either, so the moisture and warmth side cannot be scored; the catalog copy describes comfort and fit, not fibre content."
   value:
     score: 3
     basis: "At $30.00 it is the most expensive sock here, and the lifetime replacement — not the knit — is what makes that rational."
-  reliability:
-    score: 4
-    basis: "Cuff-to-toe terry loops reduce the pressure points that bunch and rub; no model-specific defect report was found."
+  ergonomics:
+    score: 5
+    basis: "Full cushion with terry loops from cuff to toe at boot height: the most coverage here for a sock that has to sit inside a boot."
   warranty:
     score: 5
     basis: "The same no-receipt lifetime replacement as the 1466, with published claim steps, postage rule and an exclusion list."
