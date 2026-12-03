@@ -5,15 +5,9 @@ model: Knipex Cobra XS
 variant: "87 00 100, 100 mm"
 priceId: knipex-cobra-xs
 scores:
-  durability:
-    score: 4
-    basis: "Oil-hardened chrome-vanadium with induction-hardened teeth and a box joint; not scored higher because no first-hand XS failure evidence was found either way."
   performance:
     score: 4
-    basis: "Self-locking teeth grip pipe and nuts without slip, but 100 mm limits leverage on anything seized."
-  simplicity:
-    score: 4
-    basis: "One joint, one push-button adjustment and no springs to lose."
+    basis: "Self-locking teeth grip pipe and nuts without slip; the constraint is leverage, which is recorded under capacity."
   value:
     score: 4
     basis: "At $32.72 it replaces several fixed wrenches for small work, provided the work is small."

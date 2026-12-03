@@ -5,15 +5,9 @@ model: Knipex Cobra 6 in
 variant: 150 mm, plastic grip
 priceId: knipex-cobra-150
 scores:
-  durability:
-    score: 4
-    basis: "Forged, oil-hardened chrome-vanadium with induction-hardened teeth quoted at about 61 HRC and a box joint; not scored higher because the hardness figure is dealer copy, not an independent test."
   performance:
     score: 5
     basis: "Longer handles put more leverage behind the same self-locking jaw, so it bites and holds on fittings where the smaller sizes slip."
-  simplicity:
-    score: 4
-    basis: "One joint, one push-button adjustment and a pinch guard; nothing to lose or misplace."
   value:
     score: 5
     basis: "At $35.24 it costs 97 cents more than the 125 mm for another 25 mm of reach, which is the cheapest capacity in the niche."

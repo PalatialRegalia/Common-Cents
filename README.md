@@ -40,6 +40,10 @@ npm run dev
 Then open **http://localhost:4321/** in a browser. The dev server watches files and reloads, and the
 terminal prints the URL it actually used (Astro picks 4322, 4323… if the port is busy).
 
+If you change `src/content.config.ts`, **restart the dev server**. A running session keeps the schema it
+loaded, so content written against the new one will fail validation and every page will return 500 until
+the process is restarted. Editing content only never needs a restart.
+
 To look at the finished static output instead:
 
 ```bash
@@ -56,7 +60,7 @@ over `http://`, which is what `dev` and `preview` do.
 
 | Path | What it is |
 | --- | --- |
-| `src/content/niches/*.md` | One page per buying job. Picks exactly five axes. |
+| `src/content/niches/*.md` | One page per buying job. Picks three to five axes. |
 | `src/figures/<niche>.astro` | One background wireframe per niche, keyed by niche id. |
 | `src/components/Wireframe.astro` | The SVG wrapper: no frame, no labels, no legend. |
 | `src/content/products/*.md` | One page per model or named variant. Scores + basis sentences. |
@@ -76,7 +80,7 @@ over `http://`, which is what `dev` and `preview` do.
 Reorder it freely — nothing reads it at build time. The rule that keeps the site from filling up with
 single-product pages: each cycle adds one new niche **and** lifts one thin niche to a second product.
 
-1. Create `src/content/niches/<slug>.md`. Pick exactly five axes from the nine allowed, and write one
+1. Create `src/content/niches/<slug>.md`. Pick three to five axes from the twelve allowed, and write one
    sentence per axis explaining why it matters for that job.
 2. Create `src/figures/<slug>.astro` — the background wireframe. Draw it with `<path>`, `<rect>`,
    `<line>` and `<circle>` inside `<Wireframe>`; a niche with no drawing, or a drawing keyed to a
@@ -92,7 +96,7 @@ single-product pages: each cycle adds one new niche **and** lifts one thin niche
 1. Add a price entry to `src/data/prices.json` with a real observation (run `npm run prices:check`
    first; if the store blocks it, record the URL you opened and mark the method as manual).
 2. Create `src/content/products/<slug>.md`. `priceId` must match the entry you just added, and
-   `scores` must contain exactly the five axes of its niche — the build fails otherwise.
+   `scores` must contain exactly the axes of its niche — the build fails otherwise.
 3. Every score needs a basis sentence. `n/a` needs a note saying what is missing.
 4. Log anything that changed in `src/data/updates.json`.
 

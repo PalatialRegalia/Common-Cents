@@ -30,6 +30,21 @@ function hrefFor(u: Update): string | undefined {
   return undefined;
 }
 
+// The log used to print the raw slug, which read like a database dump next to
+// sentences written for a reader. Resolve it to the thing it names.
+function labelFor(u: Update): string {
+  if (u.targetType === 'product') {
+    return products.find((p) => p.id === u.targetId)?.data.model ?? u.targetId;
+  }
+  if (u.targetType === 'niche') {
+    return niches.find((n) => n.id === u.targetId)?.data.title ?? u.targetId;
+  }
+  if (u.targetType === 'brand') {
+    return brands.find((b) => b.id === u.targetId)?.data.name ?? u.targetId;
+  }
+  return 'site';
+}
+
 const KIND_LABEL: Record<string, string> = {
   price: 'price',
   score: 'score',
@@ -56,7 +71,7 @@ const KIND_LABEL: Record<string, string> = {
               <time datetime={isoDate(u.date)}>{formatDate(u.date)}</time> ·{' '}
               {KIND_LABEL[u.kind] ?? u.kind}
             </span>
-            <span class="tag scope">{u.targetId}</span>
+            <span class="tag scope">{labelFor(u)}</span>
             {href ? <a href={href}>{u.summary}</a> : u.summary}
           </li>
         );

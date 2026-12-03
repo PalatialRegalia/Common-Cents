@@ -8,15 +8,9 @@ scores:
   durability:
     score: 5
     basis: "Cast iron with a seasoning rather than a coating, and the maker's warranty has no expiration; there is no layer to fail."
-  performance:
-    score: 4
-    basis: "A 9.4-inch cooking surface in a 12-inch pan, made in USA, and the maker's own reviews describe a surface that turns glassy with use — but no weight or surface specification is published to verify the advantage."
   value:
     score: 2
     basis: "At $175.00 it costs about five times the Lodge for the same cooking method, and the premium's main claims are not published as specifications."
-  repairability:
-    score: 5
-    basis: "Rust strips and reseasons the same way as any cast iron; nothing about the premium construction makes it harder to restore."
   weight:
     score: "n/a"
     basis: "Stargazer does not publish a pan weight, and weight is the axis the premium is usually sold on, so scoring it would be a guess."

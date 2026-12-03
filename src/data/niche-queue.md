@@ -19,7 +19,7 @@ of "most searched" would be invented, and this file will not do that.
 
 ## The build rule
 
-The shape of a niche is **a pick and a cheaper alternative**: two products, compared on five axes, with the
+The shape of a niche is **a pick and a cheaper alternative**: two products, compared on three to five axes, with the
 page stating what the order is for. A third product is added only when it changes the decision — a different
 construction, a materially different price, a documented failure the others do not have.
 

@@ -1,9 +1,9 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
-// The axis pool. Each niche picks exactly five from it, and rotates a pair of
-// axes in or out to suit the job: an axis only earns its place if the products
-// in that niche can differ on it and the published evidence can separate them.
+// The axis pool. Each niche picks three to five from it, and rotates axes in or
+// out to suit the job: an axis only earns its place if the products in that
+// niche can differ on it and the published evidence can separate them.
 export const AXES = [
   'durability',
   'value',
@@ -45,26 +45,38 @@ const failureScope = z.enum([
 
 const niches = defineCollection({
   loader: glob({ base: './src/content/niches', pattern: '**/*.md' }),
-  schema: z.object({
-    title: z.string(),
-    job: z.string(), // what this kind of product is for
-    notFor: z.string(), // what it is not for
-    axes: z.array(z.enum(AXES)).length(5), // exactly five
-    axesWhy: z.array(z.string()).length(5), // one sentence per axis, same order as axes
-    verdict: z.object({
-      best: z.string().optional(), // product id; omit when nothing is scored yet
-      cheaper: z.string().optional(), // product id, only if one exists
-      skipIf: z.string(), // who should skip the pick
+  schema: z
+    .object({
+      title: z.string(),
+      job: z.string(), // what this kind of product is for
+      notFor: z.string(), // what it is not for
+      // Three to five. Five is the default; a niche drops to three when the
+      // products genuinely cannot differ on more, because a row that always
+      // reads the same number is decoration rather than a comparison.
+      axes: z.array(z.enum(AXES)).min(3).max(5),
+      axesWhy: z.array(z.string()).min(3).max(5), // one sentence per axis, same order as axes
+      verdict: z.object({
+        best: z.string().optional(), // product id; omit when nothing is scored yet
+        cheaper: z.string().optional(), // product id, only if one exists
+        skipIf: z.string(), // who should skip the pick
+      }),
+      orderSentence: z.string(), // "Ranked for hard field use, not lowest price"
+      thinComparison: z.boolean().default(false),
+      // A flat axis — one that scores the same for every product — is reported on
+      // every build. If the products are genuinely identical on it, say why here
+      // and the warning stops. A recorded reason is the difference between a
+      // finding and an oversight.
+      flatAxesAcknowledged: z.record(z.string(), z.string()).default({}),
+      lastReviewed: date,
+    })
+    .superRefine((val, ctx) => {
+      if (val.axesWhy.length !== val.axes.length) {
+        ctx.addIssue({
+          code: 'custom',
+          message: 'axesWhy needs one sentence per axis, in the same order',
+        });
+      }
     }),
-    orderSentence: z.string(), // "Ranked for hard field use, not lowest price"
-    thinComparison: z.boolean().default(false),
-    // A flat axis — one that scores the same for every product — is reported on
-    // every build. If the products are genuinely identical on it, say why here
-    // and the warning stops. A recorded reason is the difference between a
-    // finding and an oversight.
-    flatAxesAcknowledged: z.record(z.string(), z.string()).default({}),
-    lastReviewed: date,
-  }),
 });
 
 const products = defineCollection({

@@ -1,15 +1,17 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { loadSite, productsInNiche } from '../../lib/integrity';
-import { formatDate, isoDate, axisLabel } from '../../lib/site';
+import { formatDate, isoDate, axisLabel, currentPrice, money, stockFor } from '../../lib/site';
 
 const { niches, products } = await loadSite();
 
 const rows = niches
-  .map((n) => ({
-    niche: n,
-    items: productsInNiche(products, n.id),
-  }))
+  .map((n) => {
+    const items = productsInNiche(products, n.id);
+    const best = items.find((p) => p.data.rankStatus === 'ranked' && p.data.rank === 1);
+    const price = best ? currentPrice(best.data.priceId)?.latest : undefined;
+    return { niche: n, items, best, price };
+  })
   .sort((a, b) => b.niche.data.lastReviewed.getTime() - a.niche.data.lastReviewed.getTime());
 ---
 
@@ -22,7 +24,7 @@ const rows = niches
 
   <ul class="card-grid">
     {
-      rows.map(({ niche, items }) => {
+      rows.map(({ niche, items, best, price }) => {
         const ranked = items.filter((p) => p.data.rankStatus === 'ranked');
         return (
           <li class="card">
@@ -30,6 +32,13 @@ const rows = niches
               <a href={`/niches/${niche.id}/`}>{niche.data.title}</a>
             </h3>
             <p>{niche.data.job}</p>
+            {best && (
+              <p class="pick">
+                Pick · {best.data.model}
+                {price ? ` · ${money(price.amount)}` : ' · no verified price'}
+                {stockFor(best.data.priceId) === 'out-of-stock' ? ' · out of stock at check' : ''}
+              </p>
+            )}
             <p class="stamp">
               {items.length} product{items.length === 1 ? '' : 's'}
               {

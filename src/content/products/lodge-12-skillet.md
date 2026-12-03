@@ -8,15 +8,9 @@ scores:
   durability:
     score: 5
     basis: "One piece of cast iron with a seasoning rather than a coating; there is nothing to flake off and a rusted pan can be stripped and reseasoned."
-  performance:
-    score: 4
-    basis: "Cast iron holds heat and goes from hob to oven; at 7.69 lb it is slow to heat and slow to cool, which is the trade for a sear that does not stall."
   value:
     score: 5
     basis: "At the checked sale price against a $42.95 regular price, it is a fifth of the premium pan's cost for the same cooking method."
-  repairability:
-    score: 5
-    basis: "Rust and a failed seasoning are maintenance events, not failures: strip it, oil it, bake it, carry on."
   weight:
     score: 2
     basis: "7.69 lb for a 12-inch pan is heavy enough that the pan decides what you cook, not the recipe."

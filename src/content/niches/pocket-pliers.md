@@ -2,16 +2,11 @@
 title: Pocket pliers
 job: Small water-pump pliers that grip a nut, a hose clamp or a rounded bolt in a compact tool that still lives in a pocket or a small pouch. The job is real mechanical grip without carrying a full tool roll.
 notFor: Seized industrial fasteners, anything needing a breaker bar, or electrical work where insulated handles are required. Even the largest tool here is 150 mm, which is a jacket pocket rather than a jeans pocket.
-axes: [durability, performance, simplicity, value, capacity]
+axes: [performance, value, capacity]
 axesWhy:
-  - "Durability is about teeth that stay sharp and a joint that does not develop play."
   - "Performance is grip and leverage: whether the jaw bites and holds on a fastener that has started to round."
-  - "Simplicity is a feature here: one joint and a push-button adjustment."
   - "Value is judged against the capacity you get per dollar, at a dated price."
   - "Capacity is what separates three sizes of one tool, and it is scored on published length because jaw opening is not published at all."
-flatAxesAcknowledged:
-  durability: "One design in three lengths: the alloy, the tooth hardness and the box joint do not change with size, so identical scores are the finding."
-  simplicity: "The same joint and the same push-button adjustment at every size; nothing about the mechanism changes with length."
 verdict:
   best: knipex-cobra-150
   cheaper: knipex-cobra-xs
@@ -31,15 +26,12 @@ That is the entire decision, and it is a real one — a tool you leave behind be
 capacity. The ranking follows capacity because the job is grip, and says plainly that the largest tool is a
 jacket-pocket object rather than a jeans-pocket one.
 
-## Why warranty is not one of the five
+## Why this niche has three axes, not five
 
-All three tools carry the same US terms: original purchaser, defects only, postage on the customer. Three
-identical numbers are not a comparison, so the axis was rotated out and replaced with capacity, which is the
-one dimension that separates them. The warranty itself has not changed; it is written out on every product
+All three tools carry the same US terms, the same forged alloy, the same tooth hardness and the same
+push-button joint. Warranty, durability and simplicity would each print one identical number three times, so
+they were cut rather than filled in. The warranty itself has not changed; it is written out on every product
 page and on the brand page.
 
-## What the identical rows mean
-
-Durability and simplicity score the same for all three, and that is the finding rather than a gap: this is one
-design in three lengths. The alloy, the tooth hardness and the push-button joint do not change with size, so
-the choice between them is reach against pocket space.
+What is left is the real decision: how much jaw reach you get, how well it grips, and what that costs. One
+design in three lengths has three questions, not five.

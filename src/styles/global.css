@@ -564,6 +564,25 @@ code {
 
 .ledger .state.picked { color: var(--accent); }
 
+/* The answer, on the index itself. A directory of buying guides that never names
+   a product makes the reader open every page to find out what it recommends. */
+.ledger .pick {
+  grid-column: 2;
+  margin-top: 0.15rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--accent);
+}
+
+.card .pick {
+  margin: 0 0 0.35rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--accent);
+}
+
 @media (max-width: 46rem) {
   .ledger a {
     grid-template-columns: 1fr;
@@ -571,6 +590,7 @@ code {
     padding: 0.8rem 0.15rem;
   }
   .ledger .state { text-align: left; margin-top: 0.2rem; }
+  .ledger .pick { grid-column: 1; }
 }
 
 

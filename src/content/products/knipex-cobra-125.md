@@ -5,15 +5,9 @@ model: Knipex Cobra 5 in
 variant: 125 mm, plastic grip
 priceId: knipex-cobra-125
 scores:
-  durability:
-    score: 4
-    basis: "The same oil-hardened chrome-vanadium family as the XS with induction-hardened teeth and a box joint; not scored higher because this SKU's exact alloy and hardness were not independently verified."
   performance:
     score: 5
     basis: "More handle than the XS puts usable leverage behind the same self-locking jaw, which is what turns a stubborn fitting."
-  simplicity:
-    score: 4
-    basis: "One joint and a push-button adjustment, with nothing to lose or misplace."
   value:
     score: 5
     basis: "At $34.27 it costs $1.55 more than the XS for meaningfully more capacity, which is the cheapest upgrade in this niche."

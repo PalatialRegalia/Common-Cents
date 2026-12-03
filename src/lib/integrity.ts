@@ -14,7 +14,7 @@ const linkIds = new Set(links.map((l) => l.id));
  * fails `astro build` instead of shipping a page that quietly contradicts itself.
  *
  * This is the enforcement for rules that a per-file schema cannot see:
- *  - a product's score keys must be exactly its niche's five axes
+ *  - a product's score keys must be exactly its niche's axes
  *  - every referenced id (brand, niche, price, link, product) must exist
  *  - ranks must be unique inside a niche
  */
@@ -41,7 +41,9 @@ export async function loadSite() {
   const productById = new Map(products.map((p) => [p.id, p]));
 
   for (const n of niches) {
-    if (n.data.axes.length !== 5) problems.push(`niche ${n.id}: needs exactly 5 axes`);
+    if (n.data.axes.length < 3 || n.data.axes.length > 5) {
+      problems.push(`niche ${n.id}: needs three to five axes`);
+    }
     if (new Set(n.data.axes).size !== n.data.axes.length) {
       problems.push(`niche ${n.id}: duplicate axis`);
     }
