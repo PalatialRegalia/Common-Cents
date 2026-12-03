@@ -133,3 +133,9 @@ disclosure line placed **above** the first affiliate link by the component, not 
 The original research documents sit in the repo root (two long Markdown transcripts and two PDFs).
 They are the source of the facts, not part of the build. PDF text extraction failed on both files
 (subset-font encoding), so their content is not quoted anywhere on the site.
+
+## Why it looks like this
+
+`docs/ETHOS.md` holds the two ideas that settle design arguments: **shibumi** (the beauty of what is left
+out) and the **AK-47 ethos** (few parts, works in mud, repairable by one person, honest about wear). Read it
+before adding a feature, and before removing one.

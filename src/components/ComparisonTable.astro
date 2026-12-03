@@ -79,7 +79,7 @@ const priceFor = (id: string) => {
                     checked <time datetime={isoDate(price.on)}>{formatDate(price.on)}</time>
                   </span>
                   {stockFor(p.data.priceId) === 'out-of-stock' && (
-                    <span class="tag stale">out of stock</span>
+                    <span class="flag">out of stock</span>
                   )}
                 </>
               ) : (

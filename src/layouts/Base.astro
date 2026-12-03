@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE, isConfigured, metaDescription } from '../lib/site';
+import { SITE, isConfigured, metaDescription, formatDate } from '../lib/site';
 
 interface Props {
   title: string;
@@ -22,6 +22,11 @@ const metaDesc = metaDescription(description);
 // a wrong canonical is worse than none: it points crawlers at someone else.
 const base = isConfigured(Astro.site) ? Astro.site : undefined;
 const canonical = base ? new URL(Astro.url.pathname, base).href : undefined;
+
+// A static site is only as fresh as its last build. Saying so costs one clause
+// and means the reader never has to trust a staleness flag that was computed
+// weeks ago and has been quietly going out of date since.
+const builtOn = formatDate(new Date().toISOString().slice(0, 10));
 
 const nav = [
   ['/niches/', 'Niches'],
@@ -84,7 +89,7 @@ const isCurrent = (href: string) => Astro.url.pathname.startsWith(href);
         <span>
           <a href="/disclosure/">Disclosure</a> ·
           <a href="/methodology/">Methodology</a> ·
-          <a href="/updates/">Updates</a>
+          <a href="/updates/">Updates</a> · built {builtOn}
         </span>
       </div>
     </footer>

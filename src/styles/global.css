@@ -314,6 +314,16 @@ code {
 .tag.unverified { border-style: dashed; color: var(--ink-3); }
 .tag.stale { border-color: var(--warn); background: var(--warn-tint); color: var(--warn); }
 
+/* A text flag, not a box. Used where the alarm already appears in a boxed form
+   somewhere else on the page: the fact is repeated for scanning, the furniture
+   is not. */
+.flag {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  color: var(--warn);
+  white-space: nowrap;
+}
+
 /* A scope label is taxonomy, not a warning. Left as a chip it put five boxes on
    every product page and made the one real alert look like more of the same, so
    it reads as a caption instead. */
