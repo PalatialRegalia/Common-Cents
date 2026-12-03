@@ -14,9 +14,9 @@ scores:
   reliability:
     score: 4
     basis: "Two latches and a gasket either seal or they do not; long-term users report latch breakage under very rough handling while contents survived."
-  simplicity:
-    score: 5
-    basis: "A shell, a gasket, two latches and a hinge pin; nothing to configure and nothing to charge."
+  capacity:
+    score: 4
+    basis: "0.16 ft³ of interior — 9.31 x 7.13 x 4.12 in — which takes a camera body, documents or a full kit; twice the volume of the cheaper case."
   value:
     score: 3
     basis: "At $67.96 on sale from $79.95, it costs more than most of the things people put inside it, so the case only makes sense for expensive contents."

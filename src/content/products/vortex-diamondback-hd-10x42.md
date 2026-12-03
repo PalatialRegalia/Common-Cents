@@ -18,8 +18,8 @@ scores:
     score: 3
     basis: "$329.99 is the manufacturer's listed price, not a street price; optics dealers discount, so the real value depends on the dealer."
   weight:
-    score: "n/a"
-    basis: "Weight for this exact configuration was not verified, and binocular weight varies enough to change the answer."
+    score: 4
+    basis: "21.3 oz is published for this configuration: light enough to wear on a harness all day, without being in the featherweight class."
 rankStatus: ranked
 rank: 1
 warrantySummary: "The VIP warranty provides unlimited lifetime repair or replacement without registration, receipt or the original box. Loss, theft, deliberate damage and cosmetic damage that does not affect performance are excluded. US service can provide a prepaid label. Grey-market export units are not covered."
@@ -31,7 +31,6 @@ failures:
 unknowns:
   - "Chassis material is unverified, which is why durability is not scored."
   - "Glass formulation was not verified."
-  - "Weight for this configuration was not verified."
   - "Shipping responsibility for a claim was not verified; the manual lists the service contact only."
 sourceIds:
   - vortex-diamondback-hd-10x42

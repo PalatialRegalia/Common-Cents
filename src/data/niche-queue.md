@@ -70,20 +70,27 @@ Each cycle therefore does one of two things:
 
 ## Coverage — where each niche stands
 
-Eleven of sixteen niches have their pick and a cheaper alternative. Five still have a single product, so
-there is nothing to compare them against yet; each needs **one** more, not a third for the look of it.
+Thirteen of sixteen niches have a pick and a cheaper alternative. Three still have a single product, and the
+reason each is short is recorded here rather than implied.
 
-| Niche | Products | Needs |
+| Niche | Products | Why it is still one |
 | --- | --- | --- |
-| Daypacks | 1 | one cheaper alternative. Osprey and Mystery Ranch both block automated checks |
-| Binoculars | 1 | a second 10x42. Vortex feed returns 404 |
-| Overbuilt duffel | 1 | a cheaper alternative. Red Oxx returns 403, Mystery Ranch 404 |
-| Small protective case | 1 | a cheaper alternative. Pelican returns 403 — manual capture |
-| Traditional folding hunter | 1 | a cheaper alternative. Buck returns 404 — manual capture |
+| Daypacks | 1 | Osprey returns 403 to both the feed reader and the page reader; no readable daypack store found yet |
+| Overbuilt duffel | 1 | GORUCK's Kit Bag is $150 and the waxed version $195, both out of stock at check; Red Oxx's duffel collection returns 404 |
+| Traditional folding hunter | 1 | Buck's only cheaper 110 is the Slim Select at $41.99, and it has a pocket clip and no sheath — excluded by this niche's own notFor |
 
-The other eleven carry two or three products and are structurally complete: EDC flashlight, hard-use camp
-knife, pocket multitool knife, trail water bottle, hiking socks, pocket pliers, chef's knife, carry-all
-rucksack, liquid-fuel lighter, cast iron skillet, hot-drink vacuum bottle.
+The other thirteen are structurally complete: EDC flashlight, hard-use camp knife, pocket multitool knife,
+trail water bottle, hiking socks, pocket pliers, chef's knife, carry-all rucksack, liquid-fuel lighter, cast
+iron skillet, hot-drink vacuum bottle, small protective case, binoculars.
+
+Lifted on 2026-12-03:
+
+- **Small protective case** — Pelican 1120 at $49.95 against the 1200 at $67.96, both IP67, both read from
+  Pelican's own page by hand because the storefront blocks automated checks. Adding the second case left the
+  simplicity axis doing nothing, so it was rotated out for capacity: 0.07 ft³ against 0.16 ft³.
+- **Binoculars** — Bushnell R3 10x42 at $129.95 against the Vortex at $329.99. The Bushnell publishes no
+  warranty terms this review could verify, so its warranty row is a dash and the niche says why. The Vortex's
+  weight also stopped being n/a: its own page publishes 21.3 oz.
 
 ## Scoring debt — the real backlog
 

@@ -11,9 +11,10 @@ axesWhy:
   - "Weight decides whether they come with you on the third day."
 verdict:
   best: vortex-diamondback-hd-10x42
+  cheaper: bushnell-r3-10x42
   skipIf: "You need the lightest possible glass, or you are buying grey-market and expecting warranty cover."
-orderSentence: Ranked for optical value backed by a broad repair policy, not for optical excellence. One product is sourced, and its durability is deliberately left unscored.
-thinComparison: true
+orderSentence: "Ranked for optical value backed by a broad repair policy, not for optical excellence. Two are sourced: the dearer one publishes a policy that covers accidental damage, the cheaper one publishes no policy this review could verify."
+thinComparison: false
 lastReviewed: 2026-11-30
 ---
 

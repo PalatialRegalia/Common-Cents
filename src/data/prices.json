@@ -727,6 +727,43 @@
           "note": "The Armor Brushed Chrome, the thicker case, is a separate product at $24.95."
         }
       ]
+    },
+    "pelican-1120": {
+      "currency": "USD",
+      "variant": "empty case, SKU 1120-000-110, polypropylene",
+      "target": {
+        "adapter": "manual",
+        "url": "https://www.pelican.com/us/en/product/cases/protector/1120",
+        "linkId": "pelican-1120"
+      },
+      "lastChecked": "2026-12-03",
+      "observations": [
+        {
+          "on": "2026-12-03",
+          "amount": 49.95,
+          "method": "manufacturer product page, read by hand",
+          "note": "Storefront blocks automated checks, so the price was read from the page and recorded with its date. Empty case; the foam version is a separate SKU."
+        }
+      ]
+    },
+    "bushnell-r3-10x42": {
+      "currency": "USD",
+      "variant": "R3, 10x42, roof prism",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.bushnell.com/products/r3-binoculars-10x42",
+        "linkId": "bushnell-r3-10x42"
+      },
+      "lastChecked": "2026-12-03",
+      "observations": [
+        {
+          "on": "2026-12-03",
+          "amount": 129.95,
+          "available": true,
+          "method": "shopify-json (checked 2026-12-03)",
+          "note": "One variant only."
+        }
+      ]
     }
   }
 }
