@@ -1,5 +1,6 @@
 ---
 title: Full-grain leather
+focus: true
 alsoKnownAs: Top grain
 goodAt: "The outermost layer of the hide with the grain still on it, which is the strongest part of the skin. It moulds to use, takes a stitch again after a repair, and can be fed rather than replaced."
 usualFailure: "Drying and cracking when it is never conditioned, and stretching under constant load. Water and heat do the damage that decades of ordinary use do not."

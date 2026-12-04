@@ -1,5 +1,6 @@
 ---
 title: Cast iron
+focus: true
 alsoKnownAs: Grey iron, sand-cast iron
 goodAt: "Holds heat far better than its weight in steel or aluminium, and goes from hob to oven to fire. A seasoned pan is one piece of metal with nothing applied over it that can fail."
 usualFailure: "Rust. Iron is not stainless, so a pan left wet sheds its seasoning and then its surface — and a hard knock, or a cold pan into a hot oven, can crack it outright, which is the one failure no amount of care undoes."

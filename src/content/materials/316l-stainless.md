@@ -1,5 +1,6 @@
 ---
 title: 316L stainless steel
+focus: true
 alsoKnownAs: Marine-grade stainless, surgical stainless
 goodAt: "The molybdenum-bearing grade: it resists chlorides and salt far better than 304, and it is used unplated — there is no coating to chip away from an edge or a thread."
 usualFailure: "It still scratches, and it can pit in prolonged chloride exposure if the surface is contaminated. It is also softer to machine than carbon steel, so fine threads and keen edges wear sooner."

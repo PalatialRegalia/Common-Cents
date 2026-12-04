@@ -1,5 +1,6 @@
 ---
 title: Porcelain enamel
+focus: true
 alsoKnownAs: Enamelled cast iron, vitreous enamel
 goodAt: "Glass fused to iron at firing temperature. It is chemically inert, so it does not react with acidic food, and it needs no seasoning: it can be scoured and washed in soap without harm."
 usualFailure: "Chipping. A knock or a hard thermal shock lifts a piece of glass off, and once the enamel is gone the iron underneath is exposed and rusts. A chip cannot be repaired at home, which is why enamel warranties name it explicitly."

@@ -1,5 +1,6 @@
 ---
 title: Carbon fibre
+focus: true
 alsoKnownAs: Carbon-fibre reinforced polymer, CFRP
 goodAt: "Stiffness for very little weight. A carbon tube is lighter than an aluminium one of the same stiffness, which is why poles, bike frames and tripods use it."
 usualFailure: "It does not bend before it breaks. An overload cracks the resin matrix and the tube fails suddenly, and impact damage under the surface is invisible until the moment it lets go."

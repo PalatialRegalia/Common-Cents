@@ -1,5 +1,6 @@
 ---
 title: Titanium
+focus: true
 alsoKnownAs: Commercially pure titanium, Ti-6Al-4V
 goodAt: "Roughly half the weight of steel at comparable strength, and it does not need plating: the oxide layer re-forms if the surface is scratched, so there is no finish to flake off at an edge."
 usualFailure: "Galling — titanium threads, pivots and bolts wear against themselves and seize without a lubricant — and it scratches visibly, which is cosmetic on a pen and irrelevant on a frame."

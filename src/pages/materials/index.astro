@@ -5,20 +5,26 @@ import { formatDate, isoDate } from '../../lib/site';
 
 const { materials } = await loadSite();
 const rows = [...materials].sort((a, b) => a.data.title.localeCompare(b.data.title));
+// Only the materials that decide how long something lasts get the card treatment.
+// The rest are still documented — a Tritan bottle or a brass liner is worth a
+// page — but they are not what a buyer should weigh when choosing gear.
+const focus = rows.filter((m) => m.data.focus);
+const rest = rows.filter((m) => !m.data.focus);
 ---
 
 <Base title="Materials" description="Short explainers: what a material is good at, and how it usually fails.">
   <p class="stamp"><a href={`${import.meta.env.BASE_URL}`}>Home</a> / Materials</p>
   <h1>Materials</h1>
   <p class="prose">
-    Short explainers linked from niche and product pages. Each says what the material is good
-    at and how it usually fails — and says so when the research does not support a failure
-    claim.
+    What a material is good at and how it usually fails. The ones below are the materials that
+    decide how long a piece of gear lasts — read these before comparing products, because they
+    set the failure you will eventually meet.
   </p>
 
+  <h2>Materials that decide how long gear lasts</h2>
   <ul class="card-grid">
     {
-      rows.map((m) => (
+      focus.map((m) => (
         <li class="card">
           <h3><a href={`${import.meta.env.BASE_URL}materials/${m.id}/`}>{m.data.title}</a></h3>
           <p>{m.data.goodAt}</p>
@@ -32,4 +38,23 @@ const rows = [...materials].sort((a, b) => a.data.title.localeCompare(b.data.tit
       ))
     }
   </ul>
+
+  {
+    rest.length > 0 && (
+      <>
+        <h2>Also in the catalogue</h2>
+        <p class="muted">
+          Documented because a product here uses them. Commodity plastics and single alloys
+          usually matter less to the buying decision than the materials above.
+        </p>
+        <ul>
+          {rest.map((m) => (
+            <li>
+              <a href={`${import.meta.env.BASE_URL}materials/${m.id}/`}>{m.data.title}</a>
+            </li>
+          ))}
+        </ul>
+      </>
+    )
+  }
 </Base>

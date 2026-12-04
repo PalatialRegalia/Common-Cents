@@ -187,6 +187,9 @@ const materials = defineCollection({
     // Use when the research does not support a failure claim. Rendered as a
     // visible admission instead of an invented weakness.
     notSupported: z.string().optional(),
+    // Foregrounded on the index. Reserved for materials that actually decide how
+    // long a thing lasts — not every plastic a product happens to contain.
+    focus: z.boolean().default(false),
     usedIn: z.array(z.string()).default([]), // product ids
     lastReviewed: date,
   }),
