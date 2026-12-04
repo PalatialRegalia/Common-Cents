@@ -89,7 +89,13 @@
     { "id": "nicks-standard-rebuild", "label": "Nicks Standard Rebuild, sold as a service", "url": "https://nicksboots.com/products/nicks-standard-rebuild", "affiliate": false, "retailer": "Nicks Handmade Boots (manufacturer)", "verified": true },
     { "id": "whites-smokejumper", "label": "The Original Smokejumper", "url": "https://www.whitesboots.com/products/the-original-smokejumper", "affiliate": false, "retailer": "White's Boots (manufacturer)", "verified": true },
     { "id": "whites-rebuilds", "label": "rebuild service", "url": "https://www.whitesboots.com/pages/rebuilds", "affiliate": false, "retailer": "White's Boots (manufacturer)", "verified": true },
-    { "id": "whites-warranty", "label": "limited warranty", "url": "https://www.whitesboots.com/pages/warranty", "affiliate": false, "retailer": "White's Boots (manufacturer)", "verified": true }
+    { "id": "whites-warranty", "label": "limited warranty", "url": "https://www.whitesboots.com/pages/warranty", "affiliate": false, "retailer": "White's Boots (manufacturer)", "verified": true },
+    { "id": "3sixteen-cs-100xk", "label": "CS-100xk Classic Straight, rinsed Kibata", "url": "https://www.3sixteen.com/products/cs-100xk-classic-straight-rinsed-indigo-kibata", "affiliate": false, "retailer": "3sixteen (manufacturer)", "verified": true },
+    { "id": "3sixteen-faq", "label": "care and sizing FAQ", "url": "https://www.3sixteen.com/pages/faq", "affiliate": false, "retailer": "3sixteen (manufacturer)", "verified": true },
+    { "id": "leftfield-smokestack-18oz", "label": "Smokestack 18 oz Kibata denim", "url": "https://leftfieldnyc.com/products/smokestack-18-oz-sulphur-black-black-japanese-kibataloomstate-denim", "affiliate": false, "retailer": "Left Field NYC (manufacturer)", "verified": true },
+    { "id": "leftfield-repairs", "label": "repairs and alterations menu", "url": "https://leftfieldnyc.com/collections/repairs-alterations", "affiliate": false, "retailer": "Left Field NYC (manufacturer)", "verified": true },
+    { "id": "leftfield-chainstitch-hem", "label": "chainstitch hemming, sold as a service", "url": "https://leftfieldnyc.com/products/chainstich-hem", "affiliate": false, "retailer": "Left Field NYC (manufacturer)", "verified": true },
+    { "id": "leftfield-darning", "label": "darning and denim repair, sold as a service", "url": "https://leftfieldnyc.com/products/darning-denim-repair", "affiliate": false, "retailer": "Left Field NYC (manufacturer)", "verified": true }
   ]
 }
 

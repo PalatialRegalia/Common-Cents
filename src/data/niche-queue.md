@@ -51,7 +51,7 @@ Each cycle therefore does one of two things:
 | Headlamp | high volume, high failure rates, battery standards | **done** | Black Diamond and Fenix both readable; Petzl still is not needed |
 | Rain shell | high price, high disappointment rate | queued | hydrostatic head, membrane, DWR, repair service |
 | Coffee grinder (burr) | expensive, repairable, strong enthusiast demand | **done** | Fellow and Timemore readable, Baratza not; no maker publishes burr life in kilograms |
-| Raw denim jeans | classic BIFL category with repair culture | queued | fabric weight, sanforised vs raw, repair service |
+| Raw denim jeans | classic BIFL category with repair culture | **done** | Naked & Famous, Left Field and 3sixteen all readable; no maker publishes a wear life |
 
 ## Tier B — after Tier A
 
@@ -70,11 +70,17 @@ Each cycle therefore does one of two things:
 
 ## Coverage — where each niche stands
 
-Eighteen of eighteen niches carry at least two products, and seventeen rank at least two against each other. The one
+Twenty of twenty niches carry at least two products, and nineteen rank at least two against each other. The one
 exception is the liquid-fuel lighter, where the third lighter is listed unranked because its price and documentation
 do not support an order.
 
 Built on 2026-12-04:
+
+- **Raw denim jeans** — Naked & Famous, Left Field and 3sixteen all expose readable feeds. The pair is Left Field's
+  18 oz Kibata against 3sixteen's rinsed Kuroki 14 oz, and the order turns on the only after-sales fact either brand
+  publishes: Left Field sells hemming at $10 and darning at $0.00 as products, while 3sixteen sells no repair at all
+  and tells buyers in its FAQ to repair holes early. Naked & Famous was the cheaper candidate at $199 but had two
+  sizes left of one wash, which is too thin a footing for a price log.
 
 - **Resolable work boot** — the queue's highest-value Tier A item, and its recorded blocker was wrong: Red Wing and
   Danner still do not answer, but Nick's, White's and Frank's all expose readable feeds. The comparison is Nick's

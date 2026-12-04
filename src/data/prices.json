@@ -935,6 +935,44 @@
           "note": "One variant, in stock, $775.00. The lace-to-toe Smokejumper is a separate listing at the same price, and the electrical-hazard C409 is $675."
         }
       ]
+    },
+    "3sixteen-cs-100xk": {
+      "currency": "USD",
+      "variant": "CS-100xk Classic Straight, rinsed indigo Kibata, sizes 28-42",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.3sixteen.com/products/cs-100xk-classic-straight-rinsed-indigo-kibata",
+        "linkId": "3sixteen-cs-100xk"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 290,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Twelve waist sizes, all $290.00; four were in stock at check and the rest sold out, which is normal for a single denim run."
+        }
+      ]
+    },
+    "leftfield-smokestack-18oz": {
+      "currency": "USD",
+      "variant": "Smokestack, 18 oz sulphur black Kibata, sizes 30-42",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://leftfieldnyc.com/products/smokestack-18-oz-sulphur-black-black-japanese-kibataloomstate-denim",
+        "linkId": "leftfield-smokestack-18oz"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 325,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Twelve waist sizes, all $325.00 and all in stock at check. The 21 oz Kibata version is a separate listing at $350.00."
+        }
+      ]
     }
   }
 }

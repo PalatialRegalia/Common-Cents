@@ -78,7 +78,12 @@ const failures = inNiche.flatMap((p) =>
   p.data.failures.map((f) => ({ product: p.data.model, ...f }))
 );
 
-/** The shape LifetimeCost renders: two dated prices and the warranty text behind each. */
+/**
+ * The shape LifetimeCost renders: two dated prices and the warranty text behind each.
+ * The table's premise is a warranty that replaces the product, so it is only offered
+ * where the niche scores warranty as an axis — a page that says no warranty is
+ * published cannot then price a warranty.
+ */
 const costSideOf = (p: (typeof inNiche)[number]) => ({
   name: p.data.model,
   slug: p.id,
@@ -202,7 +207,7 @@ const Figure = figureFor(niche.id);
   }
 
   {
-    best && cheaper && (
+    best && cheaper && d.axes.includes('warranty') && (
       <LifetimeCost best={costSideOf(best)} cheaper={costSideOf(cheaper)} />
     )
   }

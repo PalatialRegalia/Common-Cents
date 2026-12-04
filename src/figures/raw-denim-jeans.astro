@@ -1,0 +1,60 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- the jean laid flat: leg running left to right, five-pocket pattern -->
+  <line class="bp-centre" x1="40" y1="212" x2="740" y2="212" />
+
+  <!-- waistband -->
+  <path class="bp-solid" d="M60 96 L250 96 L250 132 L60 132 Z" />
+  <path class="bp-hidden" d="M74 100 L74 128 M94 100 L94 128 M114 100 L114 128 M134 100 L134 128 M154 100 L154 128 M174 100 L174 128 M194 100 L194 128 M214 100 L214 128" />
+
+  <!-- waistband button and fly -->
+  <circle class="bp-edge" cx="236" cy="114" r="7" />
+  <line class="bp-edge" x1="226" y1="132" x2="226" y2="196" />
+  <circle class="bp-edge" cx="226" cy="150" r="3" />
+  <circle class="bp-edge" cx="226" cy="172" r="3" />
+
+  <!-- front pocket bags with rivets at the stress points -->
+  <path class="bp-solid" d="M108 132 L168 132 L150 176 L128 176 Z" />
+  <circle class="bp-edge" cx="116" cy="134" r="3" />
+  <circle class="bp-edge" cx="160" cy="134" r="3" />
+
+  <!-- coin pocket, hidden selvedge -->
+  <path class="bp-solid" d="M176 132 L212 132 L212 150 L176 150 Z" />
+  <path class="bp-hidden" d="M178 148 L210 148" />
+
+  <!-- the legs: a straight cut widening to the hem -->
+  <path class="bp-solid" d="M60 132 L110 344 L254 344 L254 132" />
+  <path class="bp-solid" d="M254 132 L398 132 L432 344 L288 344" />
+
+  <!-- inseam and outseam stitching -->
+  <path class="bp-hidden" d="M252 140 L252 340" />
+  <path class="bp-hidden" d="M70 138 L118 338" />
+
+  <!-- selvedge outseam: the shuttle-loom edge -->
+  <path class="bp-edge" d="M254 132 L398 132 L432 344 L288 344" />
+  <path class="bp-hidden" d="M292 344 L436 344" />
+
+  <!-- chain-stitched hem, drawn as the chain it is -->
+  <path class="bp-edge" d="M110 344 C142 330 158 358 190 344 C222 330 238 358 254 344" />
+  <path class="bp-edge" d="M288 344 C318 330 334 358 366 344 C398 330 414 358 432 344" />
+
+  <!-- back patch, leather -->
+  <path class="bp-solid" d="M300 150 L366 150 L362 196 L304 196 Z" />
+
+  <!-- back pocket with hidden rivets -->
+  <path class="bp-solid" d="M286 206 L384 206 L372 286 L298 286 Z" />
+  <circle class="bp-edge" cx="292" cy="210" r="3" />
+  <circle class="bp-edge" cx="378" cy="210" r="3" />
+
+  <!-- belt loop -->
+  <path class="bp-solid" d="M120 88 L136 88 L136 132 L120 132 Z" />
+
+  <!-- the loom edge itself, drawn as a shuttle passing through warp ends -->
+  <path class="bp-solid" d="M470 128 L516 128 L516 296 L470 296 Z" />
+  <path class="bp-edge" d="M470 140 L516 140 M470 152 L516 152 M470 164 L516 164 M470 176 L516 176 M470 188 L516 188 M470 200 L516 200 M470 212 L516 212 M470 224 L516 224 M470 236 L516 236 M470 248 L516 248 M470 260 L516 260 M470 272 L516 272 M470 284 L516 284" />
+  <path class="bp-solid" d="M478 196 L508 196 L508 228 L478 228 Z" />
+  <path class="bp-edge" d="M462 212 L524 212" />
+</Wireframe>

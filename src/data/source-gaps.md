@@ -71,6 +71,10 @@ re-fetched since the research was written; an entry that is missing entirely app
 | Rebuild turnaround | Nicks Handmade Boots | the repairs page defines what a rebuild and a resole include but says nothing about how long either takes |
 | Leather weight and tannage | both resolable work boots | durability is judged on construction and on what the maker will rebuild, not on a published hide specification |
 | Last, height and sole of the pre-set boot | Nicks BuilderPro | those values are chosen in a configurator that does not surface them as text, so only the price and the construction claims are recorded |
+| Whether the $0.00 darning listing is free or quoted | Left Field NYC repair menu | a zero price on a Shopify product is either a free service or a placeholder; the listing does not say which, so no price is claimed |
+| Denim mill | Left Field Smokestack | described only as Japanese Kibata; the 3sixteen names Kuroki Mills, so the mills cannot be compared |
+| Wear life in wears or washes | both raw denim jeans | neither maker publishes a service life, and darning has no published interval |
+| Fit measurements | Left Field Smokestack | 3sixteen publishes a full twelve-size measurement chart on the product page; Left Field's table did not surface as text, so fit is not scored |
 
 
 - **Klean Kanteen has no 32 oz hot-capable bottle.** Their Chug and Twist caps are specified for cold
