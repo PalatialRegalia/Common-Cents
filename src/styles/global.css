@@ -251,6 +251,11 @@ code {
   max-width: 44ch;
 }
 
+/* The lifetime pick is a selection, and selection is what the one accent colour
+   is for. The label and the underline carry it; no box is added. */
+.verdict dt.lifetime { color: var(--accent); }
+.verdict dd.lifetime .pick { border-bottom-color: var(--accent); }
+
 @media (max-width: 34rem) {
   .verdict dl { grid-template-columns: 1fr; gap: 0.15rem; }
   .verdict dt { margin-top: 0.6rem; }
@@ -314,6 +319,16 @@ code {
 .tag.unverified { border-style: dashed; color: var(--ink-3); }
 .tag.stale { border-color: var(--warn); background: var(--warn-tint); color: var(--warn); }
 
+/* The buy-it-for-life tag. Accent is allowed here because it marks a selection,
+   and the same tag appears in the verdict, the table and the detail block so the
+   three cannot disagree about which product it is. */
+.tag.lifetime {
+  border-color: var(--accent);
+  background: var(--accent-tint);
+  color: var(--accent);
+  margin-left: 0.45rem;
+}
+
 /* A text flag, not a box. Used where the alarm already appears in a boxed form
    somewhere else on the page: the fact is repeated for scanning, the furniture
    is not. */
@@ -332,6 +347,49 @@ code {
   background: none;
   padding: 0;
   color: var(--ink-3);
+}
+
+/* ---------- fallen idols ---------- */
+
+/* One entry per brand, separated by a rule rather than a box. The then/now pair
+   is a two-column definition list on wide screens and a stack on narrow ones. */
+.idol {
+  border-top: 1px solid var(--rule);
+  padding-top: 1.1rem;
+  margin-top: 1.8rem;
+  max-width: 52rem;
+}
+
+.idol h2 { margin-bottom: 0.1rem; }
+
+.idol dl {
+  margin: 0.7rem 0 0;
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: 0.5rem 1.1rem;
+  align-items: baseline;
+}
+
+.idol dt {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.idol dd { margin: 0; }
+
+.idol dd a {
+  font-family: var(--mono);
+  font-size: 0.76rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 34rem) {
+  .idol dl { grid-template-columns: 1fr; gap: 0.15rem; }
+  .idol dt { margin-top: 0.6rem; }
+  .idol dd a { white-space: normal; }
 }
 
 /* ---------- panels and callouts ---------- */

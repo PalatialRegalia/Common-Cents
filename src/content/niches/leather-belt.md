@@ -9,24 +9,24 @@ axesWhy:
   - "Warranty is the whole argument in this category, because two makers offer a century — and the wording of the exclusions is what separates them."
   - "Value is the price set against a term measured in decades rather than seasons."
 verdict:
-  best: hanks-montana-bison-belt
-  cheaper: saddleback-old-bull-belt
-  skipIf: "You want a single hide rather than two layers, or you want to spend the least that still buys a century."
-orderSentence: "Ranked on the written promise as much as the leather. Both belts are backed for a hundred years; the dearer one answers the questions the cheaper one leaves open — transfer to an heir, buckle failure, holes punched by the owner."
+  best: hanks-everyday-belt
+  lifetime: saddleback-old-bull-belt
+  lifetimeWhy: "The thickest single hide here — full-grain leather just under a quarter-inch, one piece with no second layer and no screws to loosen — behind a hundred-year repair-or-replace term. Fewer parts than either Hanks belt, and the one you would hand on."
+  skipIf: "You carry a holster that needs the heaviest double-layer belt here, or you want the cheapest century on the page."
+orderSentence: "Ranked on leather and hardware at a dated price, not on the length of the promise. All three belts carry a hundred-year warranty, so the century is the floor rather than the argument: the $89 single-layer hide with a screwed buckle wins because it gives up a little thickness and nothing else."
 thinComparison: false
-flatAxesAcknowledged:
-  durability: "Both are heavy full-grain belts of roughly a quarter inch: one single hide just under that, one two layers at 17-18 oz. Neither maker publishes a tannery, a tensile figure or a hide weight in square feet, so no published number separates them."
 lastReviewed: 2026-12-04
 ---
 
-## Two hundred-year promises
+## Three hundred-year promises
 
-A century is easy to print and hard to mean. The difference between these two is what happens when the belt is not
-perfect: one company repairs or replaces and leaves the boundary of "misuse" to photographs, the other publishes an FAQ
-that covers inheritance, buckle failure, self-punched holes and weight change.
+A century is easy to print and hard to mean, and all three belts here print it. What separates them is what happens
+when the belt is not perfect: Hanks publishes an FAQ that covers inheritance, buckle failure, self-punched holes and
+weight change, while Saddleback repairs or replaces and leaves the boundary of "misuse" to photographs.
 
 ## The buckle is a wear item
 
-One belt is screwed together, so the buckle is a part its owner can replace, and the warranty treats buckle failure as
-covered. The other is a single strap of leather with a fixed buckle. On a garment worn daily for decades, that is the
-most practical difference between them.
+Two of the three belts are screwed together, so the buckle is a part its owner can replace, and the warranty treats
+buckle failure as covered. The Saddleback is a single strap of leather with a fixed buckle. On a garment worn daily
+for decades, that is the most practical difference between them — and it is why the cheapest belt here can still be
+the one to keep.

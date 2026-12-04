@@ -21,7 +21,7 @@ scores:
     score: 'n/a'
     basis: "Weight is not published in the product data this review could read, and binocular weight is exactly the fact that decides whether they travel."
 rankStatus: ranked
-rank: 2
+rank: 3
 warrantySummary: "Not verified for this model. Bushnell publishes several warranty tiers across its ranges and the applicable one was not confirmed, so this page claims no coverage."
 warrantyChecked: 2026-12-03
 failures: []

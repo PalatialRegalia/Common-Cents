@@ -12,6 +12,8 @@ axesWhy:
 verdict:
   best: wusthof-classic-half-bolster
   cheaper: victorinox-fibrox-chef
+  lifetime: wusthof-classic-half-bolster
+  lifetimeWhy: "A forged blade with a riveted handle and a bolster cut back so the whole edge can be honed to the heel. The lifetime warranty against defects is a bonus; the reason it lasts is that both wear points, edge and rivets, are serviceable."
   skipIf: "You want the cheapest knife that a professional kitchen would accept, or you will not sharpen it."
 orderSentence: "Ranked for the knife you keep and sharpen for thirty years, not for the best knife per dollar. Three knives are sourced, and the winner costs exactly what the forged knife below it costs — the bolster is cut back so the whole edge can be honed."
 thinComparison: false

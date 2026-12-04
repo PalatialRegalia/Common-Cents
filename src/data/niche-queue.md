@@ -19,24 +19,27 @@ of "most searched" would be invented, and this file will not do that.
 
 ## The build rule
 
-The shape of a niche is **a pick and a cheaper alternative**: two products, compared on three to five axes, with the
-page stating what the order is for. A third product is added only when it changes the decision — a different
+The shape of a niche is **three to five ranked products**: a pick, the cheaper alternative, and enough of the market
+to show a range — cheap, mid and dear — so the top pick can be judged on materials and construction rather than on
+being the only thing on the page. A fourth or fifth product is added when it changes the decision: a different
 construction, a materially different price, a documented failure the others do not have.
 
-A colourway, a capacity variant, or a product added to reach a number is not a third product. Padding a page
-to look complete is the same failure as leaving it half-built: the reader cannot tell the difference, and the
-site's only asset is that they can.
+A colourway or a capacity variant is not a third product. Neither is a product added purely to reach a number: where
+no verifiable third exists, the niche stays at two and the reason is recorded below rather than filled with padding.
+Padding a page to look complete is the same failure as leaving it half-built, because the reader cannot tell the
+difference and the site's only asset is that they can.
 
 Each cycle therefore does one of two things:
 
-- **one new niche** from Tier A, built to a pick and a cheaper alternative
-- **one thin niche lifted** from one product to two
+- **one new niche** from Tier A, built to three products where the market supplies them
+- **one thin niche lifted** from two ranked products to three
 
 ## Definition of done for a niche
 
-- two or more products ranked against each other, each with five scored axes and a basis sentence
+- three or more products ranked against each other, each with five scored axes and a basis sentence
 - every price verified from a primary source with a check date, and a purchase link (affiliate if a
   programme exists, manufacturer otherwise)
+- a `verdict.lifetime` pick with a written reason, or a recorded explanation of why the niche has none
 - warranty terms, claim steps, exclusions and postage captured on the brand page
 - failure evidence with a scope label, or an explicit note that none was found
 - material explainers linked where the niche depends on a material
@@ -70,11 +73,56 @@ Each cycle therefore does one of two things:
 
 ## Coverage — where each niche stands
 
-Twenty-three of twenty-three niches carry at least two products, and twenty-two rank at least two against each other.
-The one exception is the liquid-fuel lighter, where the third lighter is listed unranked because its price and
-documentation do not support an order.
+Fifteen of twenty-three niches now rank three or more products; eight rank two, and each of those eight is listed
+below with the reason it stayed there. Every niche carries a `verdict.lifetime` pick: the product whose case is
+materials, construction or a parts counter rather than the longest warranty.
 
-Built on 2026-12-04 (Tier B, second batch):
+No product in the catalogue is discontinued as of 2026-12-04. That was checked two ways: every Shopify feed title was
+read for a discontinued marker, and the three bot-protected stores were loaded in a browser. The one "(Discontinued)"
+listing found near a ranked product is a separate Eagle Creek legacy colourway at $104.30, not the live $149.00 bag.
+`npm run prices:check` now stops the run when a store marks a product discontinued, so the removal-and-re-rank rule is
+enforced by the tool rather than remembered.
+
+Built on 2026-12-04 (coverage pass, seven thirds):
+
+- **Leather belt** — Hanks' Everyday Work Belt at $89.00 takes first place from the $159.00 Montana, because all
+  three belts carry the same transferable hundred-year term and the extra money buys a second layer, not a longer
+  promise. The finding is uncomfortable for the old order: the cheapest belt here was the best one all along, hidden
+  behind a ranking that had been decided on warranty wording. The Everyday is also the lifetime pick, so the tag sits
+  on the top row.
+- **Small protective case** — NANUK 903 at $39.95 ranks second: it publishes IP6X and IPX7 separately, adds a
+  MIL-STD-810F immersion test and carries a limited lifetime warranty that can post a latch rather than take the
+  case back. It is the cheapest case on the page and the smallest interior, so it ranks below the 1200 on capacity
+  rather than on quality. New brand page: NANUK.
+- **Water filter** — Sawyer Squeeze at $45.99 ranks second and carries a genuine lifetime warranty with published
+  conditions. It also publishes no rated volume, which is the one figure this niche ranks on, so it cannot take
+  first place from the 2,000-litre LifeStraw. New brand page: Sawyer.
+- **Headlamp** — Fenix HL18R-T V2.0 at $54.95 ranks second: 800 lumens, IP66, a one-metre impact rating and a
+  replaceable 1900 mAh pack that also takes three AAA cells. It would rank first but for one missing table: its
+  per-level runtimes did not surface as recoverable text, and a headlamp without them cannot be scored on hours.
+- **Camp stove** — MSR PocketRocket Deluxe at $84.95 ranks third. The regulator and piezo igniter are real, and
+  neither can be replaced, so the $49.95 stove still wins on value and the $139.95 liquid-fuel stove on repair.
+- **Cast iron skillet** — Lodge Blacklock 12 in at $80.00 ranks third, a middle rung between the $34.90 pan and the
+  $175 one. Its weight is unpublished, so the weight row is a dash for the same reason the Stargazer's is.
+- **Hunting and hiking binoculars** — Vortex Crossfire HD 10x42 at $229.99 ranks second. The maker's own range makes
+  the point: the same VIP lifetime warranty covers a $229.99 binocular and a $329.99 one, so the extra $100 buys glass
+  rather than paperwork. It is 1.7 oz heavier than the Diamondback and its chassis material is still unpublished, which
+  is why durability is a dash on both Vortex rows. The Bushnell drops to third.
+
+The nine niches still at two ranked products, and why:
+
+| Niche | Why it stayed at two |
+| --- | --- |
+| Burr coffee grinder | Baratza's storefront still returns 404 on its product feed, and Fellow's feed carries only the Opus line for electric grinders; no third electric grinder with a readable price and a published burr specification was found |
+| Daypacks | Kelty's Redwing 30 is priced at $119.95 but publishes neither fabric denier nor pack weight as text; Black Diamond's Street Creek 24 ($149.95) is a commuter pack whose chassis and weight are also unpublished, so two of five rows would be blank |
+| Hot-drink vacuum bottle | Every readable third candidate is a sibling: Zojirushi's SJ-JS10 is 35 oz at the same $64.99 as the SJ-TG10 and was sold out in all three colourways at check; Hydro Flask returns 403 |
+| Overbuilt duffel | Red Oxx returns 403, and Eagle Creek's remaining non-wheeled duffels are 90 L and 130 L size siblings. The 40 L page is live and current — the "discontinued" listing is a separate legacy colourway at $104.30 |
+| Raw denim jeans | Naked & Famous is readable, but the True Guy cuts in stock are 8.5 oz lightweight denim (a different job) and the 13.75 oz wash has 2 of 13 sizes available. The maker's `.js` feed also returns 404, so the price would be manual |
+| Resolable work boot | White's feed returns variant prices that do not match its listings, and Frank's readable boot is a 6 in monkey boot at $690 — outside this niche's eight-to-ten-inch job |
+| Traditional folding hunter | Buck and Case are not Shopify stores; Case's other lockbacks carry no sheath, the Buck 112 is a recorded size sibling, and Boker, Schrade and Bear & Son expose no product feed |
+| Liquid-fuel pocket lighter | The third Zippo scores identically to the winner on every axis, so it stays a listed reference rather than a ranked third |
+
+Lifted on 2026-12-04:
 
 - **Water filter** — LifeStraw's gravity system at $95.95 against Grayl's GeoPress at $99.95. The order turns on one
   figure: the LifeStraw membrane is rated at 2,000 litres and the GeoPress cartridge has no published volume. The

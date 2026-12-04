@@ -58,6 +58,12 @@ const niches = defineCollection({
       verdict: z.object({
         best: z.string().optional(), // product id; omit when nothing is scored yet
         cheaper: z.string().optional(), // product id, only if one exists
+        // The buy-it-for-life pick: the product in this niche whose case rests on
+        // materials, construction or a maker's parts/rebuild channel rather than on
+        // the length of a warranty. It may be the best pick, in which case the box
+        // tags that row instead of printing the same product twice.
+        lifetime: z.string().optional(), // product id
+        lifetimeWhy: z.string().optional(), // why this one is the decade purchase
         skipIf: z.string(), // who should skip the pick
       }),
       orderSentence: z.string(), // "Ranked for hard field use, not lowest price"
@@ -74,6 +80,26 @@ const niches = defineCollection({
         ctx.addIssue({
           code: 'custom',
           message: 'axesWhy needs one sentence per axis, in the same order',
+        });
+      }
+      // A lifetime pick without a stated reason is a badge, and a badge is the
+      // thing this site does not print. Both fields or neither.
+      if (val.verdict.lifetime && !val.verdict.lifetimeWhy) {
+        ctx.addIssue({
+          code: 'custom',
+          message: 'verdict.lifetime needs verdict.lifetimeWhy: say what makes it the decade purchase',
+        });
+      }
+      if (val.verdict.lifetimeWhy && !val.verdict.lifetime) {
+        ctx.addIssue({
+          code: 'custom',
+          message: 'verdict.lifetimeWhy has no verdict.lifetime to explain',
+        });
+      }
+      if (val.verdict.lifetimeWhy && val.verdict.lifetimeWhy.trim().length < 40) {
+        ctx.addIssue({
+          code: 'custom',
+          message: 'verdict.lifetimeWhy is too short to say anything: name the material, part or service',
         });
       }
     }),
@@ -166,4 +192,28 @@ const materials = defineCollection({
   }),
 });
 
-export const collections = { niches, products, brands, materials };
+// A brand whose promise got smaller. The type enforces the rule that makes this
+// section worth reading: both halves of the story need their own document. A
+// grumble about a bad product is not an entry, and neither is a slogan.
+const fallen = defineCollection({
+  loader: glob({ base: './src/content/fallen', pattern: '**/*.md' }),
+  schema: z.object({
+    name: z.string(),
+    brand: z.string().optional(), // brand id, when the brand has a page here
+    former: z.string(), // the promise as it was
+    formerSourceId: z.string(), // link id for the document that shows it
+    now: z.string(), // the promise as it stands
+    nowSourceId: z.string(), // link id for the document that shows it
+    // Only when a change was announced or reported with a date. Omitted means
+    // "no dated announcement was found", and the page says exactly that. A
+    // January 1 date is read as "the year is known, not the day".
+    changedOn: date.optional(),
+    // Further documents the entry relies on — an announcement, a second test.
+    extraSourceIds: z.array(z.string()).default([]),
+    impact: z.string(), // what it costs the person holding the receipt
+    stillGoodAt: z.string(), // the fair hearing
+    lastReviewed: date,
+  }),
+});
+
+export const collections = { niches, products, brands, materials, fallen };

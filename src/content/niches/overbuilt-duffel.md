@@ -12,6 +12,8 @@ axesWhy:
 verdict:
   best: redoxx-air-boss
   cheaper: eaglecreek-cargo-hauler-40l
+  lifetime: redoxx-air-boss
+  lifetimeWhy: "1000-weight urethane-coated fabric, #10 YKK coil zippers and double-box-stitched stress joints, repaired and rebuilt rather than replaced. The guarantee wording is narrower than its reputation, so the fabric is doing the work."
   skipIf: "You need organisation or wheels, or you want the price to be a small part of the decision."
 orderSentence: "Ranked for repairability and fabric overkill, not for price. Two bags are scored: the dearer one wins on fabric and stitching, and the cheaper one carries the better-written warranty."
 thinComparison: false

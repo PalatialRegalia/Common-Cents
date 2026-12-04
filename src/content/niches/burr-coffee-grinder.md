@@ -11,6 +11,8 @@ axesWhy:
   - "Warranty decides year three, when a machine that cost a week's groceries stops turning."
 verdict:
   best: fellow-opus-2
+  lifetime: fellow-opus-2
+  lifetimeWhy: "Not a long warranty — two years is not a lifetime. The lifetime case is the parts page: inner and outer burrs at $20 each, a hopper at $9.95 and a catch cup at $9.95, so every wear item has a part number instead of a service queue."
   skipIf: "You single-dose 20 g a day and want the smallest footprint, or you want a metal body more than a parts channel."
 orderSentence: "Ranked for repeating yesterday's grind, not for the specification sheet. The cheaper machine wins because it publishes its burr diameter and sells replacements by part number, and the dearer one publishes neither."
 thinComparison: false

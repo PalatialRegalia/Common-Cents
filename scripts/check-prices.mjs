@@ -15,6 +15,10 @@
 //
 // Design rule: this script never edits an amount. It appends an observation.
 // History is the product of repeated checks, not of edits.
+//
+// It also refuses to stay quiet about a retirement: a store that marks a product
+// discontinued in its own feed stops the run, because the fix is editorial —
+// remove the row and re-rank the niche — not a new price.
 
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -64,7 +68,19 @@ async function viaShopify(target) {
     // Only if nothing is in stock does the product count as unavailable.
     variant = variants.find((v) => v.available) ?? variants[0];
   }
-  return { amount: variant.price / 100, available: Boolean(variant.available), variantTitle: variant.title };
+  // A store that marks a product discontinued in its own feed is telling us the
+  // page should not be ranking it any more. This is the one place the evidence
+  // appears without anyone having to remember to look.
+  const discontinued = /discontinued|no longer (made|available)/i.test(
+    `${product.title ?? ''} ${product.description ?? ''} ${(product.tags ?? []).join(' ')}`
+  );
+  return {
+    amount: variant.price / 100,
+    available: Boolean(variant.available),
+    variantTitle: variant.title,
+    discontinued,
+    title: product.title,
+  };
 }
 
 async function viaRegex(target) {
@@ -98,6 +114,17 @@ for (const [id, entry] of Object.entries(db.products)) {
   try {
     const result =
       adapter === 'shopify-json' ? await viaShopify(entry.target) : await viaRegex(entry.target);
+
+    // A discontinued product is not a price problem: it is a page that should
+    // leave the comparison table and the order should be rebuilt without it.
+    if (result.discontinued) {
+      rows.push({
+        id,
+        status: 'DISCONTINUED',
+        detail: `"${result.title}" is marked discontinued by the store — remove it from the table and re-rank the niche`,
+      });
+      continue;
+    }
 
     const changed =
       result.amount !== prev.amount ||
@@ -143,7 +170,9 @@ for (const r of rows) {
   console.log(`${r.id.padEnd(width)} ${r.status.padEnd(15)} ${r.detail}`);
 }
 
-const failed = rows.filter((r) => r.status === 'FAILED' || r.status === 'NO OBSERVATIONS');
+const failed = rows.filter(
+  (r) => r.status === 'FAILED' || r.status === 'NO OBSERVATIONS' || r.status === 'DISCONTINUED'
+);
 const changed = rows.filter((r) => r.status === 'CHANGED');
 console.log(
   `\n${rows.length} products · ${changed.length} changed · ${failed.length} need attention · ` +

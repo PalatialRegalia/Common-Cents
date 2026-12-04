@@ -12,6 +12,8 @@ axesWhy:
 verdict:
   best: esee-4
   cheaper: gerber-strongarm
+  lifetime: esee-4
+  lifetimeWhy: "One piece of 0.188-inch 1095 with Micarta slabs, built to bend before it snaps, and a breakage policy that repairs or replaces the blade without a receipt. Postage is the owner's; the knife is not treated as disposable."
   skipIf: "You will not oil and dry a carbon blade after every wet trip, or you want the cheapest knife that will do the job."
 orderSentence: "Ranked for what happens when a blade breaks in the field, not for edge retention. Three knives are sourced: one buys a breakage warranty, one buys stainless steel for roughly a third less, and one buys weight and fittings for the most money."
 thinComparison: false
@@ -23,7 +25,7 @@ lastReviewed: 2026-12-01
 ## Three arguments in this niche
 
 One knife is 1095 carbon steel with a warranty that replaces broken blades without arguing about how they
-broke. The second is 420HC stainless at $55.51 less, made in the same country, with a defects-only guarantee.
+broke. The second is 420HC stainless for less money, made in the same country, with a defects-only guarantee.
 The third is a 24 oz stainless survival knife at $159.99 that adds a hammering butt cap and a sheath sharpener
 and costs more than either. Everything else in this comparison follows from those three splits.
 

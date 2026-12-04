@@ -21,7 +21,7 @@ scores:
     score: 3
     basis: "Three years against manufacturing defects, with wear, accident, alteration, neglect and battery corrosion excluded — corrosion being the failure this kind of product actually suffers — and the customer pays the parcel in."
 rankStatus: ranked
-rank: 2
+rank: 3
 warrantySummary: "Three years against material and manufacturer defects for the original purchaser. Normal wear, misuse or excessive use, accidental damage, alteration, neglect and battery corrosion are excluded. Black Diamond chooses repair or replacement, requires proof of purchase and may ask for photographs. The customer pays shipping in; return shipping is covered."
 warrantyLinkId: blackdiamond-warranty
 warrantyChecked: 2026-12-04

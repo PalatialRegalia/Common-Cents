@@ -12,6 +12,8 @@ axesWhy:
 verdict:
   best: kleankanteen-27oz
   cheaper: nalgene-32oz
+  lifetime: kleankanteen-27oz
+  lifetimeWhy: "One piece of 18/8 stainless with no liner or coating to fail, under a lifetime warranty against manufacturing defects. A dent costs capacity, not the bottle, which is why steel outlasts the plastic alternative."
   skipIf: "You count grams, you need the full 32 oz, or you want a hot drink to stay hot."
 orderSentence: "Ranked for surviving years of drops on rock, not for the lowest weight. Three bottles are sourced: steel wins on longevity and loses on grams, plastic wins on price and loses on impact, and the largest steel bottle loses on both."
 thinComparison: false

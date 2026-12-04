@@ -11,6 +11,8 @@ axesWhy:
 verdict:
   best: leftfield-smokestack-18oz
   cheaper: 3sixteen-cs-100xk
+  lifetime: leftfield-smokestack-18oz
+  lifetimeWhy: "18 oz Japanese loomstate denim with copper Universal Fastener hardware and hidden rivets, plus a shop that sells hemming at $10 and darning as a listing. No warranty is printed; the repair menu is the decade plan."
   skipIf: "You want an all-season weight, a named mill, or a rinse that has already taken the shrink out."
 orderSentence: "Ranked for the decade, not the season. Both are selvedge jeans with published construction; the heavier one also sells its own repairs, and the lighter one has already engineered the shrink out and leaves repair to you."
 thinComparison: false

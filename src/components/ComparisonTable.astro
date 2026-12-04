@@ -24,9 +24,11 @@ interface Props {
   axes: string[];
   products: ProductLike[];
   caption: string;
+  /** The buy-it-for-life pick, tagged here so the table and the verdict agree. */
+  lifetimeId?: string;
 }
 
-const { axes, products, caption } = Astro.props;
+const { axes, products, caption, lifetimeId } = Astro.props;
 
 const priceFor = (id: string) => {
   const record = currentPrice(id);
@@ -53,6 +55,7 @@ const priceFor = (id: string) => {
             <td class="rank">{String(p.data.rank ?? 0).padStart(2, '0')}</td>
             <th scope="row" class="prod">
               <a href={`/products/${p.id}/`}>{p.data.model}</a>
+              {p.id === lifetimeId && <span class="tag lifetime">buy it for life</span>}
               {p.data.variant && <span class="v">{p.data.variant}</span>}
             </th>
             {axes.map((axis) => {
@@ -101,6 +104,7 @@ const priceFor = (id: string) => {
         <section>
           <h3>
             <a href={`/products/${p.id}/`}>{p.data.model}</a>
+            {p.id === lifetimeId && <span class="tag lifetime">buy it for life</span>}
             <span class="stamp">
               {p.data.rankStatus === 'ranked' ? `ranked #${p.data.rank}` : 'unranked'}
               {price ? (

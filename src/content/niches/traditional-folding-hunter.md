@@ -11,6 +11,8 @@ axesWhy:
   - "Warranty covers defects, not wear, so the exclusions decide what ownership actually costs."
 verdict:
   best: buck-110
+  lifetime: buck-110
+  lifetimeWhy: "Brass frame and ebony scales on 420HC, with a factory that replaces an eligible blade for $10 and refreshes the knife for $6.95. The lifetime term covers defects only; the service counter is what keeps it in use."
   skipIf: "You want one-handed opening, a pocket clip, or a knife that does not need a belt sheath."
 orderSentence: "Ranked for a long service life with cheap factory repair, not for modern convenience. Two knives are scored: the dearer one has the better-written warranty, and it is the one whose blade does not lock."
 thinComparison: false

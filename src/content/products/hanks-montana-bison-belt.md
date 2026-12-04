@@ -18,7 +18,7 @@ scores:
     score: 3
     basis: "At $159.00 it is $60 dearer than the single-layer belt for the same century of coverage; you are paying for the double layer and the swappable buckle, not for a better promise."
 rankStatus: ranked
-rank: 1
+rank: 3
 warrantySummary: "A 100 year warranty on material and construction under intended use, transferable to a descendant on the original purchaser's name and address, in the size originally bought. Chemical spills, chewing, misuse and prolonged soaking void it; buckles are covered for failure but not cosmetics; punching holes closer than 3/4 inch apart or through a steel core voids it."
 warrantyLinkId: hanks-warranty
 warrantyChecked: 2026-12-04

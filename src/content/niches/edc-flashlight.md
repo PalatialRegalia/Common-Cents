@@ -12,6 +12,8 @@ axesWhy:
 verdict:
   best: malkoff-mdx2-m61
   cheaper: fenix-pd36r
+  lifetime: malkoff-mdx2-m61
+  lifetimeWhy: "A fully potted driver, a mechanical forward-clicky switch and a replaceable drop-in in a hard-anodised body. The written policy excludes the electronics, so the decade case here is construction rather than a promise — which is exactly why it is named."
   skipIf: "You want maximum output for the money, or you need a warranty that covers the electronics in writing."
 orderSentence: "Ranked for the first thirty seconds of a problem, not for lumens. Three lights are sourced: a potted mechanical light, a rechargeable one that wins on output, and a $30 AA light that wins on simplicity and loses on brightness."
 thinComparison: false

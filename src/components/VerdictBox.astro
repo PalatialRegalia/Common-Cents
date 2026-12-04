@@ -1,7 +1,13 @@
 ---
-// The verdict box: best pick, best cheaper pick if one exists, who should skip.
-// Everything here links into the comparison below — nothing is hidden behind a
-// sort control or a hover state.
+// The verdict box: best pick, the buy-it-for-life pick, best cheaper pick if one
+// exists, who should skip. Everything here links into the comparison below —
+// nothing is hidden behind a sort control or a hover state.
+//
+// The lifetime row is the answer to a different question from the best pick:
+// the best pick is ranked for the stated job, while the lifetime pick is the one
+// whose case is materials, construction or a parts counter rather than a long
+// warranty term. When both land on the same product the box tags the best row
+// instead of printing the same name twice.
 //
 // The pick now carries the price, the date that price was checked, the stock
 // state recorded at that same check, and one link to where the price can be
@@ -21,6 +27,10 @@ interface Pick {
 
 interface Props {
   best?: Pick;
+  /** The product whose case is materials, craft or a rebuild/parts channel. */
+  lifetime?: Pick;
+  /** One sentence on why that product is the decade purchase. */
+  lifetimeWhy?: string;
   /** The next ranked product, used only when the best pick was out of stock. */
   alternative?: Pick;
   cheaper?: Pick;
@@ -30,15 +40,55 @@ interface Props {
   orderSentence: string;
 }
 
-const { best, alternative, cheaper, cheaperEmpty, skipIf, orderSentence } = Astro.props;
+const { best, lifetime, lifetimeWhy, alternative, cheaper, cheaperEmpty, skipIf, orderSentence } =
+  Astro.props;
 
-const rows: Array<{ label: string; pick?: Pick; empty?: string }> = [
+// The lifetime pick can also be the best pick or the cheaper pick. Saying so
+// twice is how a page starts looking like a marketing brochure, so in those two
+// cases the existing row carries the tag instead of a duplicate being printed.
+const lifetimeIsBest = Boolean(lifetime && best && lifetime.slug === best.slug);
+const lifetimeIsCheaper = Boolean(lifetime && cheaper && lifetime.slug === cheaper.slug);
+
+// A pick the review already knew was unavailable must not be the last word. When
+// the box has no separate "next ranked" row to offer, the cheaper row is the
+// product to buy today and it says so.
+const bestOut = Boolean(best && stockFor(best.priceId) === 'out-of-stock');
+const cheaperInStock = Boolean(cheaper && stockFor(cheaper.priceId) !== 'out-of-stock');
+const outOfStockNote =
+  bestOut && cheaperInStock && (!alternative || alternative.slug === cheaper?.slug)
+    ? 'The best pick was out of stock at this check. This is the ranked alternative you can buy today.'
+    : undefined;
+
+const cheaperNote = [lifetimeIsCheaper ? lifetimeWhy : '', outOfStockNote]
+  .filter(Boolean)
+  .join(' ');
+
+const rows: Array<{
+  label: string;
+  pick?: Pick;
+  empty?: string;
+  note?: string;
+  flag?: string;
+  lifetime?: boolean;
+}> = [
   {
     label: 'Best pick',
     pick: best,
+    flag: lifetimeIsBest ? 'buy it for life' : undefined,
+    note: lifetimeIsBest ? lifetimeWhy : undefined,
     empty:
       'No ranked pick yet. Nothing here has been compared against a second product, so an order would be invented. Anything sourced is listed below as an unranked reference.',
   },
+  ...(lifetime && !lifetimeIsBest && !lifetimeIsCheaper
+    ? [
+        {
+          label: 'Buy it for life',
+          pick: lifetime,
+          note: lifetimeWhy,
+          lifetime: true,
+        },
+      ]
+    : []),
   ...(alternative && alternative.slug !== cheaper?.slug
     ? [
         {
@@ -50,6 +100,8 @@ const rows: Array<{ label: string; pick?: Pick; empty?: string }> = [
   {
     label: 'Cheaper pick',
     pick: cheaper,
+    flag: lifetimeIsCheaper ? 'buy it for life' : undefined,
+    note: cheaperNote || undefined,
     empty:
       cheaperEmpty ??
       'None published. One product is sourced for this job, so a cheaper comparison would be invented rather than found.',
@@ -58,7 +110,7 @@ const rows: Array<{ label: string; pick?: Pick; empty?: string }> = [
 
 // The disclosure has to sit above the first affiliate link, and the first
 // affiliate link on the page may well be this one.
-const hasAffiliate = [best, alternative, cheaper].some(
+const hasAffiliate = [best, lifetime, alternative, cheaper].some(
   (p) => (p?.offerId ? getLink(p.offerId)?.affiliate : false)
 );
 ---
@@ -75,17 +127,19 @@ const hasAffiliate = [best, alternative, cheaper].some(
   }
   <dl>
     {
-      rows.map(({ label, pick, empty }) => (
+      rows.map(({ label, pick, empty, note, flag, lifetime }) => (
         <>
-          <dt>{label}</dt>
-          <dd>
+          <dt class={lifetime ? 'lifetime' : undefined}>{label}</dt>
+          <dd class={lifetime ? 'lifetime' : undefined}>
             {pick ? (
               <>
                 <a class="pick" href={`/products/${pick.slug}/`}>
                   {pick.name}
                 </a>
+                {flag && <span class="tag lifetime">{flag}</span>}
                 {pick.variant && <span class="variant">{pick.variant}</span>}
                 <span class="why">{pick.why}</span>
+                {note && <span class="why">{note}</span>}
                 {(() => {
                   const record = currentPrice(pick.priceId);
                   const latest = record?.latest;

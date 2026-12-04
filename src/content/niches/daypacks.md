@@ -11,6 +11,8 @@ axesWhy:
   - "Weight matters because a daypack is carried on the body, not in a vehicle."
 verdict:
   best: osprey-daylite-plus
+  lifetime: osprey-daylite-plus
+  lifetimeWhy: "600D recycled polyester with a PFAS-free DWR, and an All Mighty Guarantee that repairs or replaces damaged fabric, buckles and zippers rather than only defective stitching — on the cheaper of the two packs."
   skipIf: "You need to carry more than about eight kilos, or you want a pack built from heavier fabric."
 orderSentence: "Ranked on what the fabric can take and what the guarantee actually promises, not on price. Two packs are scored: the cheaper one is the lighter and is covered for damage as well as defects, while the dearer one carries more pockets and a defects-only policy."
 thinComparison: false

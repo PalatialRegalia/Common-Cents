@@ -9,8 +9,10 @@ axesWhy:
   - "Weight decides whether you reach for it daily or only at weekends."
 verdict:
   best: lodge-12-skillet
+  lifetime: lodge-12-skillet
+  lifetimeWhy: "One piece of sand-cast iron with a seasoning rather than a coating. There is no warranty to pay for because there is nothing to delaminate: strip it, reseason it, and the pan outlives the owner."
   skipIf: "You need a lighter pan, or you want the manufacturer to publish what the premium buys."
-orderSentence: "Ranked on verified specifications, not on what the premium is supposed to feel like. One pan publishes its weight and the other does not, which is a large part of why the cheap one wins."
+orderSentence: "Ranked on verified specifications, not on what the premium is supposed to feel like. Neither premium pan publishes its weight, which is a large part of why the cheap one wins."
 thinComparison: false
 flatAxesAcknowledged:
   durability: "Both pans are one piece of sand-cast iron with a baked seasoning and nothing applied over it. Neither maker publishes a hardness, a wall thickness or a thermal-shock figure, so an identical score is the finding rather than an omission."
@@ -36,5 +38,5 @@ you can lift it — is the whole decision.
 
 ## What would change the order
 
-A published pan weight and a stated cooking-surface finish from the premium maker. Either would let the
-expensive pan compete on the axis it is actually sold on.
+A published pan weight and a stated cooking-surface finish from either premium maker. Either would let the
+expensive pans compete on the axis they are actually sold on.

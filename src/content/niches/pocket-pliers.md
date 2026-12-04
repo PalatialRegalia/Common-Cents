@@ -10,6 +10,8 @@ axesWhy:
 verdict:
   best: knipex-cobra-150
   cheaper: knipex-cobra-xs
+  lifetime: knipex-cobra-150
+  lifetimeWhy: "Forged steel and a push-button box joint, and the policy excludes worn teeth — so the tool is bought for the steel, not the promise. It is 97 cents more than the 125 mm and opens fasteners neither smaller size can."
   skipIf: "You need the smallest possible tool, or you expect any warranty to cover worn teeth."
 orderSentence: "Ranked for gripping capacity that still fits a pocket, not for compactness. 97 cents separates the two larger sizes, and the extra 25 mm opens fasteners neither smaller tool can."
 thinComparison: false

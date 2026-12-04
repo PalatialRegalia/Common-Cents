@@ -18,7 +18,7 @@ scores:
     score: 3
     basis: "At $99.95 plus a $29.95 cartridge, it costs more per litre than the gravity filter and produces 24 ounces at a time, which is one person's drink rather than a group's water supply."
 rankStatus: ranked
-rank: 2
+rank: 3
 warrantySummary: "A ten year warranty covering workmanship and materials, with support@grayl.com as the only published contact. No exclusion list, procedure or postage arrangement is stated."
 warrantyLinkId: grayl-guarantee
 warrantyChecked: 2026-12-04

@@ -1,0 +1,131 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { getLink, formatDate, isoDate } from '../lib/site';
+
+// Newest documented change first; entries with no dated announcement go last,
+// because a date is the one thing they cannot offer.
+const entries = (await getCollection('fallen')).sort((a, b) => {
+  const at = a.data.changedOn?.getTime() ?? -Infinity;
+  const bt = b.data.changedOn?.getTime() ?? -Infinity;
+  return bt - at || a.data.name.localeCompare(b.data.name);
+});
+
+// Both halves of every story must point at a document. An entry that cannot
+// resolve its sources is a rumour, and the build refuses to print one.
+const brands = await getCollection('brands');
+const brandIds = new Set(brands.map((b) => b.id));
+for (const e of entries) {
+  const sourceIds = [
+    e.data.formerSourceId,
+    e.data.nowSourceId,
+    ...(e.data.extraSourceIds ?? []),
+  ];
+  for (const id of sourceIds) {
+    if (!getLink(id)) {
+      throw new Error(`fallen/${e.id}: source "${id}" is not in links.json`);
+    }
+  }
+  if (e.data.formerSourceId === e.data.nowSourceId) {
+    throw new Error(`fallen/${e.id}: the then and now sources are the same document`);
+  }
+  if (e.data.brand && !brandIds.has(e.data.brand)) {
+    throw new Error(`fallen/${e.id}: brand "${e.data.brand}" has no page`);
+  }
+}
+
+// A January 1 date means the year is documented and the day is not. Printing
+// "1 Jan 1998" would invent a precision the record does not have.
+const changedLabel = (d: Date) =>
+  d.getUTCMonth() === 0 && d.getUTCDate() === 1 ? String(d.getUTCFullYear()) : formatDate(d);
+
+const rendered = await Promise.all(
+  entries.map(async (e) => ({ entry: e, Content: (await render(e)).Content }))
+);
+---
+
+<Base
+  title="Fallen idols"
+  description="Brands whose written promise got smaller, with the document for each half of the story."
+>
+  <p class="stamp"><a href="/">Home</a> / Fallen idols</p>
+  <h1>Fallen idols</h1>
+
+  <p>
+    Brands that were once the safe answer and are no longer. Three things get a brand here: a written promise that
+    shrank, a material that changed under the same name, or the machinery that made the promise usable going away. Each
+    entry prints the before and the after as separate documents, and when the change is dated the date is printed.
+  </p>
+  <p class="callout">
+    <strong>What does not get an entry:</strong> a bad batch, a slow repair, a price rise, a loud forum. Those are
+    complaints. This page is about the thing a buyer can check before spending — the promise, the material, or the
+    route to a remedy — because that is what makes a lifetime price make sense.
+  </p>
+
+  {
+    rendered.map(({ entry, Content }) => {
+      const then = getLink(entry.data.formerSourceId)!;
+      const now = getLink(entry.data.nowSourceId)!;
+      return (
+        <article class="idol">
+          <h2>{entry.data.name}</h2>
+          <p class="stamp">
+            {entry.data.changedOn ? (
+              <>
+                promise changed{' '}
+                <time datetime={isoDate(entry.data.changedOn)}>
+                  {changedLabel(entry.data.changedOn)}
+                </time>
+              </>
+            ) : (
+              <>
+                no dated announcement · read{' '}
+                <time datetime={isoDate(entry.data.lastReviewed)}>{formatDate(entry.data.lastReviewed)}</time>
+              </>
+            )}
+          </p>
+          <dl>
+            <dt>The promise then</dt>
+            <dd>
+              {entry.data.former} <a href={then.url}>{then.label}</a>
+            </dd>
+            <dt>The promise now</dt>
+            <dd>
+              {entry.data.now} <a href={now.url}>{now.label}</a>
+            </dd>
+            <dt>What it costs you</dt>
+            <dd>{entry.data.impact}</dd>
+            <dt>Still good at</dt>
+            <dd>{entry.data.stillGoodAt}</dd>
+          </dl>
+          {entry.data.extraSourceIds.length > 0 && (
+            <p class="stamp">
+              Also read:{' '}
+              {entry.data.extraSourceIds.map((id, i) => {
+                const link = getLink(id)!;
+                return (
+                  <>
+                    {i > 0 ? ' · ' : ''}
+                    <a href={link.url}>{link.label}</a>
+                  </>
+                );
+              })}
+            </p>
+          )}
+          <Content />
+          {entry.data.brand && (
+            <p class="stamp">
+              <a href={`/brands/${entry.data.brand}/`}>The warranty terms as they stand</a>
+            </p>
+          )}
+        </article>
+      );
+    })
+  }
+
+  <p class="stamp">
+    Read <time datetime={isoDate(new Date().toISOString().slice(0, 10))}>{formatDate(new Date().toISOString().slice(0, 10))}</time>
+    · an entry is removed when a brand restores the promise it cut ·{' '}
+    <a href="/methodology/">methodology</a>
+  </p>
+</Base>

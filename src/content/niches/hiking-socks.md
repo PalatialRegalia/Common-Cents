@@ -11,6 +11,8 @@ axesWhy:
   - "Warranty is the entire commercial argument for this category, so the exclusions need reading."
 verdict:
   best: darntough-1466
+  lifetime: darntough-1466
+  lifetimeWhy: "Wear-through is the failure that retires a sock, and the guarantee replaces it without a receipt. The published claim form, postage rule and exclusion list are what make that usable rather than a slogan."
   skipIf: "You will not post socks back, or you are buying seconds and expecting the guarantee to cover them."
 orderSentence: "Ranked on what happens when the sock wears out, not on how thick it feels. Three pairs are sourced: two carry a published lifetime claim, and only one of those publishes the steps to use it."
 thinComparison: false

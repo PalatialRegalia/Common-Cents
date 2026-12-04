@@ -18,16 +18,38 @@ import {
 
 export async function getStaticPaths() {
   const { niches, products, materials } = await loadSite();
-  return niches.map((niche) => ({
-    params: { id: niche.id },
-    props: {
-      niche,
-      inNiche: productsInNiche(products, niche.id),
-      materials: materials.filter((m) =>
-        m.data.usedIn.some((pid) => products.find((p) => p.id === pid)?.data.niche === niche.id)
-      ),
-    },
-  }));
+  return niches.map((niche) => {
+    const inNiche = productsInNiche(products, niche.id);
+
+    // The lifetime pick is an id in frontmatter, so it can drift from the
+    // products. A stale id would silently print no highlight, which is the kind
+    // of quiet failure this build refuses: fail here, by name.
+    const lifetimeId = niche.data.verdict.lifetime;
+    if (lifetimeId) {
+      const pick = inNiche.find((p) => p.id === lifetimeId);
+      if (!pick) {
+        throw new Error(
+          `${niche.id}: verdict.lifetime "${lifetimeId}" is not a product in this niche`
+        );
+      }
+      if (pick.data.rankStatus !== 'ranked') {
+        throw new Error(
+          `${niche.id}: verdict.lifetime "${lifetimeId}" is unranked — a lifetime pick must be compared`
+        );
+      }
+    }
+
+    return {
+      params: { id: niche.id },
+      props: {
+        niche,
+        inNiche,
+        materials: materials.filter((m) =>
+          m.data.usedIn.some((pid) => products.find((p) => p.id === pid)?.data.niche === niche.id)
+        ),
+      },
+    };
+  });
 }
 
 const { niche, inNiche, materials } = Astro.props;
@@ -58,12 +80,20 @@ const pickOf = (p: (typeof inNiche)[number]) => ({
 const bestPick = best ? pickOf(best) : undefined;
 const cheaperPick = cheaper ? pickOf(cheaper) : undefined;
 
+// The lifetime pick answers a different question from the best pick: not "which
+// one for this job" but "which one is still here in twenty years, and why". It
+// may be the same product, and the box handles that case.
+const lifetime = d.verdict.lifetime
+  ? inNiche.find((p) => p.id === d.verdict.lifetime)
+  : undefined;
+const lifetimePick = lifetime ? pickOf(lifetime) : undefined;
+
 // Why there is no cheaper pick is not always "only one product". With two products
 // at the same price, or with the second dearer, saying "one product is sourced"
 // would be a false statement about the page it sits on.
 const cheaperEmpty =
   inNiche.length > 1
-    ? 'None recorded. The other product in this niche is not cheaper than the pick at the dated prices, so there is no cheaper alternative to name.'
+    ? 'None recorded. No other product in this niche is cheaper than the pick at the dated prices, so there is no cheaper alternative to name.'
     : undefined;
 
 // If the pick cannot be bought, the reader needs somewhere to go from the same
@@ -130,6 +160,8 @@ const Figure = figureFor(niche.id);
 
   <VerdictBox
     best={bestPick}
+    lifetime={lifetimePick}
+    lifetimeWhy={d.verdict.lifetimeWhy}
     alternative={alternative}
     cheaper={cheaperPick}
     cheaperEmpty={cheaperEmpty}
@@ -194,6 +226,7 @@ const Figure = figureFor(niche.id);
         <ComparisonTable
           axes={d.axes}
           products={ranked}
+          lifetimeId={lifetime?.id}
           caption="Scores are 1–5, or a dash where the axis does not apply. The sentence behind every number is below the table."
         />
       </>

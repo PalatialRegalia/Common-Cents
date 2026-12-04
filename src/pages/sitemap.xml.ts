@@ -11,6 +11,7 @@ const INDEX_PAGES = [
   '/products/',
   '/brands/',
   '/materials/',
+  '/fallen-idols/',
   '/methodology/',
   '/disclosure/',
   '/about/',

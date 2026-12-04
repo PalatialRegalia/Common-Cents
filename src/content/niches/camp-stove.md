@@ -11,20 +11,25 @@ axesWhy:
 verdict:
   best: msr-whisperlite
   cheaper: msr-pocketrocket-2
+  lifetime: msr-whisperlite
+  lifetimeWhy: "Stainless and brass in a design MSR has kept in production for over 25 years, with a $56.95 pump and a $6.95 plunger sold by part number: the stove is renewed rather than replaced, and the warranty term barely enters into it."
   skipIf: "You want to light a stove without a procedure, or you will not carry white gas."
-orderSentence: "Ranked for the fifth year of ownership, not the first boil. Both stoves are made by the same company, which is deliberate: the variable here is the fuel system, and one of them is built to be taken apart."
+orderSentence: "Ranked for the fifth year of ownership, not the first boil. All three stoves are made by the same company, which is deliberate: the variable here is the fuel system — liquid fuel with a parts counter, a plain canister with none, and a regulated canister that costs more and still cannot be repaired."
 thinComparison: false
 lastReviewed: 2026-12-04
 ---
 
-## Same maker, opposite answers
+## Same maker, three answers
 
-Both stoves come from MSR, so the comparison is not brand against brand — it is pump against canister. One sells a
-replacement pump for $56.95 and a plunger for $6.95; the other has no parts listing at all and burns a canister that
-cannot be refilled. Neither is wrong. They are answers to different questions.
+All three stoves come from MSR, so the comparison is not brand against brand — it is pump, plain canister and regulated
+canister. Only the liquid-fuel stove sells parts: a replacement pump for $56.95 and a plunger for $6.95. The two canister
+stoves have no parts listing at all and burn a canister that cannot be refilled. The regulated one is the newest and
+dearest of the canister pair, and it buys a steady flame in the cold rather than a longer life. None of the three is
+wrong. They are answers to different questions.
 
 ## The cost nobody totals
 
-The liquid-fuel stove is $90 dearer before you buy a fuel bottle and a litre of white gas, and it asks you to learn a
-procedure. The canister stove is cheap and instant and ends when its parts do. The order follows the job at the top of
-this page — a stove whose fifth year is cheaper than a new stove — and the scores say plainly what each one gives up.
+The liquid-fuel stove is $90 dearer than the plain canister stove before you buy a fuel bottle and a litre of white gas,
+and it asks you to learn a procedure. The regulated canister stove sits $35 above the plain one and still ends with its
+canister. The cheap stove is instant and finished; the other two trade money for a property — serviceability in one case,
+a stable flame in the other — and the scores say which is which.

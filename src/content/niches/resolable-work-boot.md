@@ -10,6 +10,8 @@ axesWhy:
   - "Value is the price of the boot plus the published cost of its second life, which is the only honest way to compare them."
 verdict:
   best: nicks-builderpro
+  lifetime: nicks-builderpro
+  lifetimeWhy: "The maker publishes a $339 rebuild that replaces the outsole, midsole and lowers and can fit a new tongue, with the eligibility rules printed. There is no warranty at all, and the rebuild is worth more than one."
   skipIf: "You want a written warranty to hold a company to, or you want the exact last and sole printed before you buy."
 orderSentence: "Ranked for what the second decade costs, not for heritage. Both boots are leather Pacific-Northwest work boots with lugged soles and rebuild services; one publishes the rebuild price and no warranty, the other publishes a warranty and no rebuild price."
 thinComparison: false

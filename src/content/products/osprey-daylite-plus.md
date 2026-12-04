@@ -36,15 +36,20 @@ unknowns:
   - "No model-specific failure report for the current production generation was verified."
 sourceIds:
   - osprey-daylite-plus
-buyIf: "You are reading this as background rather than as a recommendation: the pack is here because a research trail exists, not because it has been verified and scored."
-skipIf: "You want a ranked pick. Nothing on this page is scored, and no pick is published."
+buyIf: "You want a 20 L pack that weighs 0.61 kg, carries a laptop, and is covered for damaged fabric and buckles rather than only for defective stitching."
+skipIf: "You need a frame and a hip belt for more than about eight kilos, or you want a pack built from heavier fabric."
 lastReviewed: 2026-11-30
 ---
 
-## Why this page has no scores
+## The guarantee is the reason this pack is first
 
-A page that scores a product on unverified fabric and unverified claim steps would teach the reader to trust
-numbers that mean nothing. The Daylite Plus stays an unranked stub until the model's specification, price and
-repair process are confirmed.
+The fabric is 600D recycled polyester with a PFAS-free DWR, the pack weighs 0.61 kg and it holds 20 L — modest,
+verified numbers that describe a competent daypack rather than an overbuilt one. What separates it from the Kelty
+is the written promise: the All Mighty Guarantee repairs or replaces damaged fabric, buckles and zippers, where the
+Kelty policy stops at manufacturing defects.
 
-The price is verified — $85.00 at Osprey's own store — but one verified fact is not a research pass.
+## Where the evidence still stops
+
+Two things on this page were never verified end to end: where a claim is sent for this model, and who pays the
+postage. The guarantee is strong enough to rank; it is not documented well enough to score a five, and the page says
+which is which.

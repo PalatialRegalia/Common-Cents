@@ -12,17 +12,20 @@ axesWhy:
 verdict:
   best: vortex-diamondback-hd-10x42
   cheaper: bushnell-r3-10x42
+  lifetime: vortex-diamondback-hd-10x42
+  lifetimeWhy: "The VIP warranty repairs or replaces the glass for life without registration or receipt, and it covers accidental damage rather than defects alone — on an instrument carried in rain and knocked against a truck, that is the decade case."
   skipIf: "You need the lightest possible glass, or you are buying grey-market and expecting warranty cover."
-orderSentence: "Ranked for optical value backed by a broad repair policy, not for optical excellence. Two are sourced: the dearer one publishes a policy that covers accidental damage, the cheaper one publishes no policy this review could verify."
+orderSentence: "Ranked for optical value backed by a broad repair policy, not for optical excellence. Three 10x42s are scored: the Diamondback is the best glass, the Crossfire carries the same VIP warranty for $100 less and 1.7 oz more, and the Bushnell is the cheapest with no policy this review could verify."
 thinComparison: false
-lastReviewed: 2026-11-30
+lastReviewed: 2026-12-04
 ---
 
-## Why durability is n/a here
+## Why durability is n/a for two of these
 
-The chassis material for this model was not verified from a primary source. Scoring durability without
-knowing what the body is made of would be a guess dressed up as a number, so it stays n/a with the reason
-attached.
+Neither Vortex page publishes chassis or armour material in its specification table — dimensions and weight, but not
+what the body is made of. Scoring durability without knowing that would be a guess dressed up as a number, so it stays
+n/a with the reason attached, on both rows. The Bushnell publishes an IPX7 and shockproof claim, which is a rating
+rather than a material, and it is scored from that.
 
 ## The warranty that does carry weight
 

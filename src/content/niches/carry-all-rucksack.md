@@ -12,6 +12,8 @@ axesWhy:
 verdict:
   best: goruck-gr1
   cheaper: mystery-ranch-2dap
+  lifetime: goruck-gr1
+  lifetimeWhy: "1000D Cordura with box-and-cross stitching at the strap anchors, and SCARS covers the bag being worn out through use with no receipt and no time limit — the fabric and the stitching carry the case, not the paperwork."
   skipIf: "You want a light pack, an organised pack, or the cheapest bag that survives abuse — the cheaper option here wins on price and loses on paperwork."
 orderSentence: "Ranked on what happens when a zipper fails in year four, not on fabric weight. Three packs are sourced: the cheaper one has no published warranty, and the dearest is the same guarantee in a fabric that needs maintaining."
 thinComparison: false

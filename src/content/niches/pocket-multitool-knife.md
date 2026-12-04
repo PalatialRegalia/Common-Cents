@@ -12,6 +12,8 @@ axesWhy:
 verdict:
   best: victorinox-huntsman
   cheaper: leatherman-wingman
+  lifetime: victorinox-huntsman
+  lifetimeWhy: "One piece of steel per tool with springs and pivots but nothing powered, and lifetime protection against defects in normal use. The claim starts with a retailer, which is the weak part; the tool itself is the cheapest thing here per useful function."
   skipIf: "You need pliers more than you need a saw, or you want the smallest possible tool in a pocket."
 orderSentence: "Ranked for breadth in a pocket, not for pliers strength. Both Leatherman tools win the warranty comparison outright and neither places first, because a good warranty does not add a saw."
 thinComparison: false

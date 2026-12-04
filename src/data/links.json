@@ -108,7 +108,23 @@
     { "id": "grayl-guarantee", "label": "10 year guarantee", "url": "https://www.grayl.com/pages/guarantee", "affiliate": false, "retailer": "Grayl (manufacturer)", "verified": true },
     { "id": "grayl-geopress-cartridge", "label": "GeoPress replacement cartridge", "url": "https://www.grayl.com/products/geopress-purifier-cartridge", "affiliate": false, "retailer": "Grayl (manufacturer)", "verified": true },
     { "id": "lifestraw-peak-gravity-8l", "label": "Peak Series Gravity Filter System, 8 L", "url": "https://www.lifestraw.com/products/lifestraw-peak-series-gravity-filter-system-8l", "affiliate": false, "retailer": "LifeStraw (manufacturer)", "verified": true },
-    { "id": "lifestraw-warranty", "label": "3-year warranty", "url": "https://www.lifestraw.com/pages/warranty", "affiliate": false, "retailer": "LifeStraw (manufacturer)", "verified": true }
+    { "id": "lifestraw-warranty", "label": "3-year warranty", "url": "https://www.lifestraw.com/pages/warranty", "affiliate": false, "retailer": "LifeStraw (manufacturer)", "verified": true },
+    { "id": "lodge-blacklock-12", "label": "Blacklock lightweight skillet (12 in)", "url": "https://www.lodgecastiron.com/products/blacklock-skillet", "affiliate": false, "retailer": "Lodge (manufacturer)", "verified": true },
+    { "id": "msr-pocketrocket-deluxe", "label": "PocketRocket Deluxe stove", "url": "https://www.msrgear.com/products/pocketrocket-deluxe-stove", "affiliate": false, "retailer": "MSR (manufacturer)", "verified": true },
+    { "id": "fenix-hl18r-t-v2", "label": "HL18R-T V2.0 headlamp", "url": "https://www.fenixlighting.com/products/fenix-hl18r-t-v2-rechargeable-headlamp", "affiliate": false, "retailer": "Fenix Lighting (US distributor)", "verified": true },
+    { "id": "hanks-everyday-belt", "label": "The Everyday Work Belt", "url": "https://www.hanksbelts.com/products/the-everyday-work-usa-made-solid-full-grain-leather-belt", "affiliate": false, "retailer": "Hanks Belts (manufacturer)", "verified": true },
+    { "id": "nanuk-903", "label": "NANUK 903 empty case", "url": "https://nanuk.com/products/nanuk-903-empty", "affiliate": false, "retailer": "NANUK (manufacturer)", "verified": true },
+    { "id": "nanuk-warranty", "label": "limited lifetime warranty", "url": "https://nanuk.com/pages/warranty", "affiliate": false, "retailer": "NANUK (manufacturer)", "verified": true },
+    { "id": "sawyer-squeeze", "label": "Squeeze water filtration system", "url": "https://sawyer.com/products/sawyer-squeeze-filter/", "affiliate": false, "retailer": "Sawyer (manufacturer)", "verified": true },
+    { "id": "sawyer-lifetime-warranty", "label": "lifetime warranty terms", "url": "https://www.sawyer.com/legal/lifetime-warranty", "affiliate": false, "retailer": "Sawyer (manufacturer)", "verified": true },
+    { "id": "vortex-crossfire-hd-10x42", "label": "Crossfire HD 10x42 page", "url": "https://vortexoptics.com/vortex-crossfire-hd-10x42-binoculars.html", "affiliate": false, "retailer": "Vortex Optics (manufacturer)", "verified": true },
+    { "id": "llbean-guarantee", "label": "L.L.Bean Our Guarantee (current)", "url": "https://www.llbean.com/llb/shop/513705?page=our-guarantee", "affiliate": false, "retailer": "L.L.Bean", "verified": true },
+    { "id": "npr-llbean-policy", "label": "NPR: L.L.Bean scraps lifetime return policy (9 Feb 2018)", "url": "https://www.npr.org/sections/thetwo-way/2018/02/09/584493046/l-l-bean-scraps-legendary-lifetime-return-policy", "affiliate": false, "retailer": "NPR", "verified": true },
+    { "id": "pyrex-faq", "label": "Pyrex FAQ: soda-lime against borosilicate", "url": "https://pyrexhome.com/pages/frequently-asked-questions", "affiliate": false, "retailer": "Pyrex (Corelle Brands)", "verified": true },
+    { "id": "wikipedia-pyrex", "label": "Encyclopedia record: Pyrex composition and the 1998 change", "url": "https://en.wikipedia.org/wiki/Pyrex", "affiliate": false, "retailer": "Wikipedia", "verified": true },
+    { "id": "craftsman-warranty", "label": "Craftsman warranty information", "url": "https://www.craftsman.com/en-us/support/customer-support-manuals-and-warranty-help-craftsman/warranty-information-and-product", "affiliate": false, "retailer": "Craftsman (manufacturer)", "verified": true },
+    { "id": "wikipedia-craftsman", "label": "Encyclopedia record: Craftsman, Sears and the offshore move", "url": "https://en.wikipedia.org/wiki/Craftsman_(tools)", "affiliate": false, "retailer": "Wikipedia", "verified": true },
+    { "id": "sbd-craftsman-release", "label": "Stanley Black & Decker completes the Craftsman purchase (9 Mar 2017)", "url": "https://s29.q4cdn.com/245094436/files/doc_news/2017/03/09/stanley-black-decker-completes-purchase-craftsman-brand-sears.pdf", "affiliate": false, "retailer": "Stanley Black & Decker", "verified": true }
   ]
 }
 

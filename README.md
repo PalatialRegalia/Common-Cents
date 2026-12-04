@@ -67,6 +67,7 @@ over `http://`, which is what `dev` and `preview` do.
 | `src/content/products/*.md` | One page per model or named variant. Scores + basis sentences. |
 | `src/content/brands/*.md` | Warranty scope, claim steps, exclusions, conflicts. |
 | `src/content/materials/*.md` | Short material explainers. |
+| `src/content/fallen/*.md` | Fallen idols: a brand, the promise it made, the promise it makes. |
 | `src/data/links.json` | **Every** outbound URL. The only file allowed to contain an affiliate tag. |
 | `src/data/prices.json` | Append-only price log, per product, with check dates. |
 | `src/data/updates.json` | Dated notes shown on `/updates/`. |
@@ -79,7 +80,7 @@ over `http://`, which is what `dev` and `preview` do.
 
 `src/data/niche-queue.md` holds the plan of record: which niches come next, in what order, and why.
 Reorder it freely — nothing reads it at build time. The rule that keeps the site from filling up with
-single-product pages: each cycle adds one new niche **and** lifts one thin niche to a second product.
+single-product pages: each cycle adds one new niche **and** lifts one thin niche to a third product.
 
 1. Create `src/content/niches/<slug>.md`. Pick three to five axes from the twelve allowed, and write one
    sentence per axis explaining why it matters for that job.
@@ -89,8 +90,10 @@ single-product pages: each cycle adds one new niche **and** lifts one thin niche
    dimensions and no fills: the stylesheet turns every shape into a hairline, drops it behind the
    text, and hides it below 960px and in print.
 3. Set `verdict.best` to a product id, or omit it. A pick is only rendered if that product is ranked.
-4. Say in one sentence what the order is for ("Ranked for hard field use, not for lowest price").
-5. Leave `thinComparison: true` until a second product is ranked.
+4. Name the decade purchase with `verdict.lifetime` and `verdict.lifetimeWhy`. It may be the best pick,
+   the cheaper pick or a third product; the box tags the existing row rather than printing a duplicate.
+5. Say in one sentence what the order is for ("Ranked for hard field use, not for lowest price").
+6. Leave `thinComparison: true` until three products are ranked.
 
 ## Adding a product
 
@@ -124,12 +127,57 @@ checked, are printed under the table, because the whole sum rests on them.
 The section is skipped where the table would be false: no cheaper pick, an unpriced pick, or a
 cheaper pick that costs more than the best one on its latest observation.
 
+## The lifetime pick
+
+Every niche names a decade purchase in frontmatter, and the page shows it in three places: a row in the
+verdict box, a tag in the comparison table, and the same tag in the detail block that replaces the table
+on narrow screens. The tag cannot disagree with the row because both read the same id.
+
+```yaml
+verdict:
+  best: hanks-everyday-belt
+  lifetime: hanks-everyday-belt
+  lifetimeWhy: "A solid 13 oz full-grain hide, a buckle held by two screws…"
+```
+
+The pick is about materials, construction or a parts counter, **not** about the longest warranty. A
+two-year warranty over a machine that sells every wear item by part number is a better decade case than
+a lifetime term over a sealed unit, and the field says which one it is. If the lifetime pick is also the
+best pick or the cheaper pick, that row carries the tag and no duplicate is printed.
+
+The build fails if `lifetime` names a product that is not in the niche, or names an unranked one, and if
+`lifetime` and `lifetimeWhy` are not supplied together.
+
+## Fallen idols
+
+A brand goes on `/fallen-idols/` only when the old written promise and the new one can each be pointed at, in two
+different documents. The schema makes that structural rather than aspirational:
+
+```yaml
+name: L.L.Bean
+former: "A satisfaction guarantee with no end date…"
+formerSourceId: npr-llbean-policy
+now: "One year from purchase, with proof of purchase…"
+nowSourceId: llbean-guarantee
+changedOn: 2018-02-09   # omit when nobody announced it
+impact: "…"
+stillGoodAt: "…"
+```
+
+`stillGoodAt` is not decoration. A page that only lists grievances is a forum; the point of this one is to say what
+survived, so a reader can still buy from the brand with their eyes open. A bad batch, a slow repair or a price rise is
+not an entry — only the written promise moving is. The build fails if either source id is missing from `links.json`,
+if both halves cite the same document, or if a brand id has no page.
+
 ## What fails the build
 
 - a product whose score keys differ from its niche's axes
 - a score without a basis sentence
 - a rank number on an unranked product, or a ranked product without a rank
 - a link id, brand id, niche id or price id that does not exist
+- a `verdict.lifetime` id that is not a ranked product in that niche
+- a lifetime pick without a reason, or a reason without a pick
+- a fallen-idol entry with a source that is not in `links.json`, two halves citing one document, or an unknown brand
 - a niche with no wireframe, or a drawing keyed to a niche id that does not exist
 - a raw URL or an affiliate tag inside a Markdown content file
 - a price older than 90 days (`--strict`)
@@ -143,6 +191,14 @@ or hide prices, and the script lists them every run so they are not forgotten.
 
 The site shows the newest observation, the date it was checked and the exact variant it belongs to.
 If the last check is more than 45 days old, the page says so instead of implying the price is live.
+
+Stock is part of the observation, not a separate guess. When the newest observation says a product was
+unavailable, the verdict box prints `out of stock at check` beside its price and names the next ranked
+product that was available, so a reader is never sent to buy something the review already knew was gone.
+
+A product the store marks **discontinued** stops the run with a `DISCONTINUED` line. That is not a price
+event: the fix is editorial — take the row out of the comparison table, re-rank the niche, and record it
+in `updates.json`. The checker fails the run so the row cannot sit there quietly.
 
 Recommended cadence: `npm run prices:update` weekly; it takes seconds and keeps history honest.
 

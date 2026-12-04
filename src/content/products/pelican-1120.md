@@ -21,7 +21,7 @@ scores:
     score: 5
     basis: "At $49.95 it is $18 less than the 1200 for the same protection, which is the best price per unit of protection in this niche."
 rankStatus: ranked
-rank: 2
+rank: 3
 warrantySummary: "The warranty text for this case was not verified, so no coverage is claimed and no warranty score is given. Pelican publishes a claim portal with separate US and non-US routes, and the operative terms were not recovered."
 warrantyLinkId: pelican-warranty
 warrantyChecked: 2026-12-03

@@ -12,6 +12,8 @@ axesWhy:
 verdict:
   best: zippo-armor-brass
   cheaper: exotac-titanlight
+  lifetime: zippo-armor-brass
+  lifetimeWhy: "Five components and a hinge, all mechanical, behind a factory repair guarantee that does not depend on age or condition. The finish is not covered and the fuel evaporates if it sits; the lighter itself is rebuilt rather than binned."
   skipIf: "You need the fuel to survive months of not being used, or you want ignition without two working hands."
 orderSentence: "Ranked for repairable simplicity and low cost, not for sealing. Three products are sourced: two are ranked, and the third scores identically to the winner on every axis, so it is listed as a reference rather than forced into an order."
 thinComparison: false

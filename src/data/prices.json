@@ -30,7 +30,7 @@
         "regex": "\\$\\s?([0-9,]+\\.\\d{2})",
         "linkId": "victorinox-huntsman"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-11-30",
@@ -68,7 +68,7 @@
         "url": "https://www.kctool.com/products/knipex-cobra-xs-pliers",
         "linkId": "knipex-cobra-xs-dealer"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-11-30",
@@ -106,7 +106,7 @@
         "url": "https://www.stanley1913.com/products/classic-legendary-bottle-1-0-qt",
         "linkId": "stanley-classic-1qt"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-11-30",
@@ -133,7 +133,7 @@
         "variantMatch": "Cushion / Black / M",
         "linkId": "darntough-1466"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-11-30",
@@ -153,7 +153,7 @@
         "variantMatch": "21L / Black",
         "linkId": "goruck-gr1"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-11-30",
@@ -173,7 +173,7 @@
         "variantMatch": "Black",
         "linkId": "redoxx-air-boss"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-11-30",
@@ -193,7 +193,7 @@
         "variantMatch": "M61 / Standard / Standard",
         "linkId": "malkoff-mdx2"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-11-30",
@@ -213,7 +213,7 @@
         "regex": "\"price\"\\s*:\\s*\"?([0-9]+(?:\\.\\d{2})?)",
         "linkId": "vortex-diamondback-hd-10x42"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-11-30",
@@ -232,7 +232,7 @@
         "url": "https://zippo.com/products/armor-brushed-brass",
         "linkId": "zippo-armor-brushed-brass"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-11-30",
@@ -258,7 +258,7 @@
         "variantMatch": "Black",
         "linkId": "exotac-titanlight"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-11-30",
@@ -315,7 +315,7 @@
         "url": "https://www.kleankanteen.com/products/water-bottle-wide-mouth-27-oz",
         "linkId": "kleankanteen-27oz"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-01",
@@ -340,7 +340,7 @@
         "url": "https://www.zojirushi.com/products/sjtg10",
         "linkId": "zojirushi-sjtg10"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-01",
@@ -348,6 +348,12 @@
           "available": true,
           "method": "manufacturer store",
           "note": "Stated heat retention 174F at 6 hours and 129F at 24 hours; cold 46F at 6 hours. Weight 1 lb 1 oz. Five-year warranty on vacuum heat retention."
+        },
+        {
+          "on": "2026-12-04",
+          "amount": 64.99,
+          "method": "shopify-json (checked 2026-12-04)",
+          "available": false
         }
       ]
     },
@@ -360,7 +366,7 @@
         "variantMatch": "Black / S",
         "linkId": "point6-essential-crew"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-01",
@@ -379,7 +385,7 @@
         "url": "https://www.gerbergear.com/products/strongarm-black-plain-edge-30-001038n",
         "linkId": "gerber-strongarm"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-01",
@@ -404,7 +410,7 @@
         "url": "https://www.leatherman.com/products/wingman",
         "linkId": "leatherman-wingman"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-01",
@@ -423,7 +429,7 @@
         "url": "https://www.kctool.com/products/knipex-5-cobra-pliers-plastic-grip",
         "linkId": "knipex-cobra-125-dealer"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-01",
@@ -443,7 +449,7 @@
         "regex": "\\$\\s?([0-9,]+\\.\\d{2})",
         "linkId": "victorinox-fibrox-chef"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -463,7 +469,7 @@
         "variantMatch": "Black",
         "linkId": "wusthof-classic-chef"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -488,7 +494,7 @@
         "url": "https://www.lodgecastiron.com/products/12-inch-cast-iron-skillet-with-handle-holder",
         "linkId": "lodge-12-skillet"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -508,7 +514,7 @@
         "variantMatch": "Seasoned",
         "linkId": "stargazer-12-skillet"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -527,7 +533,7 @@
         "url": "https://www.fenixlighting.com/products/fenix-pd36r-rechargeable-flashlight",
         "linkId": "fenix-pd36r"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -565,7 +571,7 @@
         "url": "https://www.fenixlighting.com/products/fenix-e12-v3-aa-powered-edc-flashlight",
         "linkId": "fenix-e12-v3"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -584,7 +590,7 @@
         "url": "https://www.gerbergear.com/products/lmf-ii-infantry-black-22-01629n",
         "linkId": "gerber-lmf-ii"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -603,7 +609,7 @@
         "url": "https://www.leatherman.com/products/skeletool",
         "linkId": "leatherman-skeletool"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -622,7 +628,7 @@
         "url": "https://www.kleankanteen.com/products/water-bottle-wide-mouth-40-oz",
         "linkId": "kleankanteen-40oz"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -641,7 +647,7 @@
         "url": "https://darntough.com/products/mens-merino-wool-hiker-boot-full-cushion-midweight-hiking-socks",
         "linkId": "darntough-hiker-boot-full-cushion"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -660,7 +666,7 @@
         "url": "https://www.kctool.com/products/knipex-6-cobra-pliers-plastic-grip",
         "linkId": "knipex-cobra-150-dealer"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -679,7 +685,7 @@
         "url": "https://www.wusthof.com/products/classic-8-inch-half-bolster-chefs-knife",
         "linkId": "wusthof-classic-half-bolster"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -698,7 +704,7 @@
         "url": "https://www.goruck.com/products/gr2-waxed-canvas",
         "linkId": "goruck-gr2-waxed"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -717,7 +723,7 @@
         "url": "https://zippo.com/products/classic-brushed-chrome",
         "linkId": "zippo-classic-chrome"
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-02",
@@ -754,7 +760,7 @@
         "url": "https://www.bushnell.com/products/r3-binoculars-10x42",
         "linkId": "bushnell-r3-10x42"
       },
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-04",
       "observations": [
         {
           "on": "2026-12-03",
@@ -1085,6 +1091,144 @@
           "available": true,
           "method": "shopify-json product feed (checked 2026-12-04)",
           "note": "Two colourways at $95.95; Mountain Blue was sold out and Dark Mountain Gray was in stock at check, so this is the price of the one you could actually buy."
+        }
+      ]
+    },
+    "lodge-blacklock-12": {
+      "currency": "USD",
+      "variant": "Blacklock 12 inch skillet, triple seasoned",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.lodgecastiron.com/products/blacklock-skillet",
+        "variantMatch": "12\"",
+        "linkId": "lodge-blacklock-12"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 80,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "One product page carries four sizes: 7 in $40.00, 10.25 in $60.00, 12 in $80.00, 14.5 in $100.00. This is the 12 in variant only."
+        }
+      ]
+    },
+    "msr-pocketrocket-deluxe": {
+      "currency": "USD",
+      "variant": "PocketRocket Deluxe canister stove, single configuration",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.msrgear.com/products/pocketrocket-deluxe-stove",
+        "linkId": "msr-pocketrocket-deluxe"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 84.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Single variant. The PocketRocket Deluxe Stove Kit at $159.95 is a different product and is not this price."
+        }
+      ]
+    },
+    "fenix-hl18r-t-v2": {
+      "currency": "USD",
+      "variant": "HL18R-T V2.0, Black, 1900 mAh pack included",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.fenixlighting.com/products/fenix-hl18r-t-v2-rechargeable-headlamp",
+        "variantMatch": "Black",
+        "linkId": "fenix-hl18r-t-v2"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 54.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Black and Iceberg White are both $54.95; Black was in stock at check."
+        }
+      ]
+    },
+    "hanks-everyday-belt": {
+      "currency": "USD",
+      "variant": "The Everyday Work Belt, 34 in / Brown, 13 oz full-grain steer hide",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.hanksbelts.com/products/the-everyday-work-usa-made-solid-full-grain-leather-belt",
+        "variantMatch": "34 / Brown",
+        "linkId": "hanks-everyday-belt"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 89,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Every size and colour combination read at $89.00; 34 / Brown was in stock at check."
+        }
+      ]
+    },
+    "nanuk-903": {
+      "currency": "USD",
+      "variant": "NANUK 903, empty, Black",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://nanuk.com/products/nanuk-903-empty",
+        "variantMatch": "Black / Empty",
+        "linkId": "nanuk-903"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 39.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Five colours at $39.95 for the empty case. The first aid, bleed control and broadhead versions are different products at higher prices."
+        }
+      ]
+    },
+    "sawyer-squeeze": {
+      "currency": "USD",
+      "variant": "SP129CL Squeeze Water Filtration System, 0.1 micron hollow fibre",
+      "target": {
+        "adapter": "manual",
+        "url": "https://sawyer.com/products/sawyer-squeeze-filter/",
+        "linkId": "sawyer-squeeze"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 45.99,
+          "available": true,
+          "method": "manufacturer product page, retail specs block (checked 2026-12-04)",
+          "note": "Sawyer's storefront does not expose a products.json feed, so this was read from the product page by hand. The replacement filter is listed separately at $84.95."
+        }
+      ]
+    },
+    "vortex-crossfire-hd-10x42": {
+      "currency": "USD",
+      "variant": "Crossfire HD 10x42, roof prism",
+      "target": {
+        "adapter": "html-regex",
+        "url": "https://vortexoptics.com/vortex-crossfire-hd-10x42-binoculars.html",
+        "regex": "\\$\\s?([0-9,]+\\.\\d{2})",
+        "linkId": "vortex-crossfire-hd-10x42"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 229.99,
+          "available": true,
+          "method": "manufacturer product page, price element (checked 2026-12-04)",
+          "note": "MSRP at Vortex's own site. The page also lists a Mossy Oak Bottomland version at $259.99 and an 8x42 at $209.99; those are different configurations."
         }
       ]
     }

@@ -12,6 +12,8 @@ axesWhy:
 verdict:
   best: zojirushi-sjtg10
   cheaper: stanley-classic-1qt
+  lifetime: stanley-classic-1qt
+  lifetimeWhy: "A 1.0 mm 18/8 double-wall body under a lifetime term on the vessel and its thermal performance. The seals are excluded and are the parts that wear, but a steel bottle that takes knocks is the cheaper decade purchase than a bottle with published numbers."
   skipIf: "You want the cheapest bottle that keeps tea warm, or you want a warranty that names the lid."
 orderSentence: "Ranked on published heat retention and on what the warranty actually covers, not on price. Two bottles are sourced; the expensive one is the only one that publishes numbers."
 thinComparison: false
