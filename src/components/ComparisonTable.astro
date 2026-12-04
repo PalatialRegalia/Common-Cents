@@ -54,7 +54,7 @@ const priceFor = (id: string) => {
           <tr>
             <td class="rank">{String(p.data.rank ?? 0).padStart(2, '0')}</td>
             <th scope="row" class="prod">
-              <a href={`/products/${p.id}/`}>{p.data.model}</a>
+              <a href={`${import.meta.env.BASE_URL}products/${p.id}/`}>{p.data.model}</a>
               {p.id === lifetimeId && <span class="tag lifetime">buy it for life</span>}
               {p.data.variant && <span class="v">{p.data.variant}</span>}
             </th>
@@ -103,7 +103,7 @@ const priceFor = (id: string) => {
       return (
         <section>
           <h3>
-            <a href={`/products/${p.id}/`}>{p.data.model}</a>
+            <a href={`${import.meta.env.BASE_URL}products/${p.id}/`}>{p.data.model}</a>
             {p.id === lifetimeId && <span class="tag lifetime">buy it for life</span>}
             <span class="stamp">
               {p.data.rankStatus === 'ranked' ? `ranked #${p.data.rank}` : 'unranked'}

@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 ---
 
 <Base title="Affiliate disclosure" description="Plain-language affiliate disclosure.">
-  <p class="stamp"><a href="/">Home</a> / Affiliate disclosure</p>
+  <p class="stamp"><a href={`${import.meta.env.BASE_URL}`}>Home</a> / Affiliate disclosure</p>
   <h1>Affiliate disclosure</h1>
 
   <p class="prose">
@@ -43,6 +43,6 @@ import Base from '../layouts/Base.astro';
   </p>
 
   <p class="stamp">
-    <a href="/methodology/">Methodology</a> · <a href="/updates/">Updates</a>
+    <a href={`${import.meta.env.BASE_URL}methodology/`}>Methodology</a> · <a href={`${import.meta.env.BASE_URL}updates/`}>Updates</a>
   </p>
 </Base>

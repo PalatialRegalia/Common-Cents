@@ -28,13 +28,16 @@ const canonical = base ? new URL(Astro.url.pathname, base).href : undefined;
 // weeks ago and has been quietly going out of date since.
 const builtOn = formatDate(new Date().toISOString().slice(0, 10));
 
+// Nav targets carry the build's base, so the same markup works at "/" and at a
+// subdirectory (a GitHub Pages project site is served from /<repo>/).
+const navBase = import.meta.env.BASE_URL.replace(/\/$/, '');
 const nav = [
-  ['/niches/', 'Niches'],
-  ['/products/', 'Products'],
-  ['/brands/', 'Brands'],
-  ['/materials/', 'Materials'],
-  ['/fallen-idols/', 'Fallen idols'],
-  ['/methodology/', 'Methodology'],
+  [`${navBase}/niches/`, 'Niches'],
+  [`${navBase}/products/`, 'Products'],
+  [`${navBase}/brands/`, 'Brands'],
+  [`${navBase}/materials/`, 'Materials'],
+  [`${navBase}/fallen-idols/`, 'Fallen idols'],
+  [`${navBase}/methodology/`, 'Methodology'],
 ];
 
 // A section is current when the path is inside it; "/niches/" also covers
@@ -57,14 +60,14 @@ const isCurrent = (href: string) => Astro.url.pathname.startsWith(href);
     {canonical && <meta property="og:url" content={canonical} />}
     <meta name="twitter:card" content="summary" />
     <meta name="color-scheme" content="light" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
 
     <header class="masthead">
       <div class="wrap">
-        <a class="brand" href="/">Common Cents <span>durable goods research</span></a>
+        <a class="brand" href={`${import.meta.env.BASE_URL}`}>Common Cents <span>durable goods research</span></a>
         <nav class="nav" aria-label="Sections">
           {
             nav.map(([href, label]) => (
@@ -88,11 +91,11 @@ const isCurrent = (href: string) => Astro.url.pathname.startsWith(href);
           popups, no newsletter wall.
         </span>
         <span>
-          <a href="/about/">About</a> ·
-          <a href="/methodology/">Methodology</a> ·
-          <a href="/disclosure/">Disclosure</a> ·
-          <a href="/privacy/">Privacy</a> ·
-          <a href="/updates/">Updates</a> · built {builtOn}
+          <a href={`${import.meta.env.BASE_URL}about/`}>About</a> ·
+          <a href={`${import.meta.env.BASE_URL}methodology/`}>Methodology</a> ·
+          <a href={`${import.meta.env.BASE_URL}disclosure/`}>Disclosure</a> ·
+          <a href={`${import.meta.env.BASE_URL}privacy/`}>Privacy</a> ·
+          <a href={`${import.meta.env.BASE_URL}updates/`}>Updates</a> · built {builtOn}
         </span>
       </div>
     </footer>

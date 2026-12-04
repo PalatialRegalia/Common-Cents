@@ -50,7 +50,7 @@ const lastChecked = Object.values(prices)
     {
       rows.map(({ niche, count, ranked, best }) => (
         <li>
-          <a href={`/niches/${niche.id}/`}>
+          <a href={`${import.meta.env.BASE_URL}niches/${niche.id}/`}>
             <span class="name">{niche.data.title}</span>
             <span class="job">{niche.data.job}</span>
             <span class:list={['state', { picked: ranked > 0 && count > 1 }]}>
@@ -81,7 +81,7 @@ const lastChecked = Object.values(prices)
       ))
     }
   </ul>
-  <p><a href="/updates/">All updates</a></p>
+  <p><a href={`${import.meta.env.BASE_URL}updates/`}>All updates</a></p>
 
   <h2>What this site is not</h2>
   <p class="prose">
@@ -93,6 +93,6 @@ const lastChecked = Object.values(prices)
   <p class="prose">
     Prices live in a dated log rather than in the prose, and they are re-checked. Affiliate
     commission, where it exists at all, never touches a ranking —
-    <a href="/methodology/">the method is published</a>.
+    <a href={`${import.meta.env.BASE_URL}methodology/`}>the method is published</a>.
   </p>
 </Base>

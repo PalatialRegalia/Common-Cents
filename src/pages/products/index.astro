@@ -16,7 +16,7 @@ for (const p of products) {
 ---
 
 <Base title="Products" description="Every product page on this site, with its niche and rank status.">
-  <p class="stamp"><a href="/">Home</a> / Products</p>
+  <p class="stamp"><a href={`${import.meta.env.BASE_URL}`}>Home</a> / Products</p>
   <h1>Products</h1>
   <p class="prose">
     One page per model or clearly named variant. Products are ranked only inside a niche; there
@@ -38,14 +38,14 @@ for (const p of products) {
         {
           rows.map((p) => (
             <tr>
-              <th scope="row"><a href={`/products/${p.id}/`}>{p.data.model}</a></th>
+              <th scope="row"><a href={`${import.meta.env.BASE_URL}products/${p.id}/`}>{p.data.model}</a></th>
               <td data-label="Brand">
-                <a href={`/brands/${p.data.brand}/`}>
+                <a href={`${import.meta.env.BASE_URL}brands/${p.data.brand}/`}>
                   {brands.find((b) => b.id === p.data.brand)?.data.name}
                 </a>
               </td>
               <td data-label="Niche">
-                <a href={`/niches/${p.data.niche}/`}>
+                <a href={`${import.meta.env.BASE_URL}niches/${p.data.niche}/`}>
                   {niches.find((n) => n.id === p.data.niche)?.data.title}
                 </a>
               </td>

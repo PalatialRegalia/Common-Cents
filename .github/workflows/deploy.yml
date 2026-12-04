@@ -1,0 +1,57 @@
+name: Deploy to GitHub Pages
+
+# The site is static output: build it, upload dist, let Pages serve it. No
+# adapter, no server, nothing to keep alive.
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # SITE_URL is what turns canonical tags, og:url and the robots sitemap
+      # pointer back on. BASE_PATH is the /<repo>/ prefix a project site needs.
+      - name: Build
+        env:
+          SITE_URL: https://palatialregalia.github.io
+          BASE_PATH: /Common-Cents
+        run: npm run build
+
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

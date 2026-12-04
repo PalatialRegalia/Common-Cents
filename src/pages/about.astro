@@ -6,7 +6,7 @@ import Base from '../layouts/Base.astro';
   title="About"
   description="What this site is, how the research is done, how it is funded, and what is still missing from it."
 >
-  <p class="stamp"><a href="/">Home</a> / About</p>
+  <p class="stamp"><a href={`${import.meta.env.BASE_URL}`}>Home</a> / About</p>
   <h1>About</h1>
 
   <p class="prose">
@@ -26,7 +26,7 @@ import Base from '../layouts/Base.astro';
     Each buying job gets three to five axes, chosen because the products in that category can actually differ
     on them. Every score is printed with the sentence that justifies it. Prices live in a dated observation
     log, so a number without a date does not appear anywhere on the site.
-    <a href="/methodology/">The method is published in full</a>.
+    <a href={`${import.meta.env.BASE_URL}methodology/`}>The method is published in full</a>.
   </p>
 
   <h2>Who does it</h2>
@@ -41,7 +41,7 @@ import Base from '../layouts/Base.astro';
     Some outbound links are affiliate links: if you buy through one, the retailer pays a commission at no
     extra cost to you. Commission never changes a score or an order — the ranking is set before any link is
     attached. There are no ads, no sponsored placements and no paid inclusions.
-    <a href="/disclosure/">The disclosure is one page long</a>.
+    <a href={`${import.meta.env.BASE_URL}disclosure/`}>The disclosure is one page long</a>.
   </p>
 
   <h2>What is still missing</h2>
@@ -53,7 +53,7 @@ import Base from '../layouts/Base.astro';
   </ul>
 
   <p class="stamp">
-    Corrections and re-checks are dated on <a href="/updates/">the updates log</a>. ·
-    <a href="/privacy/">Privacy</a>
+    Corrections and re-checks are dated on <a href={`${import.meta.env.BASE_URL}updates/`}>the updates log</a>. ·
+    <a href={`${import.meta.env.BASE_URL}privacy/`}>Privacy</a>
   </p>
 </Base>

@@ -48,7 +48,7 @@ const rendered = await Promise.all(
   title="Fallen idols"
   description="Brands whose written promise got smaller, with the document for each half of the story."
 >
-  <p class="stamp"><a href="/">Home</a> / Fallen idols</p>
+  <p class="stamp"><a href={`${import.meta.env.BASE_URL}`}>Home</a> / Fallen idols</p>
   <h1>Fallen idols</h1>
 
   <p>
@@ -115,7 +115,7 @@ const rendered = await Promise.all(
           <Content />
           {entry.data.brand && (
             <p class="stamp">
-              <a href={`/brands/${entry.data.brand}/`}>The warranty terms as they stand</a>
+              <a href={`${import.meta.env.BASE_URL}brands/${entry.data.brand}/`}>The warranty terms as they stand</a>
             </p>
           )}
         </article>
@@ -126,6 +126,6 @@ const rendered = await Promise.all(
   <p class="stamp">
     Read <time datetime={isoDate(new Date().toISOString().slice(0, 10))}>{formatDate(new Date().toISOString().slice(0, 10))}</time>
     · an entry is removed when a brand restores the promise it cut ·{' '}
-    <a href="/methodology/">methodology</a>
+    <a href={`${import.meta.env.BASE_URL}methodology/`}>methodology</a>
   </p>
 </Base>

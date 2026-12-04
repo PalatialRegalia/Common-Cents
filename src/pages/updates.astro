@@ -18,14 +18,17 @@ const updates = [...(updatesData.updates as Update[])].sort((a, b) =>
 );
 
 function hrefFor(u: Update): string | undefined {
+  // Same base rule as the rest of the site: these links are built in code, so
+  // the codemod over the markup cannot reach them.
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   if (u.targetType === 'product' && products.some((p) => p.id === u.targetId)) {
-    return `/products/${u.targetId}/`;
+    return `${base}/products/${u.targetId}/`;
   }
   if (u.targetType === 'niche' && niches.some((n) => n.id === u.targetId)) {
-    return `/niches/${u.targetId}/`;
+    return `${base}/niches/${u.targetId}/`;
   }
   if (u.targetType === 'brand' && brands.some((b) => b.id === u.targetId)) {
-    return `/brands/${u.targetId}/`;
+    return `${base}/brands/${u.targetId}/`;
   }
   return undefined;
 }
@@ -54,7 +57,7 @@ const KIND_LABEL: Record<string, string> = {
 ---
 
 <Base title="Updates" description="Short dated notes: what changed, on which product, and why.">
-  <p class="stamp"><a href="/">Home</a> / Updates</p>
+  <p class="stamp"><a href={`${import.meta.env.BASE_URL}`}>Home</a> / Updates</p>
   <h1>Updates</h1>
   <p class="prose">
     One line per change to a price, a score or a warranty fact. A change is only recorded when

@@ -11,7 +11,7 @@ const reviewed = '2026-12-03';
   title="Privacy"
   description="This site runs no scripts, sets no cookies and collects nothing. What the affiliate links do is on this page."
 >
-  <p class="stamp"><a href="/">Home</a> / Privacy</p>
+  <p class="stamp"><a href={`${import.meta.env.BASE_URL}`}>Home</a> / Privacy</p>
   <h1>Privacy</h1>
 
   <p class="prose">
@@ -37,7 +37,7 @@ const reviewed = '2026-12-03';
     Some outbound links carry an affiliate tag. Clicking one takes you to a retailer, and that retailer may
     set its own cookies and applies its own privacy policy. This site receives a commission if you buy, and
     receives nothing about you: no name, no address, no basket. Which links are affiliate links is recorded in
-    one file and <a href="/disclosure/">disclosed on the pages that carry them</a>.
+    one file and <a href={`${import.meta.env.BASE_URL}disclosure/`}>disclosed on the pages that carry them</a>.
   </p>
 
   <h2>Other outbound links</h2>
@@ -49,6 +49,6 @@ const reviewed = '2026-12-03';
 
   <p class="stamp">
     Last reviewed <b><time datetime={reviewed}>{formatDate(reviewed)}</time></b> ·
-    <a href="/about/">who runs this site</a>
+    <a href={`${import.meta.env.BASE_URL}about/`}>who runs this site</a>
   </p>
 </Base>

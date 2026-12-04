@@ -21,7 +21,7 @@ const m = material.data;
 ---
 
 <Base title={m.title} description={`${m.title}: what it is good at, and how it usually fails.`}>
-  <p class="stamp"><a href="/materials/">Materials</a> / {m.title}</p>
+  <p class="stamp"><a href={`${import.meta.env.BASE_URL}materials/`}>Materials</a> / {m.title}</p>
   <h1>{m.title}</h1>
   {m.alsoKnownAs && <p class="muted">{m.alsoKnownAs}</p>}
 
@@ -46,7 +46,7 @@ const m = material.data;
         <ul>
           {usedBy.map((p) => (
             <li>
-              <a href={`/products/${p.id}/`}>{p.data.model}</a>
+              <a href={`${import.meta.env.BASE_URL}products/${p.id}/`}>{p.data.model}</a>
             </li>
           ))}
         </ul>

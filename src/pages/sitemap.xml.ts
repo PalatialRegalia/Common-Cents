@@ -22,13 +22,19 @@ const INDEX_PAGES = [
 export const GET: APIRoute = async ({ site }) => {
   const { niches, products, brands, materials } = await loadSite();
   const base = site ?? new URL('https://commoncents.example');
+  // GitHub Pages serves a project site from a subdirectory, so every loc needs
+  // the same base the pages were built with. At the root this is ''.
+  const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
 
   const entries: Array<{ loc: string; lastmod?: string }> = INDEX_PAGES.map((path) => ({
-    loc: new URL(path, base).href,
+    loc: new URL(`${basePath}${path}`, base).href,
   }));
 
   const add = (path: string, lastmod?: Date | string) =>
-    entries.push({ loc: new URL(path, base).href, lastmod: lastmod ? isoDate(lastmod) : undefined });
+    entries.push({
+      loc: new URL(`${basePath}${path}`, base).href,
+      lastmod: lastmod ? isoDate(lastmod) : undefined,
+    });
 
   for (const n of niches) add(`/niches/${n.id}/`, n.data.lastReviewed);
   for (const p of products) add(`/products/${p.id}/`, p.data.lastReviewed);

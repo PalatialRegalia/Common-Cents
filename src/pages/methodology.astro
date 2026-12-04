@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 ---
 
 <Base title="Methodology" description="How scores work, what they are not, and why commission does not affect rank.">
-  <p class="stamp"><a href="/">Home</a> / Methodology</p>
+  <p class="stamp"><a href={`${import.meta.env.BASE_URL}`}>Home</a> / Methodology</p>
   <h1>Methodology</h1>
 
   <h2>What a score is</h2>
@@ -118,7 +118,7 @@ import Base from '../layouts/Base.astro';
   </p>
 
   <p class="stamp">
-    See also: <a href="/disclosure/">affiliate disclosure</a> ·{' '}
-    <a href="/updates/">what changed and when</a>
+    See also: <a href={`${import.meta.env.BASE_URL}disclosure/`}>affiliate disclosure</a> ·{' '}
+    <a href={`${import.meta.env.BASE_URL}updates/`}>what changed and when</a>
   </p>
 </Base>

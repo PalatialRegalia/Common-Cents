@@ -46,7 +46,7 @@ const buyLinks = [
 
 <Base title={`${d.model}${d.variant ? ` — ${d.variant}` : ''}`}>
   <p class="stamp">
-    <a href="/niches/">Niches</a> / <a href={`/niches/${niche.id}/`}>{niche.data.title}</a> /
+    <a href={`${import.meta.env.BASE_URL}niches/`}>Niches</a> / <a href={`${import.meta.env.BASE_URL}niches/${niche.id}/`}>{niche.data.title}</a> /
     {' '}{d.model}
   </p>
 
@@ -77,7 +77,7 @@ const buyLinks = [
   <h2>Price</h2>
   <PriceBlock priceId={d.priceId} links={buyLinks} />
   <p class="muted">
-    <a href={`/niches/${niche.id}/`}>Compare against the rest of this niche</a>
+    <a href={`${import.meta.env.BASE_URL}niches/${niche.id}/`}>Compare against the rest of this niche</a>
   </p>
 
   <h2>Scores</h2>
@@ -135,7 +135,7 @@ const buyLinks = [
       <time datetime={isoDate(d.warrantyChecked)}>{formatDate(d.warrantyChecked)}</time>
     </b>{' '}
     ·{' '}
-    <a href={`/brands/${brand.id}/`}>claim steps and exclusions for {brand.data.name}</a>
+    <a href={`${import.meta.env.BASE_URL}brands/${brand.id}/`}>claim steps and exclusions for {brand.data.name}</a>
   </p>
   {warrantyLink && <Outbound ids={[d.warrantyLinkId!]} heading="Official warranty document" />}
 
@@ -160,6 +160,6 @@ const buyLinks = [
       <time datetime={isoDate(d.lastReviewed)}>{formatDate(d.lastReviewed)}</time>
     </b>{' '}
     ·{' '}
-    <a href="/methodology/">how scores work</a>
+    <a href={`${import.meta.env.BASE_URL}methodology/`}>how scores work</a>
   </p>
 </Base>

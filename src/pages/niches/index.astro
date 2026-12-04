@@ -28,7 +28,7 @@ const rows = niches
         return (
           <li class="card">
             <h3>
-              <a href={`/niches/${niche.id}/`}>{niche.data.title}</a>
+              <a href={`${import.meta.env.BASE_URL}niches/${niche.id}/`}>{niche.data.title}</a>
             </h3>
             <p>{niche.data.job}</p>
             {best && <p class="pick">Pick · {best.data.model}</p>}

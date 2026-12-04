@@ -79,7 +79,7 @@ const hasRange = [bestNow, cheapNow].some((o) => o?.amountHigh && o.amountHigh >
       <p class="price-line">
         <span class="price">{money(bestPrice, currency)}</span>
         <span>
-          <a href={`/products/${best.slug}/`}>{best.name}</a> — paid once, replaced on warranty
+          <a href={`${import.meta.env.BASE_URL}products/${best.slug}/`}>{best.name}</a> — paid once, replaced on warranty
         </span>
         <span class="stamp">
           checked <time datetime={isoDate(bestNow.on)}>{formatDate(bestNow.on)}</time>
@@ -88,7 +88,7 @@ const hasRange = [bestNow, cheapNow].some((o) => o?.amountHigh && o.amountHigh >
       <p class="price-line">
         <span class="price">{money(cheapPrice, currency)}</span>
         <span>
-          <a href={`/products/${cheaper.slug}/`}>{cheaper.name}</a> — bought each time
+          <a href={`${import.meta.env.BASE_URL}products/${cheaper.slug}/`}>{cheaper.name}</a> — bought each time
         </span>
         <span class="stamp">
           checked <time datetime={isoDate(cheapNow.on)}>{formatDate(cheapNow.on)}</time>
@@ -145,10 +145,10 @@ const hasRange = [bestNow, cheapNow].some((o) => o?.amountHigh && o.amountHigh >
             </>
           ) : (
             <>
-              <a href={`/products/${best.slug}/`}>{best.name}</a> — “{best.warrantySummary}”
+              <a href={`${import.meta.env.BASE_URL}products/${best.slug}/`}>{best.name}</a> — “{best.warrantySummary}”
               (checked {formatDate(best.warrantyChecked)})
               <br />
-              <a href={`/products/${cheaper.slug}/`}>{cheaper.name}</a> — “
+              <a href={`${import.meta.env.BASE_URL}products/${cheaper.slug}/`}>{cheaper.name}</a> — “
               {cheaper.warrantySummary}” (checked {formatDate(cheaper.warrantyChecked)})
             </>
           )

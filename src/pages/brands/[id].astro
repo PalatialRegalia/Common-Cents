@@ -37,7 +37,7 @@ const sourceUrl = (id: string) => getLink(id)?.url;
 ---
 
 <Base title={b.name} description={`${b.name}: warranty scope, claim steps, exclusions and known conflicts.`}>
-  <p class="stamp"><a href="/brands/">Brands</a> / {b.name}</p>
+  <p class="stamp"><a href={`${import.meta.env.BASE_URL}brands/`}>Brands</a> / {b.name}</p>
   <h1>{b.name}</h1>
   <p class="muted">
     Warranty checked{' '}
@@ -107,7 +107,7 @@ const sourceUrl = (id: string) => getLink(id)?.url;
     {
       products.map((p) => (
         <li>
-          <a href={`/products/${p.id}/`}>{p.data.model}</a>
+          <a href={`${import.meta.env.BASE_URL}products/${p.id}/`}>{p.data.model}</a>
           {p.data.variant ? ` (${p.data.variant})` : ''} —{' '}
           {rankPhrase(p.data, rankedTotals.get(p.data.niche) ?? 0)}
         </li>

@@ -169,6 +169,31 @@ survived, so a reader can still buy from the brand with their eyes open. A bad b
 not an entry — only the written promise moving is. The build fails if either source id is missing from `links.json`,
 if both halves cite the same document, or if a brand id has no page.
 
+## Deployment
+
+The site is static output, published by `.github/workflows/deploy.yml` on every push to `master`:
+
+- **Live URL:** https://palatialregalia.github.io/Common-Cents/
+- `SITE_URL=https://palatialregalia.github.io` is what switches canonical tags, `og:url` and the
+  robots sitemap pointer back on. While it points at the placeholder host they are deliberately omitted.
+- `BASE_PATH=/Common-Cents` is required because a Pages project site is served from `/<repo>/`. Every
+  internal link is written against `import.meta.env.BASE_URL`, so the same source builds correctly at
+  `/` and under the prefix:
+
+```astro
+<a href={`${import.meta.env.BASE_URL}niches/`}>Niches</a>
+```
+
+Two places build links in code rather than markup — the nav array in `Base.astro` and `hrefFor()` in
+`updates.astro` — so they carry the base themselves. If you add a third, prefix it the same way; a
+root-absolute `href="/..."` will 404 on Pages even though it works locally.
+
+Build locally the way Pages does:
+
+```bash
+SITE_URL=https://palatialregalia.github.io BASE_PATH=/Common-Cents npm run build
+```
+
 ## What fails the build
 
 - a product whose score keys differ from its niche's axes

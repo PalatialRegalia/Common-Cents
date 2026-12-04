@@ -17,7 +17,7 @@ function firstSentence(text: string): string {
 ---
 
 <Base title="Brands" description="Warranty scope, claim steps, exclusions and conflicts, by brand.">
-  <p class="stamp"><a href="/">Home</a> / Brands</p>
+  <p class="stamp"><a href={`${import.meta.env.BASE_URL}`}>Home</a> / Brands</p>
   <h1>Brands</h1>
   <p class="prose">
     What the warranty actually says, who pays postage, and where two official statements
@@ -41,7 +41,7 @@ function firstSentence(text: string): string {
         rows.map((b) => (
           <tr>
             <th scope="row">
-              <a href={`/brands/${b.id}/`}>{b.data.name}</a>
+              <a href={`${import.meta.env.BASE_URL}brands/${b.id}/`}>{b.data.name}</a>
               {b.data.conflict && <span class="tag stale">conflict</span>}
             </th>
             <td data-label="Policy">{firstSentence(b.data.warrantySummary)}</td>

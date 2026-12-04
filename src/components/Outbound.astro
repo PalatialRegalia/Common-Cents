@@ -23,7 +23,7 @@ const hasAffiliate = resolved.some((x) => x.link?.affiliate);
         <p class="disclosure-line">
           Some links below are affiliate links. If you buy through one, this site earns a
           commission at no extra cost to you. Commission never changes a ranking.{" "}
-          <a href="/disclosure/">Full disclosure</a>.
+          <a href={`${import.meta.env.BASE_URL}disclosure/`}>Full disclosure</a>.
         </p>
       )}
       <ul class="outbound">
