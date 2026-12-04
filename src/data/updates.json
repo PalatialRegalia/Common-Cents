@@ -2,6 +2,13 @@
   "_readme": "Short, dated notes. One entry per change to a score, a price or a warranty fact. Newest first on /updates/.",
   "updates": [
     {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "site",
+      "targetId": "niches",
+      "summary": "Every niche with a best pick and a cheaper pick now prints a lifetime-cost table: the best pick paid for once and replaced on its warranty, against the cheaper pick bought again at full price. It runs on the dated prices already on the page, and the rows are cheaper units used up rather than years, so no lifespan is predicted."
+    },
+    {
       "date": "2026-12-02",
       "kind": "note",
       "targetType": "site",

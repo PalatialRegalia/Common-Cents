@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import VerdictBox from '../../components/VerdictBox.astro';
 import ComparisonTable from '../../components/ComparisonTable.astro';
+import LifetimeCost from '../../components/LifetimeCost.astro';
 import Outbound from '../../components/Outbound.astro';
 import { loadSite, productsInNiche } from '../../lib/integrity';
 import { figureFor } from '../../lib/figures';
@@ -68,6 +69,15 @@ const alternative =
 const failures = inNiche.flatMap((p) =>
   p.data.failures.map((f) => ({ product: p.data.model, ...f }))
 );
+
+/** The shape LifetimeCost renders: two dated prices and the warranty text behind each. */
+const costSideOf = (p: (typeof inNiche)[number]) => ({
+  name: p.data.model,
+  slug: p.id,
+  priceId: p.data.priceId,
+  warrantySummary: p.data.warrantySummary,
+  warrantyChecked: p.data.warrantyChecked,
+});
 
 const whyPairs = d.axesWhy;
 
@@ -179,6 +189,12 @@ const Figure = figureFor(niche.id);
         against another, so publishing an order would be inventing one. The sourced product is
         listed below as an unranked reference.
       </p>
+    )
+  }
+
+  {
+    best && cheaper && (
+      <LifetimeCost best={costSideOf(best)} cheaper={costSideOf(cheaper)} />
     )
   }
   {

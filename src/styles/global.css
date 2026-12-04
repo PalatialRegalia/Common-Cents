@@ -685,6 +685,9 @@ p.stamp { display: block; max-width: var(--prose); }
 }
 
 .plain tbody th { font-family: var(--serif); font-size: 0.95rem; font-weight: 600; }
+/* A row header that is a count rather than a name belongs in the same tabular
+   figures as the columns it labels. */
+.plain tbody th.num { font-family: var(--mono); font-size: 0.9rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .plain tbody th a { text-decoration: none; border-bottom: 1px solid transparent; }
 .plain tbody th a:hover { border-bottom-color: var(--accent); }
 .plain td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -694,7 +697,8 @@ p.stamp { display: block; max-width: var(--prose); }
   .plain, .plain tbody, .plain tr, .plain th, .plain td { display: block; width: 100%; }
   .plain tr { border-bottom: 1px solid var(--rule-2); padding: 0.7rem 0; }
   .plain th, .plain td { border: 0; padding: 0.1rem 0; }
-  .plain td[data-label]::before {
+  .plain td[data-label]::before,
+  .plain th[data-label]::before {
     content: attr(data-label) "  ";
     font-family: var(--mono);
     font-size: 0.63rem;

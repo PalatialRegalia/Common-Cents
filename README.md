@@ -63,6 +63,7 @@ over `http://`, which is what `dev` and `preview` do.
 | `src/content/niches/*.md` | One page per buying job. Picks three to five axes. |
 | `src/figures/<niche>.astro` | One background wireframe per niche, keyed by niche id. |
 | `src/components/Wireframe.astro` | The SVG wrapper: no frame, no labels, no legend. |
+| `src/components/LifetimeCost.astro` | The lifetime-cost table: warranty replacements against repeat purchases. |
 | `src/content/products/*.md` | One page per model or named variant. Scores + basis sentences. |
 | `src/content/brands/*.md` | Warranty scope, claim steps, exclusions, conflicts. |
 | `src/content/materials/*.md` | Short material explainers. |
@@ -99,6 +100,25 @@ single-product pages: each cycle adds one new niche **and** lifts one thin niche
    `scores` must contain exactly the axes of its niche — the build fails otherwise.
 3. Every score needs a basis sentence. `n/a` needs a note saying what is missing.
 4. Log anything that changed in `src/data/updates.json`.
+
+## Lifetime cost
+
+A niche that has both a best pick and a cheaper pick prints one table: the best pick paid for once
+and replaced on its warranty, against the cheaper pick bought again at full price each time it
+fails. There is no slider and no script — the only input is how many cheaper units get used up, so
+that number is the row label and every row is printed.
+
+```astro
+<LifetimeCost best={costSideOf(best)} cheaper={costSideOf(cheaper)} />
+```
+
+The arithmetic uses the two dated prices already on the page and nothing else. The rows are
+"cheaper units used up", not years: a lifespan is a prediction, and this site does not publish
+predictions. The cash-only assumptions and both products' warranty text, with the date each was
+checked, are printed under the table, because the whole sum rests on them.
+
+The section is skipped where the table would be false: no cheaper pick, an unpriced pick, or a
+cheaper pick that costs more than the best one on its latest observation.
 
 ## What fails the build
 

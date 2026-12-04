@@ -1,0 +1,159 @@
+---
+// Lifetime cost against the cheaper pick.
+//
+// The site ships no client-side script, so this is not a slider. The one input —
+// how many cheaper units get used up over the period — is the row label, and
+// every case is printed. A reader scans for the row that matches what they expect
+// to live with instead of dragging a control.
+//
+// Two dated prices go in and nothing else. The rows are "cheap units used up",
+// never years, so no figure here is a claim about how long anything lasts: that
+// would be a predicted lifespan, which this site does not publish.
+import { currentPrice, money, formatDate, isoDate } from '../lib/site';
+
+interface Side {
+  name: string;
+  slug: string;
+  priceId: string;
+  warrantySummary: string;
+  warrantyChecked: Date | string;
+}
+
+interface Props {
+  best: Side;
+  cheaper: Side;
+}
+
+const { best, cheaper } = Astro.props;
+
+const bestRecord = currentPrice(best.priceId);
+const cheapRecord = currentPrice(cheaper.priceId);
+const bestNow = bestRecord?.latest;
+const cheapNow = cheapRecord?.latest;
+
+const currency = bestRecord?.entry.currency ?? 'USD';
+
+// The table only says something when the cheaper pick is cheaper on the dated
+// prices, in the same currency. Otherwise the comparison would have to be
+// invented, so nothing is rendered.
+const comparable = Boolean(
+  bestNow &&
+    cheapNow &&
+    bestNow.amount > cheapNow.amount &&
+    currency === (cheapRecord?.entry.currency ?? 'USD')
+);
+
+const bestPrice = bestNow?.amount ?? 0;
+const cheapPrice = cheapNow?.amount ?? 0;
+
+const cents = (n: number) => Math.round(n * 100) / 100;
+
+const rows = [1, 2, 3, 4, 5, 6, 7, 8].map((k) => {
+  const spent = cents(k * cheapPrice);
+  return { k, spent, difference: cents(spent - bestPrice) };
+});
+
+// The first row where the cheaper pick has cost more than one best pick.
+const breakEven = Math.floor(bestPrice / cheapPrice) + 1;
+const crossing = rows.find((r) => r.k === breakEven) ?? rows[rows.length - 1];
+
+const signed = (n: number) =>
+  n > 0 ? `+${money(n, currency)}` : n < 0 ? `\u2212${money(-n, currency)}` : money(0, currency);
+
+const sameWarranty = best.warrantySummary.trim() === cheaper.warrantySummary.trim();
+const hasRange = [bestNow, cheapNow].some((o) => o?.amountHigh && o.amountHigh > o.amount);
+---
+
+{
+  comparable && bestNow && cheapNow && (
+    <section aria-label="Lifetime cost against the cheaper pick">
+      <h2>Lifetime cost against the cheaper pick</h2>
+      <p class="prose">
+        One arithmetic on two dated prices: the best pick paid for once and replaced on its warranty
+        each time it fails, against buying the cheaper pick again each time it fails. The premise is
+        the warranty, so both policies are quoted in full under the table. Nothing here predicts how
+        often a failure happens — the rows are cheaper units used up, not years, so pick the row that
+        matches your own experience of the thing.
+      </p>
+
+      <p class="price-line">
+        <span class="price">{money(bestPrice, currency)}</span>
+        <span>
+          <a href={`/products/${best.slug}/`}>{best.name}</a> — paid once, replaced on warranty
+        </span>
+        <span class="stamp">
+          checked <time datetime={isoDate(bestNow.on)}>{formatDate(bestNow.on)}</time>
+        </span>
+      </p>
+      <p class="price-line">
+        <span class="price">{money(cheapPrice, currency)}</span>
+        <span>
+          <a href={`/products/${cheaper.slug}/`}>{cheaper.name}</a> — bought each time
+        </span>
+        <span class="stamp">
+          checked <time datetime={isoDate(cheapNow.on)}>{formatDate(cheapNow.on)}</time>
+        </span>
+      </p>
+
+      <table class="plain">
+        <thead>
+          <tr>
+            <th scope="col">Cheaper units used up</th>
+            <th scope="col">Spent on the cheaper pick</th>
+            <th scope="col">Difference against one best pick</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr>
+              <th scope="row" class="num" data-label="Units used up">
+                {r.k}
+              </th>
+              <td class="num" data-label="Cheaper pick">
+                {money(r.spent, currency)}
+              </td>
+              <td class="num" data-label="Difference">
+                {signed(r.difference)}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+
+      <p class="callout">
+        <strong>The totals cross at {crossing.k}.</strong> {crossing.k} cheaper units cost{' '}
+        {money(crossing.spent, currency)} against {money(bestPrice, currency)} for one best pick — so
+        from that row down, the warranty is the cheaper way to keep the job done.
+      </p>
+
+      <p class="note">
+        Cash only: no shipping, no claim postage, no time spent on the claim, no inflation, no
+        resale, and the cheaper pick counted at the same dated price every time. The table also
+        assumes the best pick's warranty pays for a replacement rather than a repair or a discounted
+        part, and that the cheaper pick carries no replacement warranty of its own — where it does,
+        there is nothing here to save.
+        {hasRange && ' Where an observation recorded a price range, the low end is the figure used.'}
+      </p>
+
+      <p class="note">
+        {
+          sameWarranty ? (
+            <>
+              Both product pages record the same warranty text, checked{' '}
+              {formatDate(best.warrantyChecked)} and {formatDate(cheaper.warrantyChecked)}: “
+              {best.warrantySummary}”
+            </>
+          ) : (
+            <>
+              <a href={`/products/${best.slug}/`}>{best.name}</a> — “{best.warrantySummary}”
+              (checked {formatDate(best.warrantyChecked)})
+              <br />
+              <a href={`/products/${cheaper.slug}/`}>{cheaper.name}</a> — “
+              {cheaper.warrantySummary}” (checked {formatDate(cheaper.warrantyChecked)})
+            </>
+          )
+        }
+      </p>
+    </section>
+  )
+}
