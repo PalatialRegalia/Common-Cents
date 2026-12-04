@@ -11,6 +11,8 @@ verdict:
   best: popov-traditional-bifold
   cheaper: saddleback-medium-bifold
   budgetTradeoff: "No thread, stitch type or edge finish is published, and the postage on its hundred-year claim is unstated."
+  lifetime: popov-traditional-bifold
+  lifetimeWhy: "Thick full-grain leather, hand saddle-stitched with waxed Tiger thread from Julius Koch and burnished by hand, behind a lifetime guarantee that also covers the postage both ways. The leather and the stitch carry the case; the guarantee just refuses to let it fail."
   skipIf: "You want the cheapest full-grain bifold with a hundred-year promise, and you do not need the thread named."
 orderSentence: "Ranked on what a wallet page can prove: one names its waxed thread and its hand saddle stitch and pays return postage on a claim; the other, $80 cheaper, calls its stitching top-notch and leaves the postage unsaid."
 thinComparison: false

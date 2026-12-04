@@ -12,6 +12,8 @@ verdict:
   best: rockwell-6s
   cheaper: henson-al13
   budgetTradeoff: "One fixed blade angle, and no spare parts at all by the maker's own statement."
+  lifetime: rockwell-6s
+  lifetimeWhy: "Machined from 316L marine-grade stainless with no plating to flake and no zinc alloy to corrode — the material failure that actually retires a razor — plus an adjustable head that removes the reason to buy a second one."
   skipIf: "You want one angle and nothing to adjust, and you would rather spend $31 less on a 37 g head."
 orderSentence: "Ranked for thirty years rather than thirty shaves: a 316L stainless body with six blade gaps, against a 37 g aluminium head that holds one angle, excludes dents, drops and rust from its warranty and sells no spare parts at all."
 thinComparison: false

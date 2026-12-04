@@ -12,6 +12,8 @@ verdict:
   best: thermarest-xlite-nxt
   cheaper: nemo-tensor-all-season
   budgetTradeoff: "No valve sold as a part, so a failed lock on the air means a parcel to New Hampshire and four to six weeks."
+  lifetime: thermarest-xlite-nxt
+  lifetimeWhy: "The part that fails is a part you can buy: a WingLock valve repair kit at $16.95, an Instant Field Repair Kit at $12.95 and a permanent home kit. A pad repaired at a table instead of binned after a valve."
   skipIf: "You sleep cold and want the most warmth per dollar, or you will never fit a valve kit yourself."
 orderSentence: "Ranked for the fifth year of one pad rather than the first night: the lighter pad whose valve is a $16.95 part, against the warmer pad that is $45 cheaper on its current sale and $10 dearer at list."
 thinComparison: false

@@ -11,6 +11,8 @@ verdict:
   best: bigidea-bolt-action
   cheaper: tactileturn-bolt-action
   budgetTradeoff: "Each of its three lengths takes one named refill, so it will not swallow the odd cartridge the way the pick does."
+  lifetime: bigidea-bolt-action
+  lifetimeWhy: "Solid titanium with a Grade 4 titanium clip and the bolt as the only moving part, built around a published list of refills in several lengths. The wear part is a commodity refill, not a proprietary cartridge, so the pen outlives its ink."
   skipIf: "You want the fewest moving parts and a pen machined in one country, and a Pilot G2 is refill enough."
 orderSentence: "Ranked for the refill: the lighter pen adapts to a published list of cartridges and costs a dollar more; the other is the simpler machined object, and takes the three refills its three lengths were cut for."
 thinComparison: false

@@ -73,7 +73,7 @@ Each cycle therefore does one of two things:
 
 ## Coverage — where each niche stands
 
-Sixteen of thirty-two niches rank three or more products; sixteen rank two. Twenty-three niches carry a `verdict.lifetime` pick; the nine drafted in parallel and imported on 2026-12-04 (bifold wallet, double-edge razor, EDC pen, enamelled Dutch oven, garden pruners, knife sharpener, sleeping pad, trekking poles, umbrella) do not yet — they predate the field, and a lifetime pick is a judgement about materials, so it is not back-filled by guesswork. Those nine are marked as drafts: each needs a lifetime pick and a verified third product before it meets the current standard.
+Sixteen of thirty-two niches rank three or more products; sixteen rank two. All thirty-two now carry a `verdict.lifetime` pick. The nine imported from the parallel drafts on 2026-12-04 (bifold wallet, double-edge razor, EDC pen, enamelled Dutch oven, garden pruners, knife sharpener, sleeping pad, trekking poles, umbrella) each got theirs at import time from the evidence already on their pages, and each still sits at two ranked products — a third needs a verifiable price and a different construction, not padding.
 
 No product in the catalogue is discontinued as of 2026-12-04. That was checked two ways: every Shopify feed title was
 read for a discontinued marker, and the three bot-protected stores were loaded in a browser. The one "(Discontinued)"

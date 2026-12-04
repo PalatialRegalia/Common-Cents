@@ -12,6 +12,8 @@ verdict:
   best: blackdiamond-alpine-carbon-cork
   cheaper: mountainsmith-andesite-neo
   budgetTradeoff: "No lock and no shaft section sold as parts, and no warranty term published anywhere on the site."
+  lifetime: blackdiamond-alpine-carbon-cork
+  lifetimeWhy: "The parts that fail are sold by name and price — a FlickLock Pro lever at $8.95, a carbon middle shaft with the lever fitted at $18.95, carbide tips — so a broken pole is a nine-dollar repair, not a new pair. The two-year warranty is the weakest thing here and the parts counter is the strongest."
   skipIf: "You want the lightest pair for the money today, or you will not carry a hex key for a lock that can slip."
 orderSentence: "Ranked for the year a lock fails rather than the week you buy: an $8.95 lever and an $18.95 middle section, against a pair that is 160 g lighter and $110 cheaper but publishes no lock part and no warranty term."
 thinComparison: false

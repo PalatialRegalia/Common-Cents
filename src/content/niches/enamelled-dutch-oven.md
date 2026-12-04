@@ -11,6 +11,8 @@ verdict:
   best: lodge-essential-enamel-7-5qt
   cheaper: tramontina-enamel-7qt
   budgetTradeoff: "A one-line lifetime promise with no exclusion list, no claim form, no address and no postage term."
+  lifetime: lodge-essential-enamel-7-5qt
+  lifetimeWhy: "Porcelain enamel over cast iron, and the failure that ends this kind of pot — enamel chipping during normal cooking — is the one thing the limited lifetime warranty names as covered."
   skipIf: "You want the lowest price per quart and will take a one-line warranty with no claim route."
 orderSentence: "Ranked for the chip rather than the price tag: one maker names enamel that chips during normal cooking as a covered failure, prints the acts that void the cover and pays the return postage; the other is $40 cheaper and says only that it has a lifetime warranty."
 thinComparison: false

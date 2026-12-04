@@ -12,6 +12,8 @@ verdict:
   best: worksharp-precision-adjust-elite
   cheaper: spyderco-tri-angle-sharpmaker
   budgetTradeoff: "Two angles cut into a plastic base and two ceramic stones, against any angle in one-degree steps and six abrasives."
+  lifetime: spyderco-tri-angle-sharpmaker
+  lifetimeWhy: "One wear part — the stone, replaced as a set for $20 — with no plates to strip, no O-rings, no clamp and no frame to break. Fewer parts is the whole decade argument on a sharpener."
   skipIf: "You want two angles, two stones and nothing to set up, and you do not care about choosing 17 degrees."
 orderSentence: "Ranked for a repeatable angle rather than the fewest steps: one system sets any angle from 15 to 30 degrees one degree at a time with six abrasives; the other, $23 cheaper, has two angles cut into a plastic base and takes ninety seconds."
 thinComparison: false

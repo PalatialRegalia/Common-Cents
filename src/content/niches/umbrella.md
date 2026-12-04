@@ -13,6 +13,8 @@ verdict:
   best: davek-solo
   cheaper: davek-mini
   budgetTradeoff: "Three inches of canopy, three of the nine ribs and the automatic opening — the frame material and the lifetime guarantee stay the same."
+  lifetime: davek-mini
+  lifetimeWhy: "The Forever Guarantee repairs or replaces it free if it ever fails to function, for any reason, once registered — the only term in this niche measured in decades rather than two years — with loss protection on this model."
   skipIf: "You want it in a coat pocket, or you want the widest canopy and will trade the lifetime guarantee for it."
 orderSentence: "Ranked for the walk rather than the handbag: 37 inches of canopy on a nine-rib frame with a lifetime guarantee that repairs or replaces free, against the same guarantee in a 34-inch pocket umbrella at $50 less."
 thinComparison: false

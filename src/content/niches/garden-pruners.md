@@ -11,6 +11,8 @@ verdict:
   best: felco-2
   cheaper: corona-bp-6250
   budgetTradeoff: "Springs, anvil and adjustment parts are not sold by number, and the warranty is 'one year or lifetime, depending on the tool' rather than a lifetime on the forged parts."
+  lifetime: felco-2
+  lifetimeWhy: "Forged aluminium with replaceable blades by design: every component is sold by number, including a 2/3 blade at $17.40, springs and screws. A tool you rebuild on a bench rather than replace at a counter."
   skipIf: "You prune a few shrubs a year and want the cheapest tool that still cuts an inch."
 orderSentence: "Ranked on the part rather than the price: a blade at $17.40 with every spring and screw sold by number, against a pruner $17 cheaper whose blade is replaceable but whose internals are not catalogued."
 thinComparison: false
