@@ -70,18 +70,23 @@ Each cycle therefore does one of two things:
 
 ## Coverage — where each niche stands
 
-Thirteen of sixteen niches have a pick and a cheaper alternative. Three still have a single product, and the
-reason each is short is recorded here rather than implied.
+Sixteen of sixteen niches carry at least two products, and fifteen rank at least two against each other. The one
+exception is the liquid-fuel lighter, where the third lighter is listed unranked because its price and documentation
+do not support an order.
 
-| Niche | Products | Why it is still one |
-| --- | --- | --- |
-| Daypacks | 1 | Osprey returns 403 to both the feed reader and the page reader; no readable daypack store found yet |
-| Overbuilt duffel | 1 | GORUCK's Kit Bag is $150 and the waxed version $195, both out of stock at check; Red Oxx's duffel collection returns 404 |
-| Traditional folding hunter | 1 | Buck's only cheaper 110 is the Slim Select at $41.99, and it has a pocket clip and no sheath — excluded by this niche's own notFor |
+Lifted on 2026-12-04, each from a manufacturer store whose public product feed the price checker can read:
 
-The other thirteen are structurally complete: EDC flashlight, hard-use camp knife, pocket multitool knife,
-trail water bottle, hiking socks, pocket pliers, chef's knife, carry-all rucksack, liquid-fuel lighter, cast
-iron skillet, hot-drink vacuum bottle, small protective case, binoculars.
+- **Daypacks** — Kelty Asher 24 at $89.95 against the Osprey Daylite Plus at $85.00. The Asher is the organised pack:
+  a frame sheet, a hip belt and seven exterior pockets, 100 g heavier, with a lifetime warranty that covers defects
+  only. Durability scores 3 for both and that flat row is recorded below.
+- **Overbuilt duffel** — Eagle Creek Cargo Hauler 40L at $149.00 against the Red Oxx Air Boss at $385.00. The Eagle
+  Creek carries the best-written warranty in the niche — components named, term defined, postage split — and loses on
+  fabric, zipper specification and simplicity.
+- **Traditional folding hunter** — Case Folding Hunter at $155.99 against the Buck 110 at $89.99. The Case is the
+  pattern's other answer: two blades, no lock, carbon steel, and a warranty written for the life of the owner. The
+  niche's job sentence was rewritten to read "the lockback or the two-bladed slip joint", because the old sentence had
+  been drawn around the only product on the page; that is a definition widened to fit the second product, and it is
+  recorded here as one rather than presented as a discovery.
 
 Lifted on 2026-12-03:
 
@@ -106,6 +111,7 @@ than rediscover them.
 | Hard-use camp knife | durability | 1095 against 420HC, but no published hardness and too little field-failure evidence |
 | Pocket pliers | durability, simplicity | one design in three lengths; the joint and the teeth do not change with size |
 | Trail water bottle | reliability | no leak test or guarantee published by any of the three; Nalgene's own site returned 403 |
+| Daypacks | durability | both are 600D polyester over a sheet frame, with no abrasion, weave-weight or tear figure published by either maker; the only published difference is a water-repellent finish, which is a coating |
 
 Re-scored or rotated on 2026-12-02, each from published evidence:
 
@@ -135,7 +141,16 @@ waxed canvas, Zippo Classic Brushed Chrome.
 Recorded so nobody re-walks them:
 
 - **Morakniv USD pricing** — manufacturer sells in SEK; Blade HQ and Knife Center block automated checks.
-- **Case Knives warranty** — every warranty URL tried returned 404.
+- **Case Knives warranty** — resolved. The store's `/pages/warranty` and every sibling URL still return 404, but the
+  operative text lives in a separate knowledge base at `kb.caseknives.com/warranty`, with the repair route at
+  `/repairs`. That is where the reported "every URL returned 404" came from: the terms moved, they did not disappear.
+- **Buck 112 Ranger** — priced and readable at $79.99 with a 3 in blade and a leather sheath, but Buck's own
+  description opens "the 112 Ranger is a smaller version of the 110 Folding Hunter". A size sibling is not a second
+  design, so the folding-hunter niche took the Case instead.
+- **Case's other lockbacks** — the Lockback (2.2 in blade), CopperLock (2.99 in) and Cheetah Cub (2.73 in) patterns
+  all lock, and none of them is listed with a sheath: they are 3 to 4.25 in closed pocket knives. Case's belt-sheath
+  hunter is the Folding Hunter, and that one does not lock, so the brand cannot supply both halves of this niche at
+  once.
 - **Buck 119 steel** — specification table renders client-side.
 - **Hydro Flask, Smartwool, Yeti, Snow Peak, Osprey** — storefronts block automated price checks; these need manual verification or a Firecrawl pass.
 - **Red Wing and Danner** — `search/suggest.json` returns 404, so they are not Shopify storefronts. Work boots need a Firecrawl pass or manual price capture before that niche can be built.

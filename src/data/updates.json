@@ -3,6 +3,27 @@
   "updates": [
     {
       "date": "2026-12-04",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "daypacks",
+      "summary": "Second pack sourced: Kelty Asher 24 at $89.95 against the Osprey Daylite Plus at $85.00. It ranks second — 100 g heavier, seven exterior pockets against a shove-it front, and a lifetime warranty that covers manufacturing defects rather than damaged fabric. Durability now scores 3 for both, with the reason for the flat row recorded."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "overbuilt-duffel",
+      "summary": "Second bag sourced: Eagle Creek Cargo Hauler 40L at $149.00, $236 below the Red Oxx Air Boss. It ranks second on fabric, zipper specification and simplicity, and first on the written warranty: it names zippers, fabric tears and frames, defines what the term means and splits the postage. The value axis is now scored for both bags."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "traditional-folding-hunter",
+      "summary": "Second knife sourced: Case Folding Hunter at $155.99, the two-bladed slip joint against the Buck 110's lockback. The niche's job sentence now covers both patterns instead of the lockback alone. The Case ranks second: carbon steel that Case says must be oiled, a joint held by spring tension, and a written warranty that runs for the life of the owner rather than the life of the knife."
+    },
+    {
+      "date": "2026-12-04",
       "kind": "note",
       "targetType": "site",
       "targetId": "niches",

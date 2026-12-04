@@ -54,6 +54,11 @@ re-fetched since the research was written; an entry that is missing entirely app
 | Blade alloy | Victorinox Fibrox and WÜSTHOF Classic | neither manufacturer publishes a grade; no steel claim is made in the chef's-knife niche |
 | Knife weight | both chef's knives | weight affects fatigue and was not published in a verified form |
 | Osprey claim postage and lead time | Daylite Plus | coverage is documented, logistics are not |
+| Claim postage and turnaround | Kelty Asher 24 | the policy names the form and the email but never says who pays the parcel or how long the queue is |
+| Postage, fee schedule and turnaround | Case Folding Hunter | the repair pages explain the form and the fee, not the amounts or the wait |
+| Steel grade behind "CS" | Case Folding Hunter | the page says high carbon and not stainless; it does not publish an alloy |
+| Definition of "end of life" | Eagle Creek Cargo Hauler 40L | the warranty's own ceiling, and a judgement the company makes rather than a published threshold |
+| Zipper hardware | Eagle Creek Cargo Hauler 40L | coverage names zippers; the product page does not name their make, size or coil type |
 
 
 - **Klean Kanteen has no 32 oz hot-capable bottle.** Their Chug and Twist caps are specified for cold

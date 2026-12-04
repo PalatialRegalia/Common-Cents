@@ -764,6 +764,63 @@
           "note": "One variant only."
         }
       ]
+    },
+    "kelty-asher-24": {
+      "currency": "USD",
+      "variant": "Asher 24, Winter Moss / Beluga",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://kelty.com/products/asher-24",
+        "linkId": "kelty-asher-24"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 89.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Two colourways, Winter Moss and Beluga, both $89.95 and both in stock at check."
+        }
+      ]
+    },
+    "eaglecreek-cargo-hauler-40l": {
+      "currency": "USD",
+      "variant": "Cargo Hauler 40L, five colourways",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.eaglecreek.com/products/cargo-hauler-40l-duffel-bag",
+        "linkId": "eaglecreek-cargo-hauler-40l"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 149,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Black, Harbor Blue, Sycamore Green, Desert Tan and Citrus Orange are all $149.00 and all in stock at check."
+        }
+      ]
+    },
+    "case-folding-hunter": {
+      "currency": "USD",
+      "variant": "Folding Hunter, pattern 10265 CS, Dark Red Burlap Micarta handle, leather sheath",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://caseknives.com/products/smooth-dark-red-murlap-micarta-cs-folding-hunter-with-sheath",
+        "linkId": "case-folding-hunter"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 155.99,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "One variant, in stock, $155.99 in the feed and on the product page. The series covers several handle materials at different prices; this is the Dark Red Burlap Micarta version, which is the one with carbon steel blades."
+        }
+      ]
     }
   }
 }

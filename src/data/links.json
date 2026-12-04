@@ -67,7 +67,14 @@
     { "id": "goruck-gr2-waxed", "label": "GR2, waxed canvas", "url": "https://www.goruck.com/products/gr2-waxed-canvas", "affiliate": false, "retailer": "GORUCK (manufacturer)", "verified": true },
     { "id": "zippo-classic-chrome", "label": "Classic Brushed Chrome", "url": "https://zippo.com/products/classic-brushed-chrome", "affiliate": false, "retailer": "Zippo (manufacturer)", "verified": true },
     { "id": "pelican-1120", "label": "1120 Protector Case", "url": "https://www.pelican.com/us/en/product/cases/protector/1120", "affiliate": false, "retailer": "Pelican (manufacturer)", "verified": true },
-    { "id": "bushnell-r3-10x42", "label": "R3 10x42 binoculars", "url": "https://www.bushnell.com/products/r3-binoculars-10x42", "affiliate": false, "retailer": "Bushnell (manufacturer)", "verified": true }
+    { "id": "bushnell-r3-10x42", "label": "R3 10x42 binoculars", "url": "https://www.bushnell.com/products/r3-binoculars-10x42", "affiliate": false, "retailer": "Bushnell (manufacturer)", "verified": true },
+    { "id": "kelty-asher-24", "label": "Asher 24 product page", "url": "https://kelty.com/products/asher-24", "affiliate": false, "retailer": "Kelty (manufacturer)", "verified": true },
+    { "id": "kelty-warranty", "label": "Kelty warranty", "url": "https://kelty.com/pages/warranty", "affiliate": false, "retailer": "Kelty (manufacturer)", "verified": true },
+    { "id": "eaglecreek-cargo-hauler-40l", "label": "Cargo Hauler 40L duffel", "url": "https://www.eaglecreek.com/products/cargo-hauler-40l-duffel-bag", "affiliate": false, "retailer": "Eagle Creek (manufacturer)", "verified": true },
+    { "id": "eaglecreek-warranty", "label": "No Matter What warranty", "url": "https://www.eaglecreek.com/pages/warranty", "affiliate": false, "retailer": "Eagle Creek (manufacturer)", "verified": true },
+    { "id": "case-folding-hunter", "label": "Folding Hunter, Dark Red Burlap Micarta", "url": "https://caseknives.com/products/smooth-dark-red-murlap-micarta-cs-folding-hunter-with-sheath", "affiliate": false, "retailer": "Case (manufacturer)", "verified": true },
+    { "id": "case-limited-lifetime-warranty", "label": "Case Limited Lifetime Warranty", "url": "https://kb.caseknives.com/warranty", "affiliate": false, "retailer": "Case (manufacturer)", "verified": true },
+    { "id": "case-repair-request", "label": "repair process and request form", "url": "https://kb.caseknives.com/repairs", "affiliate": false, "retailer": "Case (manufacturer)", "verified": true }
   ]
 }
 

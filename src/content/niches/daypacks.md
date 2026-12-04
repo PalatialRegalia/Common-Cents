@@ -12,13 +12,16 @@ axesWhy:
 verdict:
   best: osprey-daylite-plus
   skipIf: "You need to carry more than about eight kilos, or you want a pack built from heavier fabric."
-orderSentence: "Ranked on what the fabric can take and what the guarantee actually promises, not on price. One pack is scored, so this is a starting point rather than a survey."
-thinComparison: true
-lastReviewed: 2026-12-02
+orderSentence: "Ranked on what the fabric can take and what the guarantee actually promises, not on price. Two packs are scored: the cheaper one is the lighter and is covered for damage as well as defects, while the dearer one carries more pockets and a defects-only policy."
+thinComparison: false
+flatAxesAcknowledged:
+  durability: "Both are 600D polyester over a sheet frame, and neither manufacturer publishes abrasion data, a weave weight or a tear test; the only published difference is Osprey's water-repellent finish, which is a coating rather than a fabric."
+lastReviewed: 2026-12-04
 ---
 
-## What is still thin
+## How the two packs split
 
-One scored pack is not a comparison. The repair claim is also only half-documented: what the guarantee
-covers is clear, but where a claim goes and who pays postage for this model are not. Both facts are
-recorded on the product page rather than smoothed over.
+The pair splits cleanly: the Osprey is lighter and its guarantee covers damaged fabric, while the Kelty is the more
+organised pack with a policy that stops at manufacturing defects. The gap that remains is not a missing product but a
+missing fact — neither brand publishes where a claim goes or who pays the postage for these two models.
+

@@ -8,13 +8,14 @@ axesWhy:
   - "Repairability is the whole proposition: rebuild rather than replace."
   - "Warranty wording changed over time, so the current text decides what is actually promised."
   - "Simplicity means an unstructured bag with nothing to break except the zip."
-  - "Value cannot be judged until the price is verified, so it is left unscored until then."
+  - "Value is judged at the dated price against decades of use, not against the reputation."
 verdict:
   best: redoxx-air-boss
+  cheaper: eaglecreek-cargo-hauler-40l
   skipIf: "You need organisation or wheels, or you want the price to be a small part of the decision."
-orderSentence: Ranked for repairability and fabric overkill, not for price. One product is sourced.
-thinComparison: true
-lastReviewed: 2026-11-30
+orderSentence: "Ranked for repairability and fabric overkill, not for price. Two bags are scored: the dearer one wins on fabric and stitching, and the cheaper one carries the better-written warranty."
+thinComparison: false
+lastReviewed: 2026-12-04
 ---
 
 ## The warranty wording problem
