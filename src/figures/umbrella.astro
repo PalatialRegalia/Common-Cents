@@ -1,0 +1,29 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- open umbrella: canopy arc, ribs, shaft, handle -->
+  <path class="bp-solid" d="M96 208 C96 122 176 68 268 68 C360 68 440 122 440 208 L400 208 C388 188 372 200 356 208 C340 188 324 200 308 208 C292 188 276 200 260 208 C244 188 228 200 212 208 C196 188 180 200 164 208 C148 188 132 200 116 208 Z" />
+
+  <!-- ribs -->
+  <path class="bp-edge" d="M268 68 L164 208 M268 68 L212 208 M268 68 L260 208 M268 68 L308 208 M268 68 L356 208" />
+
+  <!-- shaft and handle -->
+  <path class="bp-solid" d="M262 68 L274 68 L274 300 L262 300 Z" />
+  <path class="bp-solid" d="M252 300 C252 292 284 292 284 300 L284 344 C284 352 252 352 252 344 Z" />
+
+  <!-- the second umbrella: collapsed, in a sleeve -->
+  <rect class="bp-solid" x="524" y="180" width="44" height="150" rx="20" />
+  <path class="bp-edge" d="M534 196 L558 196 M534 214 L558 214" />
+  <path class="bp-solid" d="M540 150 L552 150 L552 180 L540 180 Z" />
+  <path class="bp-edge" d="M540 150 C528 140 528 128 540 120" />
+
+  <!-- canopy cross-section: two skins and the ribs between -->
+  <path class="bp-edge" d="M96 250 C180 214 356 214 440 250" />
+  <path class="bp-hidden" d="M96 264 C180 228 356 228 440 264" />
+
+  <!-- wind arrow against the canopy -->
+  <path class="bp-edge" d="M470 96 L370 96" />
+  <path class="bp-edge" d="M370 96 L384 88 M370 96 L384 104" />
+</Wireframe>

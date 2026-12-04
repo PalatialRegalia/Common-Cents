@@ -1,0 +1,43 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- left pole: grip, strap, two sections, lever lock, tip -->
+  <path class="bp-solid" d="M148 74 C148 64 158 58 172 58 L196 58 C210 58 220 64 220 74 L220 132 C220 142 210 148 196 148 L172 148 C158 148 148 142 148 132 Z" />
+  <path class="bp-edge" d="M220 96 C246 96 252 118 240 132" />
+  <path class="bp-solid" d="M176 148 L192 148 L192 306 L176 306 Z" />
+  <path class="bp-solid" d="M174 306 L194 306 L194 402 L174 402 Z" />
+
+  <!-- the lever lock at the joint, drawn open -->
+  <rect class="bp-solid" x="166" y="196" width="36" height="22" rx="5" />
+  <path class="bp-edge" d="M202 200 L228 186" />
+  <circle class="bp-solid" cx="230" cy="184" r="5" />
+
+  <!-- tip and basket -->
+  <path class="bp-solid" d="M178 402 L190 402 L186 436 L182 436 Z" />
+  <path class="bp-edge" d="M150 412 C162 404 206 404 218 412" />
+
+  <!-- right pole: collapsed, three sections stacked -->
+  <path class="bp-solid" d="M360 74 C360 64 370 58 384 58 L408 58 C422 58 432 64 432 74 L432 120 C432 130 422 136 408 136 L384 136 C370 136 360 130 360 120 Z" />
+  <path class="bp-edge" d="M432 92 C458 92 464 112 452 126" />
+  <rect class="bp-solid" x="380" y="136" width="32" height="150" rx="4" />
+  <rect class="bp-solid" x="384" y="286" width="24" height="106" rx="4" />
+  <path class="bp-edge" d="M372 300 L420 300 M372 378 L420 378" />
+  <path class="bp-solid" d="M388 392 L404 392 L400 424 L392 424 Z" />
+
+  <!-- twist lock, drawn as a collar with a rotation arrow -->
+  <rect class="bp-solid" x="374" y="264" width="44" height="20" rx="9" />
+  <path class="bp-edge" d="M430 262 C444 268 444 282 430 288" />
+  <path class="bp-edge" d="M430 262 L424 260 M430 262 L428 269" />
+
+  <!-- cross-section: the two tubes and the cam between them, at the right -->
+  <rect class="bp-solid" x="546" y="180" width="118" height="58" rx="6" />
+  <path class="bp-edge" d="M546 194 L664 194 M546 224 L664 224" />
+  <path class="bp-hidden" d="M556 202 L654 202 M556 216 L654 216" />
+  <path class="bp-edge" d="M600 208 L616 224 M616 208 L600 224" />
+
+  <!-- the basket, seen edge-on -->
+  <path class="bp-edge" d="M560 300 C588 286 620 286 648 300" />
+  <path class="bp-edge" d="M604 268 L604 300" />
+</Wireframe>

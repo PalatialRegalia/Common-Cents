@@ -1,0 +1,30 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- three-piece razor, taken apart: cap, blade, base plate, handle -->
+  <path class="bp-solid" d="M120 96 C120 74 148 62 188 62 C228 62 256 74 256 96 C256 110 228 118 188 118 C148 118 120 110 120 96 Z" />
+  <rect class="bp-solid" x="152" y="122" width="72" height="8" rx="3" />
+  <path class="bp-solid" d="M124 138 C124 130 150 126 188 126 C226 126 252 130 252 138 L252 156 C252 164 226 168 188 168 C150 168 124 164 124 156 Z" />
+  <path class="bp-solid" d="M176 172 L200 172 L200 306 L176 306 Z" />
+
+  <!-- the thread, and the blade edge, at a larger scale -->
+  <path class="bp-edge" d="M176 200 L200 200 M176 214 L200 214 M176 228 L200 228" />
+  <path class="bp-edge" d="M252 122 L296 118 L296 134 L252 130" />
+
+  <!-- safety bar teeth under the base plate -->
+  <path class="bp-edge" d="M132 168 L132 176 M152 168 L152 176 M172 168 L172 176 M192 168 L192 176 M212 168 L212 176 M232 168 L232 176 M248 168 L248 176" />
+
+  <!-- the second head: a single fixed-angle block -->
+  <path class="bp-solid" d="M394 100 C394 84 424 74 468 74 C512 74 542 84 542 100 L542 126 C542 142 512 152 468 152 C424 152 394 142 394 126 Z" />
+  <rect class="bp-solid" x="436" y="156" width="64" height="10" rx="4" />
+  <path class="bp-solid" d="M452 170 L484 170 L484 306 L452 306 Z" />
+
+  <!-- blade held at thirty degrees, drawn as an angle -->
+  <path class="bp-edge" d="M468 74 L512 20 M468 74 L536 60" />
+  <path class="bp-hidden" d="M468 74 L500 42" />
+
+  <!-- blade gap, drawn as two parallel lines -->
+  <path class="bp-edge" d="M400 126 L536 126" />
+</Wireframe>

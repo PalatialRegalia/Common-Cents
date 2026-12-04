@@ -5,127 +5,15 @@
       "date": "2026-12-04",
       "kind": "note",
       "targetType": "site",
-      "targetId": "fallen-idols",
-      "summary": "New section: Fallen idols. A brand appears only when the old written promise and the new one are each documented, and a date is printed when a change was actually announced. First two entries: L.L.Bean, whose unlimited satisfaction guarantee became a one-year, receipt-required policy in February 2018, and Red Oxx, where the 'No Bull' sentence survives while the terms around it now include customer-paid inbound shipping and repairs of up to 90 days. Osprey was checked and left out: its own page still promises 'any reason, any product, any era'."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "score",
-      "targetType": "niche",
-      "targetId": "hunting-hiking-binoculars",
-      "summary": "Third binocular sourced: Vortex Crossfire HD 10x42 at $229.99, ranked second. It carries the same VIP lifetime warranty as the $329.99 Diamondback, publishes its weight (23.0 oz) and field of view (6.2°, 325 ft at 1,000 yd), and is 1.7 oz heavier. Its chassis material is unpublished, so durability is a dash on both Vortex rows and the page says why. The Bushnell R3 drops to third."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "note",
-      "targetType": "site",
-      "targetId": "prices",
-      "summary": "Stock and retirement are now reported rather than inferred. The Zojirushi SJ-TG10 was out of stock at the 4 Dec check and the record now says so; the Malkoff MDX2 has been out since 30 Nov, so both are flagged in their verdict boxes with the cheaper in-stock alternative named. The price checker now stops the run when a store marks a product discontinued, which makes the remove-and-re-rank rule enforced by the tool. No product in the catalogue is currently discontinued, and a false 'discontinued' note for the Eagle Creek Cargo Hauler 40L was corrected: that bag is live at $149, and the $104.30 listing is a separate legacy colourway."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "note",
-      "targetType": "site",
       "targetId": "niches",
-      "summary": "Every niche now names a buy-it-for-life pick in its frontmatter: the product whose case is materials, construction or a parts counter rather than the longest warranty. It renders as a row in the verdict box and as a tag in the comparison table and the narrow-screen detail block, and the build fails if the id is not a ranked product in that niche. Where the lifetime pick is also the best or cheaper pick, that row carries the tag instead of a duplicate being printed."
+      "summary": "Every niche with a best pick and a cheaper pick now prints a lifetime-cost table: the best pick paid for once and replaced on its warranty, against the cheaper pick bought again at full price. It runs on the dated prices already on the page, and the rows are cheaper units used up rather than years, so no lifespan is predicted."
     },
     {
       "date": "2026-12-04",
       "kind": "score",
       "targetType": "niche",
-      "targetId": "leather-belt",
-      "summary": "Third belt sourced and the order rewritten. Hanks' Everyday Work Belt at $89.00 now ranks first, ahead of the $159.00 Montana it sits beside in the same catalogue and the $99.00 Saddleback. All three carry a hundred-year warranty, so the century is the floor rather than the argument, and the top pick is decided on hide thickness and screwed hardware at a dated price instead of on warranty wording. The Saddleback stays the lifetime pick as the thickest single hide with no second layer."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "score",
-      "targetType": "niche",
-      "targetId": "small-protective-case",
-      "summary": "Third case sourced: NANUK 903 at $39.95, ranked second. It publishes IP6X for dust and IPX7 for water as two ratings, adds a MIL-STD-810F immersion test and carries the only written lifetime warranty in the niche. It ranks below the Pelican 1200 on interior volume alone — 0.065 ft³ against 0.16 ft³ — and becomes the cheaper pick and the lifetime pick. New brand page: NANUK."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "score",
-      "targetType": "niche",
-      "targetId": "water-filter",
-      "summary": "Third filter sourced: Sawyer Squeeze at $45.99, ranked second and cheaper than both other systems. It carries a genuine lifetime warranty with published conditions — the filter is covered, freezing after wetting voids it, physical damage is excluded — but no rated volume, so it cannot take first place from the 2,000-litre LifeStraw. Its replacement filter costs $84.95, nearly twice the whole system. New brand page: Sawyer."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "score",
-      "targetType": "niche",
-      "targetId": "headlamp",
-      "summary": "Third light sourced: Fenix HL18R-T V2.0 at $54.95, ranked second. It has the brightest beam here at 800 lumens, IP66, a one-metre impact rating and a replaceable 1900 mAh pack that also takes three AAA cells, so the Black Diamond Spot drops to third. It stays below the HM50R because its per-level runtime table did not surface as recoverable text, and hours are the claim this niche ranks on."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "score",
-      "targetType": "niche",
-      "targetId": "camp-stove",
-      "summary": "Third stove sourced: MSR PocketRocket Deluxe at $84.95, ranked third. The pressure regulator and piezo igniter are real advantages in the cold, and neither part is replaceable, so the $49.95 PocketRocket 2 keeps second place on value and the WhisperLite keeps first on a parts counter."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "score",
-      "targetType": "niche",
-      "targetId": "cast-iron-skillet",
-      "summary": "Third pan sourced: Lodge Blacklock 12 in at $80.00, ranked third between the $34.90 Lodge and the $175 Stargazer. It is a different casting — lighter, triple-seasoned — and its weight is unpublished, so the weight row is a dash for the same reason the Stargazer's is."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "note",
-      "targetType": "niche",
-      "targetId": "water-filter",
-      "summary": "New niche: water filters. LifeStraw's Peak Series gravity system at $95.95 ranks first over Grayl's GeoPress at $99.95 because its membrane is rated at 2,000 litres and the GeoPress cartridge has no published volume at all. The purifier keeps the best warranty on the site at ten years, but the part that wears has no published life and its $29.95 replacement was out of stock in every colourway."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "note",
-      "targetType": "niche",
-      "targetId": "camp-stove",
-      "summary": "New niche: camp stoves, compared inside one maker so the fuel system is the only variable. MSR's WhisperLite at $139.95 ranks first over the PocketRocket 2 at $49.95 because the maker sells its pump at $56.95, its plunger at $6.95 and a service kit at $51.95, while the canister stove has no parts listing and burns a canister that cannot be refilled."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "note",
-      "targetType": "niche",
-      "targetId": "leather-belt",
-      "summary": "New niche: leather belts, where both candidates promise a hundred years. Hanks' Montana Bison Double Layer at $159.00 ranks above Saddleback's Old Bull at $99.00 because its warranty answers what the other leaves open — it transfers to an heir, covers buckle failure, and states its rules on punching holes — and because Chicago screws make the buckle a part the owner can change."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "note",
-      "targetType": "niche",
-      "targetId": "raw-denim-jeans",
-      "summary": "New niche: raw denim jeans. Left Field's Smokestack 18 oz at $325.00 ranks first over 3sixteen's CS-100xk at $290.00, on the one thing either brand publishes about the years after the sale: Left Field sells chainstitch hemming at $10 and darning at $0.00 as products, while 3sixteen offers no repair channel and its FAQ tells owners to repair holes early and themselves."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "note",
-      "targetType": "niche",
-      "targetId": "resolable-work-boot",
-      "summary": "New niche: resolable work boots. Nick's BuilderPro at $634 ranks first over White's Original Smokejumper at $775, and the reason is written down on both sides: Nick's publishes a $339 rebuild — outsole, midsole and lowers removed, tongue replaced, eligibility rules printed — and publishes no warranty at all, while White's publishes a one-year warranty and quotes the rebuild only after an assessment in Spokane."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "note",
-      "targetType": "niche",
-      "targetId": "headlamp",
-      "summary": "New niche: headlamps, compared at the same $59.95 — the Fenix HM50R V2.0 at 700 lumens with a published runtime at every level, IP68 and a cell sold separately for $10.95 to $12.95, against the Black Diamond Spot at 450 lumens, IPX7 and dual-fuel AAA. The Fenix ranks first on runtimes, ingress rating and warranty; the Spot wins the power supply, because AAA cells are sold everywhere."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "note",
-      "targetType": "niche",
-      "targetId": "burr-coffee-grinder",
-      "summary": "New niche: electric burr grinders. The Fellow Opus 2 at $199.95 ranks first over the Timemore Bricks 01s at $279.00, and it is the cheaper machine: Fellow publishes the 48 mm burr and sells inner and outer burrs at $20 each, while Timemore publishes neither the burr diameter nor the motor power and sells no part for this model."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "score",
-      "targetType": "niche",
-      "targetId": "daypacks",
-      "summary": "Second pack sourced: Kelty Asher 24 at $89.95 against the Osprey Daylite Plus at $85.00. It ranks second — 100 g heavier, seven exterior pockets against a shove-it front, and a lifetime warranty that covers manufacturing defects rather than damaged fabric. Durability now scores 3 for both, with the reason for the flat row recorded."
+      "targetId": "traditional-folding-hunter",
+      "summary": "Second knife sourced: Case Folding Hunter at $155.99, the two-bladed slip joint against the Buck 110's lockback. The niche's job sentence now covers both patterns instead of the lockback alone. The Case ranks second: carbon steel that Case says must be oiled, a joint held by spring tension, and a written warranty that runs for the life of the owner rather than the life of the knife."
     },
     {
       "date": "2026-12-04",
@@ -138,43 +26,211 @@
       "date": "2026-12-04",
       "kind": "score",
       "targetType": "niche",
-      "targetId": "traditional-folding-hunter",
-      "summary": "Second knife sourced: Case Folding Hunter at $155.99, the two-bladed slip joint against the Buck 110's lockback. The niche's job sentence now covers both patterns instead of the lockback alone. The Case ranks second: carbon steel that Case says must be oiled, a joint held by spring tension, and a written warranty that runs for the life of the owner rather than the life of the knife."
+      "targetId": "daypacks",
+      "summary": "Second pack sourced: Kelty Asher 24 at $89.95 against the Osprey Daylite Plus at $85.00. It ranks second — 100 g heavier, seven exterior pockets against a shove-it front, and a lifetime warranty that covers manufacturing defects rather than damaged fabric. Durability now scores 3 for both, with the reason for the flat row recorded."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "burr-coffee-grinder",
+      "summary": "New niche: electric burr grinders. The Fellow Opus 2 at $199.95 ranks first over the Timemore Bricks 01s at $279.00, and it is the cheaper machine: Fellow publishes the 48 mm burr and sells inner and outer burrs at $20 each, while Timemore publishes neither the burr diameter nor the motor power and sells no part for this model."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "headlamp",
+      "summary": "New niche: headlamps, compared at the same $59.95 — the Fenix HM50R V2.0 at 700 lumens with a published runtime at every level, IP68 and a cell sold separately for $10.95 to $12.95, against the Black Diamond Spot at 450 lumens, IPX7 and dual-fuel AAA. The Fenix ranks first on runtimes, ingress rating and warranty; the Spot wins the power supply, because AAA cells are sold everywhere."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "resolable-work-boot",
+      "summary": "New niche: resolable work boots. Nick's BuilderPro at $634 ranks first over White's Original Smokejumper at $775, and the reason is written down on both sides: Nick's publishes a $339 rebuild — outsole, midsole and lowers removed, tongue replaced, eligibility rules printed — and publishes no warranty at all, while White's publishes a one-year warranty and quotes the rebuild only after an assessment in Spokane."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "raw-denim-jeans",
+      "summary": "New niche: raw denim jeans. Left Field's Smokestack 18 oz at $325.00 ranks first over 3sixteen's CS-100xk at $290.00, on the one thing either brand publishes about the years after the sale: Left Field sells chainstitch hemming at $10 and darning at $0.00 as products, while 3sixteen offers no repair channel and its FAQ tells owners to repair holes early and themselves."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "leather-belt",
+      "summary": "New niche: leather belts, where both candidates promise a hundred years. Hanks' Montana Bison Double Layer at $159.00 ranks above Saddleback's Old Bull at $99.00 because its warranty answers what the other leaves open — it transfers to an heir, covers buckle failure, and states its rules on punching holes — and because Chicago screws make the buckle a part the owner can change."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "camp-stove",
+      "summary": "New niche: camp stoves, compared inside one maker so the fuel system is the only variable. MSR's WhisperLite at $139.95 ranks first over the PocketRocket 2 at $49.95 because the maker sells its pump at $56.95, its plunger at $6.95 and a service kit at $51.95, while the canister stove has no parts listing and burns a canister that cannot be refilled."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "water-filter",
+      "summary": "New niche: water filters. LifeStraw's Peak Series gravity system at $95.95 ranks first over Grayl's GeoPress at $99.95 because its membrane is rated at 2,000 litres and the GeoPress cartridge has no published volume at all. The purifier keeps the best warranty on the site at ten years, but the part that wears has no published life and its $29.95 replacement was out of stock in every colourway."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "cast-iron-skillet",
+      "summary": "Third pan sourced: Lodge Blacklock 12 in at $80.00, ranked third between the $34.90 Lodge and the $175 Stargazer. It is a different casting — lighter, triple-seasoned — and its weight is unpublished, so the weight row is a dash for the same reason the Stargazer's is."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "camp-stove",
+      "summary": "Third stove sourced: MSR PocketRocket Deluxe at $84.95, ranked third. The pressure regulator and piezo igniter are real advantages in the cold, and neither part is replaceable, so the $49.95 PocketRocket 2 keeps second place on value and the WhisperLite keeps first on a parts counter."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "headlamp",
+      "summary": "Third light sourced: Fenix HL18R-T V2.0 at $54.95, ranked second. It has the brightest beam here at 800 lumens, IP66, a one-metre impact rating and a replaceable 1900 mAh pack that also takes three AAA cells, so the Black Diamond Spot drops to third. It stays below the HM50R because its per-level runtime table did not surface as recoverable text, and hours are the claim this niche ranks on."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "water-filter",
+      "summary": "Third filter sourced: Sawyer Squeeze at $45.99, ranked second and cheaper than both other systems. It carries a genuine lifetime warranty with published conditions — the filter is covered, freezing after wetting voids it, physical damage is excluded — but no rated volume, so it cannot take first place from the 2,000-litre LifeStraw. Its replacement filter costs $84.95, nearly twice the whole system. New brand page: Sawyer."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "small-protective-case",
+      "summary": "Third case sourced: NANUK 903 at $39.95, ranked second. It publishes IP6X for dust and IPX7 for water as two ratings, adds a MIL-STD-810F immersion test and carries the only written lifetime warranty in the niche. It ranks below the Pelican 1200 on interior volume alone — 0.065 ft³ against 0.16 ft³ — and becomes the cheaper pick and the lifetime pick. New brand page: NANUK."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "leather-belt",
+      "summary": "Third belt sourced and the order rewritten. Hanks' Everyday Work Belt at $89.00 now ranks first, ahead of the $159.00 Montana it sits beside in the same catalogue and the $99.00 Saddleback. All three carry a hundred-year warranty, so the century is the floor rather than the argument, and the top pick is decided on hide thickness and screwed hardware at a dated price instead of on warranty wording. The Saddleback stays the lifetime pick as the thickest single hide with no second layer."
     },
     {
       "date": "2026-12-04",
       "kind": "note",
       "targetType": "site",
       "targetId": "niches",
-      "summary": "Every niche with a best pick and a cheaper pick now prints a lifetime-cost table: the best pick paid for once and replaced on its warranty, against the cheaper pick bought again at full price. It runs on the dated prices already on the page, and the rows are cheaper units used up rather than years, so no lifespan is predicted."
+      "summary": "Every niche now names a buy-it-for-life pick in its frontmatter: the product whose case is materials, construction or a parts counter rather than the longest warranty. It renders as a row in the verdict box and as a tag in the comparison table and the narrow-screen detail block, and the build fails if the id is not a ranked product in that niche. Where the lifetime pick is also the best or cheaper pick, that row carries the tag instead of a duplicate being printed."
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "kind": "note",
       "targetType": "site",
-      "targetId": "methodology",
-      "summary": "Every niche now carries a wireframe in the page's negative space: a hairline construction drawing, unlabelled and decorative, set behind the opening text. It annotates nothing, so it is hidden from assistive technology and dropped on narrow screens and in print."
+      "targetId": "prices",
+      "summary": "Stock and retirement are now reported rather than inferred. The Zojirushi SJ-TG10 was out of stock at the 4 Dec check and the record now says so; the Malkoff MDX2 has been out since 30 Nov, so both are flagged in their verdict boxes with the cheaper in-stock alternative named. The price checker now stops the run when a store marks a product discontinued, which makes the remove-and-re-rank rule enforced by the tool. No product in the catalogue is currently discontinued, and a false 'discontinued' note for the Eagle Creek Cargo Hauler 40L was corrected: that bag is live at $149, and the $104.30 listing is a separate legacy colourway."
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "kind": "score",
       "targetType": "niche",
-      "targetId": "carry-all-rucksack",
-      "summary": "Second pack sourced: Mystery Ranch 2 Day Assault at $249.00, $146 below the GORUCK GR1. It ranks second because its warranty could not be verified at all, and this niche has a warranty axis."
+      "targetId": "hunting-hiking-binoculars",
+      "summary": "Third binocular sourced: Vortex Crossfire HD 10x42 at $229.99, ranked second. It carries the same VIP lifetime warranty as the $329.99 Diamondback, publishes its weight (23.0 oz) and field of view (6.2°, 325 ft at 1,000 yd), and is 1.7 oz heavier. Its chassis material is unpublished, so durability is a dash on both Vortex rows and the page says why. The Bushnell R3 drops to third."
     },
     {
-      "date": "2026-12-02",
-      "kind": "score",
-      "targetType": "niche",
-      "targetId": "edc-flashlight",
-      "summary": "Second light sourced: Fenix PD36R V2.0 at $99.95 with five years of free repair. It ranks second to the Malkoff because the niche is about a light that always turns on, and it has more parts that can stop it. Whether its driver is potted is not published."
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "site",
+      "targetId": "fallen-idols",
+      "summary": "New section: Fallen idols. A brand appears only when the old written promise and the new one are each documented, and a date is printed when a change was actually announced. First two entries: L.L.Bean, whose unlimited satisfaction guarantee became a one-year, receipt-required policy in February 2018, and Red Oxx, where the 'No Bull' sentence survives while the terms around it now include customer-paid inbound shipping and repairs of up to 90 days. Osprey was checked and left out: its own page still promises 'any reason, any product, any era'."
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "kind": "note",
       "targetType": "niche",
-      "targetId": "cast-iron-skillet",
-      "summary": "New niche: 12-inch cast iron. Lodge at $34.90 on sale against Stargazer at $175.00. Stargazer publishes no pan weight, so the weight axis is blank for it and the cheaper pan ranks first on verified specifications."
+      "targetId": "sleeping-pad",
+      "summary": "New niche: sleeping pads. The Therm-a-Rest NeoAir XLite NXT at $209.95 ranks first over NEMO's Tensor All-Season at $164.95, and the order turns on one part: a WingLock valve is sold as a $16.95 kit with a fitting video, while NEMO sells pads rather than spares and quotes a repair at four to six weeks with the owner paying carriage. The NEMO is the better pad on paper — R 5.4 against 4.5, 3.5 in thick against 3, a 40D bottom and $45 cheaper on its current sale — and the page says so."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "trekking-poles",
+      "summary": "New niche: trekking poles. Black Diamond's Alpine Carbon Cork at $229.95 ranks first over Mountainsmith's Andesite NEO at $119.95, and the order turns on what each brand will sell when the lock fails: a FlickLock lever is $8.95 and a carbon middle section with the lever fitted is $18.95, while Mountainsmith lists tips and baskets at $5.95 and no lock or shaft at all, and publishes no warranty term. The NEO is 160 g lighter, $110 cheaper and in stock, and the page says so."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "brand",
+      "targetId": "lodge",
+      "summary": "Lodge's warranty was located after being recorded as missing: the Made Right limited lifetime warranty, with separate provisions for enameled cast iron, a void list, an address and postage at Lodge's expense. The brand page and the cast-iron skillet entry now carry it instead of the earlier 'not located' note."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "enamelled-dutch-oven",
+      "summary": "New niche: enamelled Dutch ovens. Lodge's 7.5 quart at $99.90 ranks first over Tramontina's 7 quart at $59.95 on the failure that ends this pot: Lodge's Made Right warranty names enamel that chips during normal cooking, prints the acts that void it, and pays return postage, while Tramontina's lifetime promise is one sentence with no exclusions, form or address."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "kitchen-knife-sharpener",
+      "summary": "New niche: kitchen knife sharpeners. Work Sharp's Precision Adjust ELITE at $149.95 ranks first over Spyderco's Sharpmaker at $127.00 for a repeatable angle — 15 to 30 degrees in one-degree steps with six abrasives and a strop, against two angles cut into a plastic base. The Sharpmaker is cheaper to run, simpler, and the better buy for most kitchens; the page says so under the pick."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "bifold-wallet",
+      "summary": "New niche: bifold wallets. Popov's Traditional Bifold at $169 ranks first over Saddleback's Medium Bifold at $89, and both are full-grain leather. Only Popov names its waxed Tiger thread, its hand saddle stitch and its burnished edges, and only Popov states that it pays the postage on a lifetime claim; Saddleback's hundred-year warranty does not say who pays."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "edc-pen",
+      "summary": "New niche: EDC pens. Big Idea's Bolt Action at $100 ranks first over Tactile Turn's titanium Bolt Action at $99 because the refill is the part that runs out and its body adapts to a published, tested list of cartridges, while the other ties each of its three lengths to one named refill. The Tactile Turn has fewer parts, is machined in the United States and is a dollar cheaper, and the page says so."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "double-edge-razor",
+      "summary": "New niche, and the first from Tier C: double-edge safety razors. Rockwell's 6S at $120 ranks first over Henson's AL13 at $89 — 316L stainless and six blade gaps against a 37 g aluminium head at one fixed angle. Both take the same pharmacy blades, so the head is the whole purchase. Henson's warranty is the better document and the worse news: it names drops, dents, coating wear and rust as excluded and states that no spare parts are sold."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "site",
+      "targetId": "niches",
+      "summary": "Every niche now names a budget pick beside the top pick: the best option a noticeable step cheaper, with one sentence under it stating what it gives up — the material, the craft, the warranty or the parts counter. Twenty-one niches name one; the other nine record why there is none, because the pick is already the cheapest thing sourced or the two products cost the same. A budget pick that is not cheaper than the pick now fails the build. The comparison table behind the two picks keeps the rest of the field, up to five more products."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "garden-pruners",
+      "summary": "New niche: garden pruners. Felco's 2 at $76.90 ranks first over Corona's BP-6250 at $59.91 on the parts list: a blade at $17.40, a coated blade at $23.60, springs and screws sold by number, a lifetime warranty on the forged aluminium and a named exclusion for a blade jammed in hard wood. Corona sells a replaceable, resharpenable blade and a parts finder keyed to the model, but its warranty is 'one year or lifetime, depending on the tool' without saying which."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "umbrella",
+      "summary": "New niche, from Tier C: umbrellas. Davek's Solo at $115.00 ranks first over its own Mini at $65.00 and Blunt's Metro at $119.00. The finding is that the guarantee does not shrink with the price — the $65 pocket umbrella carries the same lifetime cover as the flagship, so the $50 buys three inches of canopy, three of the nine ribs and an automatic opening. Blunt is third on the construction argument, a canopy that spins on its core, and a two-year warranty."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "daypacks",
+      "summary": "The Osprey Daylite Plus is now scored and ranked. Its fabric is verified as 600D recycled polyester with a PFAS-free DWR, weight 0.61 kg, capacity 20 L — the gap that kept this page an unscored stub."
     },
     {
       "date": "2026-12-02",
@@ -185,38 +241,45 @@
     },
     {
       "date": "2026-12-02",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "cast-iron-skillet",
+      "summary": "New niche: 12-inch cast iron. Lodge at $34.90 on sale against Stargazer at $175.00. Stargazer publishes no pan weight, so the weight axis is blank for it and the cheaper pan ranks first on verified specifications."
+    },
+    {
+      "date": "2026-12-02",
       "kind": "score",
       "targetType": "niche",
-      "targetId": "daypacks",
-      "summary": "The Osprey Daylite Plus is now scored and ranked. Its fabric is verified as 600D recycled polyester with a PFAS-free DWR, weight 0.61 kg, capacity 20 L — the gap that kept this page an unscored stub."
+      "targetId": "edc-flashlight",
+      "summary": "Second light sourced: Fenix PD36R V2.0 at $99.95 with five years of free repair. It ranks second to the Malkoff because the niche is about a light that always turns on, and it has more parts that can stop it. Whether its driver is potted is not published."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "carry-all-rucksack",
+      "summary": "Second pack sourced: Mystery Ranch 2 Day Assault at $249.00, $146 below the GORUCK GR1. It ranks second because its warranty could not be verified at all, and this niche has a warranty axis."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "note",
+      "targetType": "site",
+      "targetId": "methodology",
+      "summary": "Every niche now carries a wireframe in the page's negative space: a hairline construction drawing, unlabelled and decorative, set behind the opening text. It annotates nothing, so it is hidden from assistive technology and dropped on narrow screens and in print."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "note",
+      "targetType": "product",
+      "targetId": "kleankanteen-27oz",
+      "summary": "Klean Kanteen no longer sells a 32 oz hot-capable insulated bottle: the Chug and Twist caps are specified for cold or neutral liquids only, and the loop-cap version is 64 oz. Recorded so the hot-drink niche does not gain a false candidate."
     },
     {
       "date": "2026-12-01",
       "kind": "score",
       "targetType": "niche",
-      "targetId": "hard-use-camp-knife",
-      "summary": "Second knife sourced: Gerber StrongArm at $87.99 (full tang 420HC, made in USA). The ESEE-4 is now ranked rather than unranked, and the niche finally compares carbon steel against stainless."
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "score",
-      "targetType": "niche",
-      "targetId": "pocket-multitool-knife",
-      "summary": "Second tool sourced: Leatherman Wingman at $49.95 with a 25-year warranty that names the postage rule. It ranks second to the Huntsman because it has no saw, despite the stronger policy."
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "score",
-      "targetType": "niche",
-      "targetId": "pocket-pliers",
-      "summary": "Second plier sourced: Knipex Cobra 125 mm at $34.27, $1.55 more than the XS and wider-opening. It takes first place on capacity; the XS becomes the cheaper pick."
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "score",
-      "targetType": "niche",
-      "targetId": "trail-water-bottle",
-      "summary": "Second bottle sourced: Klean Kanteen 27oz single-wall at $16.46, verified at 213.6 g. Steel now ranks first on longevity; the Nalgene drops to second on price and weight."
+      "targetId": "hiking-socks",
+      "summary": "Second sock sourced: Point6 Essential Medium Crew at $26.00 — identical price to the Darn Tough 1466. Darn Tough keeps first place because its claim process and exclusions are published; Point6 states a lifetime guarantee without one."
     },
     {
       "date": "2026-12-01",
@@ -229,57 +292,50 @@
       "date": "2026-12-01",
       "kind": "score",
       "targetType": "niche",
-      "targetId": "hiking-socks",
-      "summary": "Second sock sourced: Point6 Essential Medium Crew at $26.00 — identical price to the Darn Tough 1466. Darn Tough keeps first place because its claim process and exclusions are published; Point6 states a lifetime guarantee without one."
+      "targetId": "trail-water-bottle",
+      "summary": "Second bottle sourced: Klean Kanteen 27oz single-wall at $16.46, verified at 213.6 g. Steel now ranks first on longevity; the Nalgene drops to second on price and weight."
     },
     {
       "date": "2026-12-01",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "pocket-pliers",
+      "summary": "Second plier sourced: Knipex Cobra 125 mm at $34.27, $1.55 more than the XS and wider-opening. It takes first place on capacity; the XS becomes the cheaper pick."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "pocket-multitool-knife",
+      "summary": "Second tool sourced: Leatherman Wingman at $49.95 with a 25-year warranty that names the postage rule. It ranks second to the Huntsman because it has no saw, despite the stronger policy."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "hard-use-camp-knife",
+      "summary": "Second knife sourced: Gerber StrongArm at $87.99 (full tang 420HC, made in USA). The ESEE-4 is now ranked rather than unranked, and the niche finally compares carbon steel against stainless."
+    },
+    {
+      "date": "2026-11-30",
       "kind": "note",
-      "targetType": "product",
-      "targetId": "kleankanteen-27oz",
-      "summary": "Klean Kanteen no longer sells a 32 oz hot-capable insulated bottle: the Chug and Twist caps are specified for cold or neutral liquids only, and the loop-cap version is 64 oz. Recorded so the hot-drink niche does not gain a false candidate."
+      "targetType": "site",
+      "targetId": "methodology",
+      "summary": "Prices moved into a dated observation log. Every figure on the site now carries the date it was checked and the variant it belongs to."
     },
     {
       "date": "2026-11-30",
-      "kind": "price",
-      "targetType": "product",
-      "targetId": "buck-110",
-      "summary": "Price corrected from $120 to $89.99. The $120 figure belongs to custom-knife-shop builds, not SKU 0110BRS-B (ebony handle, brass bolsters, 420HC)."
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "price",
-      "targetType": "product",
-      "targetId": "redoxx-air-boss",
-      "summary": "The $255 secondary-source figure is replaced by $385.00 from Red Oxx's own listing."
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "price",
-      "targetType": "product",
-      "targetId": "malkoff-mdx2-m61",
-      "summary": "The $170–$188 range is replaced by $194.99. Every M61 configuration read as out of stock at check."
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "price",
-      "targetType": "product",
-      "targetId": "zippo-armor-brass",
-      "summary": "Armor Brushed Brass is $22.46, not the $28–$30 previously carried. Armor Brushed Chrome is a different product at $18.71."
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "price",
-      "targetType": "product",
-      "targetId": "nalgene-32oz",
-      "summary": "$12.74 current, discounted from a $16.99 list price. The earlier 'about $17' matched the list price, not the price you pay today."
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "price",
+      "kind": "score",
       "targetType": "product",
       "targetId": "pelican-1200",
-      "summary": "$67.96 on sale from $79.95. Empty, foam and divider versions are separate SKUs."
+      "summary": "Weather resistance is now scored instead of n/a: Pelican states an IP67 rating for the 1200."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "stanley-classic-1qt",
+      "summary": "$29.25 for Hammertone Green and Black 2.0, $39.00 for the other two colours. All four were out of stock."
     },
     {
       "date": "2026-11-30",
@@ -292,22 +348,43 @@
       "date": "2026-11-30",
       "kind": "price",
       "targetType": "product",
-      "targetId": "stanley-classic-1qt",
-      "summary": "$29.25 for Hammertone Green and Black 2.0, $39.00 for the other two colours. All four were out of stock."
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "score",
-      "targetType": "product",
       "targetId": "pelican-1200",
-      "summary": "Weather resistance is now scored instead of n/a: Pelican states an IP67 rating for the 1200."
+      "summary": "$67.96 on sale from $79.95. Empty, foam and divider versions are separate SKUs."
     },
     {
       "date": "2026-11-30",
-      "kind": "note",
-      "targetType": "site",
-      "targetId": "methodology",
-      "summary": "Prices moved into a dated observation log. Every figure on the site now carries the date it was checked and the variant it belongs to."
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "nalgene-32oz",
+      "summary": "$12.74 current, discounted from a $16.99 list price. The earlier 'about $17' matched the list price, not the price you pay today."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "zippo-armor-brass",
+      "summary": "Armor Brushed Brass is $22.46, not the $28–$30 previously carried. Armor Brushed Chrome is a different product at $18.71."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "malkoff-mdx2-m61",
+      "summary": "The $170–$188 range is replaced by $194.99. Every M61 configuration read as out of stock at check."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "redoxx-air-boss",
+      "summary": "The $255 secondary-source figure is replaced by $385.00 from Red Oxx's own listing."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "price",
+      "targetType": "product",
+      "targetId": "buck-110",
+      "summary": "Price corrected from $120 to $89.99. The $120 figure belongs to custom-knife-shop builds, not SKU 0110BRS-B (ebony handle, brass bolsters, 420HC)."
     }
   ]
 }

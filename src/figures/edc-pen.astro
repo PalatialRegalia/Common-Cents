@@ -1,0 +1,32 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- pen, side on: barrel, bolt slot and knob, clip, tip -->
+  <path class="bp-solid" d="M112 176 C112 166 120 160 132 160 L404 160 C416 160 424 166 424 176 L424 208 C424 218 416 224 404 224 L132 224 C120 224 112 218 112 208 Z" />
+  <path class="bp-solid" d="M424 168 L470 178 L470 206 L424 216 Z" />
+  <path class="bp-edge" d="M300 168 L392 168" />
+  <rect class="bp-solid" x="356" y="152" width="18" height="14" rx="5" />
+
+  <!-- clip -->
+  <path class="bp-edge" d="M132 160 C132 138 168 138 168 160" />
+
+  <!-- the crown at the back -->
+  <rect class="bp-solid" x="96" y="168" width="16" height="48" rx="6" />
+
+  <!-- a refill beside it, longer than the barrel -->
+  <path class="bp-solid" d="M112 300 L448 300 L448 314 L112 314 Z" />
+  <path class="bp-solid" d="M448 296 L482 307 L448 318 Z" />
+  <path class="bp-edge" d="M160 300 L160 314" />
+
+  <!-- diameter comparison: two circles -->
+  <circle class="bp-solid" cx="556" cy="180" r="26" />
+  <circle class="bp-edge" cx="556" cy="180" r="3" />
+  <circle class="bp-solid" cx="628" cy="180" r="24" />
+  <circle class="bp-edge" cx="628" cy="180" r="3" />
+
+  <!-- bolt travel, drawn as an arrow along the slot -->
+  <path class="bp-edge" d="M556 240 L628 240" />
+  <path class="bp-edge" d="M556 240 L566 234 M556 240 L566 246" />
+</Wireframe>

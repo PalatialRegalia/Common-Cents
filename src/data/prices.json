@@ -1231,6 +1231,383 @@
           "note": "MSRP at Vortex's own site. The page also lists a Mossy Oak Bottomland version at $259.99 and an 8x42 at $209.99; those are different configurations."
         }
       ]
+    },
+    "thermarest-xlite-nxt": {
+      "currency": "USD",
+      "variant": "NeoAir XLite NXT, Regular (20 x 72 in), WingLock valve",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://cascadedesigns.com/products/neoair-xlite-nxt-sleeping-pad",
+        "variantMatch": "Regular",
+        "linkId": "thermarest-xlite-nxt"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 209.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Four sizes: Regular Short $199.95, Regular $209.95, Regular Wide $219.95, Large $239.95, all in stock at check. The storefront is Cascade Designs, which sells Therm-a-Rest in the same cart as MSR, SealLine, Platypus and PackTowl; thermarest.com redirects there."
+        }
+      ]
+    },
+    "nemo-tensor-all-season": {
+      "currency": "USD",
+      "variant": "Tensor All-Season, Regular (20 x 72 in), Laylow valve",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.nemoequipment.com/products/tensor-all-season-insulated-sleeping-pad",
+        "variantMatch": "Regular",
+        "linkId": "nemo-tensor-all-season"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 164.95,
+          "available": false,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "On sale: $164.95 against a $219.95 list price. Four sizes — Regular Mummy $149.95, Regular $164.95, Regular Wide $179.95, Long Wide $194.95 — and only the Long Wide was in stock at check, so this is the Regular's price on a day the Regular could not be bought."
+        }
+      ]
+    },
+    "blackdiamond-alpine-carbon-cork": {
+      "currency": "USD",
+      "variant": "Alpine Carbon Cork, Tundra, 100-130 cm, pair",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://blackdiamondequipment.com/products/alpine-carbon-cork-trekking-poles",
+        "variantMatch": "Tundra",
+        "linkId": "bd-alpine-carbon-cork"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 229.95,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "One variant, Tundra, at $229.95. Availability is left unrecorded because the two sources disagreed on the day: the product feed reported the variant available, while the product page showed Out of Stock and offered Notify Me When Available. The page also states the pole contains PFAS and cannot be shipped to California, New York or Colorado, and lists further states and Canada it cannot be shipped to."
+        }
+      ]
+    },
+    "mountainsmith-andesite-neo": {
+      "currency": "USD",
+      "variant": "Andesite NEO, Carbon, 66-134.5 cm, pair",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://mountainsmith.com/products/andesite-neo",
+        "variantMatch": "CARBON",
+        "linkId": "ms-andesite-neo"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 119.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "One colourway, CARBON, sold as a pair at $119.95 and in stock at check. The same store lists the other Mountainsmith poles — Halite 7075 $89.95, Tellurite 7075 OLS $64.95, Rhyolite 6061 $49.95, Trekker FX Lite $49.95, Boomstick $64.95 — so the cheaper models are aluminium rather than carbon."
+        }
+      ]
+    },
+    "lodge-enamel-7-5qt": {
+      "currency": "USD",
+      "variant": "7.5 Quart Essential Enamel Dutch Oven, Indigo",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.lodgecastiron.com/products/7-5-quart-enamel-dutch-oven",
+        "variantMatch": "7.5 QT / Indigo",
+        "linkId": "lodge-enamel-7-5qt"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 99.9,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Four colourways at $99.90: Indigo, Oyster and Ruby were in stock and Sandalwood was sold out at check. The 6 quart version is a separate listing at $89.90 and was out of stock."
+        }
+      ]
+    },
+    "tramontina-enamel-7qt": {
+      "currency": "USD",
+      "variant": "7 Quart Enameled Cast Iron Dutch Oven, Matte Sand",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.tramontina.com/products/7-quart-cast-iron-dutch-oven",
+        "variantMatch": "Matte Sand",
+        "linkId": "tramontina-enamel-7qt"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 59.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Two colourways, Matte Sand and Matte Navy, both $59.95 and both in stock. Despite the listing name, the product description calls this a porcelain-enamel coated oven rated to 450°F and hand-wash only."
+        }
+      ]
+    },
+    "worksharp-precision-adjust-elite": {
+      "currency": "USD",
+      "variant": "Precision Adjust ELITE, single configuration",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.worksharptools.com/products/precision-adjust-elite",
+        "linkId": "ws-precision-adjust-elite"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 149.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Replacement plates for the same system are listed separately at $8.95 and $9.95, and a set of O-rings at $3.95."
+        }
+      ]
+    },
+    "spyderco-sharpmaker": {
+      "currency": "USD",
+      "variant": "Tri-Angle Sharpmaker, with medium and fine stone sets",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.spyderco.com/products/tri-angle-sharpmaker%C2%AE",
+        "linkId": "spyderco-sharpmaker"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 127,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "A replacement stone set is sold as its own product for $20.00."
+        }
+      ]
+    },
+    "popov-traditional-bifold": {
+      "currency": "USD",
+      "variant": "Traditional Bifold, four colours",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://popovleather.com/products/traditional-bifold-leather-wallet",
+        "linkId": "popov-traditional-bifold"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 164,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "On sale: $164.00 against a $179.00 regular price, in four colours. The trifold is a separate listing at $199.00."
+        },
+        {
+          "on": "2026-12-04",
+          "amount": 169,
+          "method": "shopify-json (checked 2026-12-04)",
+          "available": true,
+          "note": "The $164.00 recorded earlier the same day no longer held: the sale ended between checks and the wallet came back at $169.00, which is what the page now shows. Both observations are kept because that is what happened."
+        }
+      ]
+    },
+    "saddleback-medium-bifold": {
+      "currency": "USD",
+      "variant": "Medium Bifold Wallet, four leather colours",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://saddlebackleather.com/products/medium-bifold-wallet",
+        "linkId": "saddleback-medium-bifold"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 89,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Four variants at $89.00. The Large Bifold is a separate product at $99.00 and the Slim Bifold at $79.00."
+        }
+      ]
+    },
+    "bigidea-bolt-action": {
+      "currency": "USD",
+      "variant": "Bolt Action Pen, Titanium Stonewashed",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://bigidesign.com/products/bolt-action-pen",
+        "variantMatch": "Titanium Stonewashed",
+        "linkId": "bigidea-bolt-action"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 100,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Four materials at $100 — titanium stonewashed, titanium DLC black, titanium raw, copper and brass — with a zirconium version at $250 sold out at check. A Schmidt MegaLine P950M refill is included."
+        }
+      ]
+    },
+    "tactileturn-bolt-action": {
+      "currency": "USD",
+      "variant": "Titanium Bolt Action Pen, Machined / Standard",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.tactileturn.com/products/bolt-action-pen",
+        "variantMatch": "Machined / Standard",
+        "linkId": "tactileturn-bolt-action"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 99,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Machined finish at $99 in Standard and Short, with the Mini sold out; Stonewashed is $119 and DLC $179. The Standard takes a Pilot G2 0.7 refill, the Short a Schmidt EasyFlow 9000."
+        }
+      ]
+    },
+    "rockwell-6s": {
+      "currency": "USD",
+      "variant": "6S, Matte Stainless Steel",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://rockwellrazors.com/products/rockwell-6s-adjustable-safety-razor",
+        "variantMatch": "Matte Stainless Steel",
+        "linkId": "rockwell-6s"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 120,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Matte stainless at $120 and black stainless at $150, both in stock. The 6C is a chrome version of the same geometry at $60 and the 2C a two-setting razor at $40."
+        }
+      ]
+    },
+    "henson-al13": {
+      "currency": "USD",
+      "variant": "AL13, aircraft aluminium, medium aggression",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://hensonshaving.com/products/henson-al13-in-aircraft-aluminum",
+        "linkId": "henson-al13"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 89,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "One variant at $89.00, in stock, with five blades included. The titanium Ti22 is a separate product at $300.00."
+        }
+      ]
+    },
+    "davek-solo": {
+      "currency": "USD",
+      "variant": "The Davek Solo, 43 in arc, five colourways",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://davekny.com/products/the-davek-solo-2",
+        "linkId": "davek-solo"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 115,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Five colourways at $115.00. The Elite and Duet are separate full-length models at $159.00, the Commuter at $95.00 and the Mini at $65.00."
+        }
+      ]
+    },
+    "davek-mini": {
+      "currency": "USD",
+      "variant": "The Davek Mini, 38 in arc, ten colourways",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://davekny.com/products/the-davek-mini",
+        "linkId": "davek-mini"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 65,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Ten colourways at $65.00, closed length 7 in, manual opening, 6-rib frame."
+        }
+      ]
+    },
+    "blunt-metro": {
+      "currency": "USD",
+      "variant": "Blunt Metro, Forest Green",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.bluntumbrellas.com/products/blunt-metro",
+        "variantMatch": "Forest Green",
+        "linkId": "blunt-metro"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 119,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Twelve colourways at $119.00; six were in stock at check, including Forest Green, and six were sold out, so this is the price of a colour you could actually buy."
+        }
+      ]
+    },
+    "felco-2": {
+      "currency": "USD",
+      "variant": "FELCO 2 pruning shears, 25 mm cut capacity",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.felco.com/products/felco-2",
+        "linkId": "felco-2"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 76.9,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "One variant at $76.90. Replacement blades are sold separately: a 2/3 blade at $17.40 and a coated 2/3 F-Tech blade at $23.60."
+        }
+      ]
+    },
+    "corona-bp-6250": {
+      "currency": "USD",
+      "variant": "Aluminum Bypass Pruner, 1 in cut capacity",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.coronatoolsusa.com/products/bp-6250",
+        "linkId": "corona-bp-6250"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 59.91,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "One variant at $59.91, in stock. The ClassicCUT bypass pruner is a separate model at $34.74 and the wood-handled gift-boxed pruner at $53.78."
+        }
+      ]
     }
   }
 }

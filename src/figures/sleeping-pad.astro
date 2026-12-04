@@ -1,0 +1,35 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- pad, seen from above: rounded rectangle with a tapered foot -->
+  <path class="bp-solid" d="M64 120 C64 96 84 84 112 84 L300 84 C328 84 348 96 348 120 L348 300 C348 326 326 340 296 340 L120 340 C90 340 64 326 64 300 Z" />
+
+  <!-- baffles running across the pad -->
+  <path class="bp-edge" d="M72 132 L340 132 M72 168 L340 168 M72 204 L340 204 M72 240 L340 240 M72 276 L340 276" />
+
+  <!-- the mummy taper at the foot -->
+  <path class="bp-hidden" d="M84 312 C160 300 250 300 328 312" />
+
+  <!-- the valve, drawn as a disc at the head end -->
+  <circle class="bp-solid" cx="316" cy="108" r="14" />
+  <circle class="bp-edge" cx="316" cy="108" r="6" />
+
+  <!-- pump sack: a bag with a collar, standing beside the pad -->
+  <path class="bp-solid" d="M436 168 C436 148 456 140 480 140 L560 140 C584 140 604 148 604 168 L604 316 C604 338 584 350 560 350 L480 350 C456 350 436 338 436 316 Z" />
+  <path class="bp-edge" d="M480 140 C480 120 560 120 560 140" />
+  <rect class="bp-solid" x="496" y="94" width="48" height="30" rx="8" />
+  <path class="bp-edge" d="M504 104 L536 104" />
+
+  <!-- the sack's mouth meeting the valve stem -->
+  <path class="bp-edge" d="M520 94 C520 74 372 60 332 96" />
+
+  <!-- cross-section: two fabrics and the film between them, at the right -->
+  <rect class="bp-solid" x="652" y="196" width="132" height="76" rx="6" />
+  <path class="bp-edge" d="M652 216 L784 216 M652 252 L784 252" />
+  <path class="bp-hidden" d="M662 224 C690 214 720 236 748 226 M662 244 C690 234 720 256 748 246" />
+
+  <!-- truss between the layers -->
+  <path class="bp-edge" d="M700 216 L716 252 M740 216 L724 252" />
+</Wireframe>

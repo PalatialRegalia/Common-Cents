@@ -1,0 +1,31 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- bypass pruner: two handles, pivot, curved blades meeting -->
+  <path class="bp-solid" d="M120 300 C150 268 186 236 216 214 L238 236 C208 258 174 290 148 322 Z" />
+  <path class="bp-solid" d="M168 340 C186 306 204 272 218 246 L242 262 C228 288 210 322 192 356 Z" />
+
+  <!-- the pivot -->
+  <circle class="bp-solid" cx="228" cy="228" r="12" />
+  <circle class="bp-edge" cx="228" cy="228" r="4" />
+
+  <!-- upper blade, curved hook -->
+  <path class="bp-solid" d="M238 220 C286 196 330 168 356 132 C360 152 344 176 316 196 C288 216 254 232 238 236 Z" />
+
+  <!-- lower blade meeting it -->
+  <path class="bp-solid" d="M240 240 C288 226 326 206 352 180 C350 200 330 220 300 234 C272 246 250 248 240 248 Z" />
+
+  <!-- spring between the handles -->
+  <path class="bp-edge" d="M176 300 C196 288 208 272 214 256" />
+  <path class="bp-edge" d="M188 306 C204 296 214 284 220 272" />
+
+  <!-- the blade edge, drawn as a hairline along the cut -->
+  <path class="bp-hidden" d="M256 232 C296 212 332 188 356 156" />
+
+  <!-- a detached blade, the part you buy -->
+  <path class="bp-solid" d="M470 150 C512 132 548 110 572 84 C574 100 560 118 536 132 C514 146 486 158 470 162 Z" />
+  <path class="bp-edge" d="M492 168 L520 156" />
+  <circle class="bp-edge" cx="486" cy="170" r="5" />
+</Wireframe>

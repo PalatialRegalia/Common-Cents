@@ -1,0 +1,33 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- guided system: base, upright, angle arm, clamp, knife -->
+  <path class="bp-solid" d="M96 336 L360 336 L360 362 L96 362 Z" />
+  <path class="bp-solid" d="M216 336 L232 336 L232 150 L216 150 Z" />
+  <path class="bp-edge" d="M232 190 C300 190 330 150 338 118" />
+  <circle class="bp-solid" cx="232" cy="190" r="8" />
+  <circle class="bp-solid" cx="232" cy="140" r="7" />
+
+  <!-- the knife in the clamp -->
+  <rect class="bp-solid" x="262" y="176" width="34" height="52" rx="6" />
+  <path class="bp-solid" d="M296 186 L416 172 L416 190 L296 200 Z" />
+
+  <!-- abrasive rod running down to the stone -->
+  <path class="bp-edge" d="M338 118 L338 96" />
+  <rect class="bp-solid" x="322" y="58" width="32" height="40" rx="8" />
+
+  <!-- the other system: V sticks in a base -->
+  <path class="bp-solid" d="M470 340 L672 340 L660 296 L482 296 Z" />
+  <path class="bp-solid" d="M520 296 L536 296 L586 128 L574 122 Z" />
+  <path class="bp-solid" d="M622 296 L606 296 L562 128 L574 122 Z" />
+  <circle class="bp-edge" cx="520" cy="286" r="6" />
+  <circle class="bp-edge" cx="622" cy="286" r="6" />
+
+  <!-- blade drawn vertical between the rods -->
+  <path class="bp-solid" d="M566 118 L578 118 L578 280 L566 280 Z" />
+
+  <!-- twenty-degree marks on the base -->
+  <path class="bp-hidden" d="M492 310 L512 310 M640 310 L660 310" />
+</Wireframe>

@@ -1,0 +1,33 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- pot body: a wide vessel with two handles -->
+  <path class="bp-solid" d="M96 168 C96 160 104 154 116 154 L404 154 C416 154 424 160 424 168 L424 258 C424 310 380 344 260 344 C140 344 96 310 96 258 Z" />
+  <path class="bp-edge" d="M96 176 L424 176" />
+
+  <!-- handles -->
+  <path class="bp-solid" d="M60 196 L96 196 L96 232 L60 232 C52 232 48 226 48 214 C48 202 52 196 60 196 Z" />
+  <path class="bp-solid" d="M424 196 L460 196 C468 196 472 202 472 214 C472 226 468 232 460 232 L424 232 Z" />
+
+  <!-- lid, domed, with a knob -->
+  <path class="bp-solid" d="M104 154 C104 96 176 68 260 68 C344 68 416 96 416 154 Z" />
+  <rect class="bp-solid" x="244" y="40" width="32" height="28" rx="10" />
+  <path class="bp-edge" d="M104 140 L416 140" />
+
+  <!-- condensation ridges inside the lid -->
+  <path class="bp-hidden" d="M140 124 C180 110 340 110 380 124 M164 108 C200 96 320 96 356 108" />
+
+  <!-- cross-section of the wall: iron, enamel, iron, enamel -->
+  <rect class="bp-solid" x="556" y="150" width="132" height="46" rx="4" />
+  <path class="bp-edge" d="M556 162 L688 162 M556 184 L688 184" />
+  <path class="bp-hidden" d="M566 150 L566 196 M578 150 L578 196 M662 150 L662 196 M674 150 L674 196" />
+
+  <!-- the chip: a notch in the inner enamel, drawn as a broken line -->
+  <path class="bp-edge" d="M600 162 L610 172 L604 180 L616 190" />
+
+  <!-- base ring -->
+  <path class="bp-edge" d="M140 344 L380 344" />
+  <path class="bp-edge" d="M556 220 C600 232 644 232 688 220" />
+</Wireframe>

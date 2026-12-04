@@ -1,0 +1,35 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- wallet, closed: two panels and a folded spine -->
+  <path class="bp-solid" d="M110 118 C110 108 118 102 130 102 L330 102 C342 102 350 108 350 118 L350 288 C350 298 342 304 330 304 L130 304 C118 304 110 298 110 288 Z" />
+  <path class="bp-edge" d="M230 102 L230 304" />
+
+  <!-- the bottom seam, saddle-stitched: two rows of dashes -->
+  <path class="bp-hidden" d="M126 284 L214 284 M246 284 L334 284" />
+  <path class="bp-edge" d="M126 268 L214 268 M246 268 L334 268" />
+
+  <!-- card slots, seen through the open panel -->
+  <path class="bp-edge" d="M138 130 L216 130 M138 152 L216 152 M138 174 L216 174" />
+  <path class="bp-edge" d="M244 130 L322 130 M244 152 L322 152 M244 174 L322 174" />
+
+  <!-- the billfold compartment -->
+  <path class="bp-edge" d="M138 214 L322 214" />
+  <path class="bp-hidden" d="M138 232 L322 232" />
+
+  <!-- thread spool and needle: what the stitch is made with -->
+  <circle class="bp-solid" cx="470" cy="150" r="26" />
+  <circle class="bp-edge" cx="470" cy="150" r="10" />
+  <path class="bp-edge" d="M496 150 C540 150 540 190 500 196" />
+
+  <!-- the seam in section: two leathers clamped, thread passing through -->
+  <rect class="bp-solid" x="430" y="250" width="60" height="14" rx="3" />
+  <rect class="bp-solid" x="430" y="276" width="60" height="14" rx="3" />
+  <path class="bp-edge" d="M444 244 L444 296 M470 244 L470 296 M492 244 L492 296" />
+
+  <!-- edges, burnished, drawn as a doubled line at the right -->
+  <path class="bp-edge" d="M530 250 L530 290" />
+  <path class="bp-hidden" d="M536 250 L536 290" />
+</Wireframe>

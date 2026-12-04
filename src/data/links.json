@@ -2,129 +2,1357 @@
   "_readme": "Every outbound URL lives here and nowhere else. `affiliate: true` entries are the only place an affiliate tag may appear, and today every tag is the placeholder aff_id=REPLACE_ME. `verified: true` means the URL was fetched and returned the expected page when last checked.",
   "_lastUrlCheck": "2026-11-30",
   "links": [
-    { "id": "esee-knife-list", "label": "ESEE knife list", "url": "https://eseeknives.com/product-category/esee-knives-0", "affiliate": false, "retailer": "ESEE (manufacturer)", "verified": true },
-    { "id": "esee-warranty", "label": "ESEE warranty", "url": "https://www.eseeknives.com/warranty", "affiliate": false, "retailer": "ESEE (manufacturer)", "verified": false },
-    { "id": "esee-notices", "label": "ESEE notices and warnings", "url": "https://www.eseeknives.com/notices-warnings", "affiliate": false, "retailer": "ESEE (manufacturer)", "verified": false },
-    { "id": "buck-110-product", "label": "Buck 110 product page", "url": "https://www.buckknives.com/product/110-folding-hunter-knife/", "affiliate": false, "retailer": "Buck Knives (manufacturer)", "verified": true },
-    { "id": "buck-forever-warranty", "label": "Buck Forever Warranty", "url": "https://www.buckknives.com/about/behind-the-blade/bucks-forever-warranty/", "affiliate": false, "retailer": "Buck Knives (manufacturer)", "verified": false },
-    { "id": "victorinox-huntsman", "label": "Huntsman 1.3713 store page", "url": "https://www.swissarmy.com/us/en/Products/Swiss-Army-Knives/Medium-Pocket-Knives/Huntsman/p/1.3713", "affiliate": false, "retailer": "Victorinox (US store)", "verified": true },
-    { "id": "victorinox-global-warranty", "label": "Victorinox global warranties", "url": "https://www.victorinox.com/en-US/Our-Global-Warranties/cms/warranties/", "affiliate": false, "retailer": "Victorinox (manufacturer)", "verified": false },
-    { "id": "victorinox-sak-service", "label": "Swiss Army Knife service page", "url": "https://www.victorinox.com/en/Swiss-Army-Knives/Swiss-Army-Knives-Product-Support/cms/service-swiss-army-knife/", "affiliate": false, "retailer": "Victorinox (manufacturer)", "verified": false },
-    { "id": "knipex-cobra-xs-dealer", "label": "Cobra XS at KC Tool", "url": "https://www.kctool.com/products/knipex-cobra-xs-pliers", "affiliate": false, "retailer": "KC Tool (authorized dealer)", "verified": true },
-    { "id": "knipex-pliers-category", "label": "Knipex water pump pliers range", "url": "https://www.knipex.com/products/pipe-wrenches-and-water-pump-pliers", "affiliate": false, "retailer": "KNIPEX (manufacturer)", "verified": false },
-    { "id": "knipex-dealer-warranty", "label": "lifetime warranty terms (dealer copy)", "url": "https://kctool.com/pages/lifetime-warranties", "affiliate": false, "retailer": "KC Tool (authorized dealer)", "verified": false },
-    { "id": "nalgene-32oz", "label": "32oz Wide Mouth page", "url": "https://nalgene.com/product/32oz-wide-mouth-bottle/", "affiliate": false, "retailer": "Nalgene (manufacturer)", "verified": true },
-    { "id": "stanley-classic-1qt", "label": "Classic Legendary Bottle 1.0 qt", "url": "https://www.stanley1913.com/products/classic-legendary-bottle-1-0-qt", "affiliate": false, "retailer": "Stanley (manufacturer)", "verified": true },
-    { "id": "darntough-1466", "label": "1466 Hiker Micro Crew page", "url": "https://darntough.com/products/mens-merino-wool-hiker-micro-crew-cushioned-midweight-hiking-socks", "affiliate": false, "retailer": "Darn Tough (manufacturer)", "verified": true },
-    { "id": "darntough-guarantee", "label": "Unconditional Lifetime Guarantee", "url": "https://darntough.com/pages/our-unconditional-lifetime-guarantee", "affiliate": false, "retailer": "Darn Tough (manufacturer)", "verified": false },
-    { "id": "goruck-gr1", "label": "GR1 USA product page", "url": "https://www.goruck.com/products/gr1-usa", "affiliate": false, "retailer": "GORUCK (manufacturer)", "verified": true },
-    { "id": "goruck-scars", "label": "SCARS lifetime guarantee", "url": "https://www.goruck.com/pages/scars-lifetime-guarantee", "affiliate": false, "retailer": "GORUCK (manufacturer)", "verified": false },
-    { "id": "redoxx-air-boss", "label": "Air Boss product page", "url": "https://www.redoxx.com/products/air-boss", "affiliate": false, "retailer": "Red Oxx (manufacturer)", "verified": true },
-    { "id": "redoxx-no-bull", "label": "No Bull lifetime warranty", "url": "https://www.redoxx.com/pages/red-oxx-no-bull-warranty", "affiliate": false, "retailer": "Red Oxx (manufacturer)", "verified": false },
-    { "id": "redoxx-repair-form", "label": "warranty and repair form", "url": "https://www.redoxx.com/pages/warranty-and-repair-form", "affiliate": false, "retailer": "Red Oxx (manufacturer)", "verified": false },
-    { "id": "malkoff-mdx2", "label": "MDX2 M61 product page", "url": "https://malkoffdevices.com/products/mdx2-m61-high-low-switch-flashlight", "affiliate": false, "retailer": "Malkoff Devices (manufacturer)", "verified": true },
-    { "id": "malkoff-shipping-returns", "label": "shipping and return policy", "url": "https://malkoffdevices.com/pages/shipping-and-return", "affiliate": false, "retailer": "Malkoff Devices (manufacturer)", "verified": false },
-    { "id": "malkoff-company", "label": "company page (lifetime support claim)", "url": "https://malkoffdevices.com/pages/our-company", "affiliate": false, "retailer": "Malkoff Devices (manufacturer)", "verified": false },
-    { "id": "vortex-diamondback-hd-10x42", "label": "Diamondback HD 10x42 page", "url": "https://vortexoptics.com/vortex-diamondback-hd-10x42-binocular.html", "affiliate": false, "retailer": "Vortex Optics (manufacturer)", "verified": true },
-    { "id": "vortex-vip-warranty", "label": "VIP warranty", "url": "https://vortexoptics.com/vip-warranty", "affiliate": false, "retailer": "Vortex Optics (manufacturer)", "verified": false },
-    { "id": "zippo-armor-brushed-brass", "label": "Armor Brushed Brass page", "url": "https://zippo.com/products/armor-brushed-brass", "affiliate": false, "retailer": "Zippo (manufacturer)", "verified": true },
-    { "id": "exotac-titanlight", "label": "titanLIGHT product page", "url": "https://www.exotac.com/products/titanlight", "affiliate": false, "retailer": "Exotac (manufacturer)", "verified": true },
-    { "id": "pelican-1200", "label": "1200 Protector Case", "url": "https://www.pelican.com/us/en/product/cases/protector/1200", "affiliate": false, "retailer": "Pelican (manufacturer)", "verified": true },
-    { "id": "pelican-warranty", "label": "warranty claim portal", "url": "https://www.pelican.com/us/en/support/warranty", "affiliate": false, "retailer": "Pelican (manufacturer)", "verified": false },
-    { "id": "osprey-daylite-plus", "label": "Daylite Plus product page", "url": "https://www.osprey.com/daylitetm-plus-driftshade-backpack", "affiliate": false, "retailer": "Osprey (manufacturer)", "verified": true },
-    { "id": "osprey-all-mighty", "label": "All Mighty Guarantee (US)", "url": "https://www.osprey.com/customer-support/all-mighty-guarantee", "affiliate": false, "retailer": "Osprey (manufacturer)", "verified": false },
-    { "id": "kleankanteen-27oz", "label": "27oz Wide with Loop Cap", "url": "https://www.kleankanteen.com/products/water-bottle-wide-mouth-27-oz", "affiliate": false, "retailer": "Klean Kanteen (manufacturer)", "verified": true },
-    { "id": "kleankanteen-warranty", "label": "Strong as Steel lifetime warranty", "url": "https://www.kleankanteen.com/pages/warranty", "affiliate": false, "retailer": "Klean Kanteen (manufacturer)", "verified": true },
-    { "id": "point6-essential-crew", "label": "Essential Medium Crew", "url": "https://point6.com/products/essential-medium-crew", "affiliate": false, "retailer": "Point6 (manufacturer)", "verified": true },
-    { "id": "point6-faq", "label": "lifetime guarantee FAQ", "url": "https://point6.com/pages/faq", "affiliate": false, "retailer": "Point6 (manufacturer)", "verified": true },
-    { "id": "zojirushi-sjtg10", "label": "SJ-TG10 34 oz Stainless Bottle", "url": "https://www.zojirushi.com/products/sjtg10", "affiliate": false, "retailer": "Zojirushi (manufacturer)", "verified": true },
-    { "id": "gerber-strongarm", "label": "StrongArm, plain edge", "url": "https://www.gerbergear.com/products/strongarm-black-plain-edge-30-001038n", "affiliate": false, "retailer": "Gerber (manufacturer)", "verified": true },
-    { "id": "gerber-warranty", "label": "Gerber Guarantee", "url": "https://www.gerbergear.com/pages/warranty", "affiliate": false, "retailer": "Gerber (manufacturer)", "verified": true },
-    { "id": "leatherman-wingman", "label": "Wingman multi-tool", "url": "https://www.leatherman.com/products/wingman", "affiliate": false, "retailer": "Leatherman (manufacturer)", "verified": true },
-    { "id": "leatherman-warranty", "label": "25-year limited warranty", "url": "https://www.leatherman.com/pages/warranty", "affiliate": false, "retailer": "Leatherman (manufacturer)", "verified": true },
-    { "id": "knipex-cobra-125-dealer", "label": "Cobra 5 in at KC Tool", "url": "https://www.kctool.com/products/knipex-5-cobra-pliers-plastic-grip", "affiliate": false, "retailer": "KC Tool (authorized dealer)", "verified": true },
-    { "id": "victorinox-fibrox-chef", "label": "Fibrox 8 in chef's knife", "url": "https://www.swissarmy.com/us/en//Cutlery/Chefs-Knives/Fibrox-Pro-8-Inch-Chefs-Knife/p/5.2063.20", "affiliate": false, "retailer": "Victorinox (US store)", "verified": true },
-    { "id": "wusthof-classic-chef", "label": "Classic 8 in chef's knife", "url": "https://www.wusthof.com/products/wusthof-classic-8-cooks-knife-1040100120", "affiliate": false, "retailer": "WÜSTHOF (manufacturer)", "verified": true },
-    { "id": "wusthof-warranty", "label": "limited lifetime warranty", "url": "https://www.wusthof.com/pages/warranty", "affiliate": false, "retailer": "WÜSTHOF (manufacturer)", "verified": true },
-    { "id": "lodge-12-skillet", "label": "12 in skillet with handle holder", "url": "https://www.lodgecastiron.com/products/12-inch-cast-iron-skillet-with-handle-holder", "affiliate": false, "retailer": "Lodge (manufacturer)", "verified": true },
-    { "id": "stargazer-12-skillet", "label": "12 in cast iron skillet", "url": "https://www.stargazercastiron.com/products/12-inch-cast-iron-skillet", "affiliate": false, "retailer": "Stargazer (manufacturer)", "verified": true },
-    { "id": "stargazer-warranty", "label": "lifetime warranty and returns", "url": "https://stargazercastiron.com/pages/warranty-returns", "affiliate": false, "retailer": "Stargazer (manufacturer)", "verified": true },
-    { "id": "fenix-pd36r", "label": "PD36R V2.0 rechargeable flashlight", "url": "https://www.fenixlighting.com/products/fenix-pd36r-rechargeable-flashlight", "affiliate": false, "retailer": "Fenix Lighting (US distributor)", "verified": true },
-    { "id": "fenix-warranty", "label": "warranty and repairs", "url": "https://www.fenixlighting.com/pages/warranty-repairs", "affiliate": false, "retailer": "Fenix Lighting (US distributor)", "verified": true },
-    { "id": "mystery-ranch-2dap", "label": "2 Day Assault pack", "url": "https://www.mysteryranch.com/2-day-assault-pack", "affiliate": false, "retailer": "Mystery Ranch (manufacturer)", "verified": true },
-    { "id": "aff-rei-nalgene-32oz", "label": "Check price at REI", "url": "https://www.rei.com/search?q=nalgene%2032oz%20wide%20mouth&aff_id=REPLACE_ME", "affiliate": true, "retailer": "REI", "verified": false },
-    { "id": "aff-rei-stanley-1qt", "label": "Check price at REI", "url": "https://www.rei.com/search?q=stanley%20classic%20legendary%201%20qt&aff_id=REPLACE_ME", "affiliate": true, "retailer": "REI", "verified": false },
-    { "id": "aff-rei-darntough-1466", "label": "Check price at REI", "url": "https://www.rei.com/search?q=darn%20tough%20hiker%20micro%20crew%20cushion&aff_id=REPLACE_ME", "affiliate": true, "retailer": "REI", "verified": false },
-    { "id": "aff-rei-osprey-daylite-plus", "label": "Check price at REI", "url": "https://www.rei.com/search?q=osprey%20daylite%20plus&aff_id=REPLACE_ME", "affiliate": true, "retailer": "REI", "verified": false },
-    { "id": "aff-amazon-buck-110", "label": "Check price at Amazon", "url": "https://www.amazon.com/s?k=buck%20110%20folding%20hunter&aff_id=REPLACE_ME", "affiliate": true, "retailer": "Amazon", "verified": false },
-    { "id": "fenix-e12-v3", "label": "E12 V3.0 AA flashlight page", "url": "https://www.fenixlighting.com/products/fenix-e12-v3-aa-powered-edc-flashlight", "affiliate": false, "retailer": "Fenix Lighting (US distributor)", "verified": true },
-    { "id": "gerber-lmf-ii", "label": "LMF II Infantry, black", "url": "https://www.gerbergear.com/products/lmf-ii-infantry-black-22-01629n", "affiliate": false, "retailer": "Gerber (manufacturer)", "verified": true },
-    { "id": "leatherman-skeletool", "label": "Skeletool multi-tool", "url": "https://www.leatherman.com/products/skeletool", "affiliate": false, "retailer": "Leatherman (manufacturer)", "verified": true },
-    { "id": "kleankanteen-40oz", "label": "40oz Wide with Loop Cap", "url": "https://www.kleankanteen.com/products/water-bottle-wide-mouth-40-oz", "affiliate": false, "retailer": "Klean Kanteen (manufacturer)", "verified": true },
-    { "id": "darntough-hiker-boot-full-cushion", "label": "Hiker Boot Full Cushion Midweight", "url": "https://darntough.com/products/mens-merino-wool-hiker-boot-full-cushion-midweight-hiking-socks", "affiliate": false, "retailer": "Darn Tough (manufacturer)", "verified": true },
-    { "id": "knipex-cobra-150-dealer", "label": "Knipex 6 in Cobra at KC Tool", "url": "https://www.kctool.com/products/knipex-6-cobra-pliers-plastic-grip", "affiliate": false, "retailer": "KC Tool (authorized dealer)", "verified": true },
-    { "id": "wusthof-classic-half-bolster", "label": "Classic 8 in half bolster chef's knife", "url": "https://www.wusthof.com/products/classic-8-inch-half-bolster-chefs-knife", "affiliate": false, "retailer": "WÜSTHOF (manufacturer)", "verified": true },
-    { "id": "goruck-gr2-waxed", "label": "GR2, waxed canvas", "url": "https://www.goruck.com/products/gr2-waxed-canvas", "affiliate": false, "retailer": "GORUCK (manufacturer)", "verified": true },
-    { "id": "zippo-classic-chrome", "label": "Classic Brushed Chrome", "url": "https://zippo.com/products/classic-brushed-chrome", "affiliate": false, "retailer": "Zippo (manufacturer)", "verified": true },
-    { "id": "pelican-1120", "label": "1120 Protector Case", "url": "https://www.pelican.com/us/en/product/cases/protector/1120", "affiliate": false, "retailer": "Pelican (manufacturer)", "verified": true },
-    { "id": "bushnell-r3-10x42", "label": "R3 10x42 binoculars", "url": "https://www.bushnell.com/products/r3-binoculars-10x42", "affiliate": false, "retailer": "Bushnell (manufacturer)", "verified": true },
-    { "id": "kelty-asher-24", "label": "Asher 24 product page", "url": "https://kelty.com/products/asher-24", "affiliate": false, "retailer": "Kelty (manufacturer)", "verified": true },
-    { "id": "kelty-warranty", "label": "Kelty warranty", "url": "https://kelty.com/pages/warranty", "affiliate": false, "retailer": "Kelty (manufacturer)", "verified": true },
-    { "id": "eaglecreek-cargo-hauler-40l", "label": "Cargo Hauler 40L duffel", "url": "https://www.eaglecreek.com/products/cargo-hauler-40l-duffel-bag", "affiliate": false, "retailer": "Eagle Creek (manufacturer)", "verified": true },
-    { "id": "eaglecreek-warranty", "label": "No Matter What warranty", "url": "https://www.eaglecreek.com/pages/warranty", "affiliate": false, "retailer": "Eagle Creek (manufacturer)", "verified": true },
-    { "id": "case-folding-hunter", "label": "Folding Hunter, Dark Red Burlap Micarta", "url": "https://caseknives.com/products/smooth-dark-red-murlap-micarta-cs-folding-hunter-with-sheath", "affiliate": false, "retailer": "Case (manufacturer)", "verified": true },
-    { "id": "case-limited-lifetime-warranty", "label": "Case Limited Lifetime Warranty", "url": "https://kb.caseknives.com/warranty", "affiliate": false, "retailer": "Case (manufacturer)", "verified": true },
-    { "id": "case-repair-request", "label": "repair process and request form", "url": "https://kb.caseknives.com/repairs", "affiliate": false, "retailer": "Case (manufacturer)", "verified": true },
-    { "id": "blackdiamond-spot", "label": "Spot headlamp", "url": "https://www.blackdiamondequipment.com/products/spot-headlamp", "affiliate": false, "retailer": "Black Diamond (manufacturer)", "verified": true },
-    { "id": "blackdiamond-warranty", "label": "warranty and repairs", "url": "https://www.blackdiamondequipment.com/pages/warranty-repairs", "affiliate": false, "retailer": "Black Diamond (manufacturer)", "verified": true },
-    { "id": "fenix-hm50r-v2", "label": "HM50R V2.0 headlamp", "url": "https://www.fenixlighting.com/products/fenix-hm50r-v2-rechargeable-headlamp", "affiliate": false, "retailer": "Fenix Lighting (US distributor)", "verified": true },
-    { "id": "fenix-battery-l16-800up", "label": "ARB-L16-800UP 16340 cell", "url": "https://www.fenixlighting.com/products/fenix-arb-l16-800up-built-in-usb-c-rechargeable-battery", "affiliate": false, "retailer": "Fenix Lighting (US distributor)", "verified": true },
-    { "id": "fellow-opus-2", "label": "Opus 2 conical burr grinder", "url": "https://fellowproducts.com/products/opus-2-conical-burr-grinder", "affiliate": false, "retailer": "Fellow (manufacturer)", "verified": true },
-    { "id": "fellow-warranty", "label": "warranty terms", "url": "https://fellowproducts.com/pages/warranty", "affiliate": false, "retailer": "Fellow (manufacturer)", "verified": true },
-    { "id": "fellow-opus-inner-burr", "label": "Opus Gen 2 inner burr, sold as a part", "url": "https://fellowproducts.com/products/opus-gen-2-standard-inner-burr", "affiliate": false, "retailer": "Fellow (manufacturer)", "verified": true },
-    { "id": "fellow-opus-hopper", "label": "Opus Gen 2 hopper, sold as a part", "url": "https://fellowproducts.com/products/opus-gen-2-hopper", "affiliate": false, "retailer": "Fellow (manufacturer)", "verified": true },
-    { "id": "timemore-bricks-01s", "label": "Bricks 01s electric grinder", "url": "https://www.timemore.com/products/timemore-bricks-01s-electric-coffee-grinder", "affiliate": false, "retailer": "Timemore (manufacturer)", "verified": true },
-    { "id": "nicks-builderpro", "label": "BuilderPro, Legacy Quick Ship", "url": "https://nicksboots.com/products/builderpro%C2%AE-legacy-quick-ship-new", "affiliate": false, "retailer": "Nicks Handmade Boots (manufacturer)", "verified": true },
-    { "id": "nicks-repairs", "label": "repairs, resoles and rebuilds", "url": "https://nicksboots.com/pages/repairs", "affiliate": false, "retailer": "Nicks Handmade Boots (manufacturer)", "verified": true },
-    { "id": "nicks-standard-rebuild", "label": "Nicks Standard Rebuild, sold as a service", "url": "https://nicksboots.com/products/nicks-standard-rebuild", "affiliate": false, "retailer": "Nicks Handmade Boots (manufacturer)", "verified": true },
-    { "id": "whites-smokejumper", "label": "The Original Smokejumper", "url": "https://www.whitesboots.com/products/the-original-smokejumper", "affiliate": false, "retailer": "White's Boots (manufacturer)", "verified": true },
-    { "id": "whites-rebuilds", "label": "rebuild service", "url": "https://www.whitesboots.com/pages/rebuilds", "affiliate": false, "retailer": "White's Boots (manufacturer)", "verified": true },
-    { "id": "whites-warranty", "label": "limited warranty", "url": "https://www.whitesboots.com/pages/warranty", "affiliate": false, "retailer": "White's Boots (manufacturer)", "verified": true },
-    { "id": "3sixteen-cs-100xk", "label": "CS-100xk Classic Straight, rinsed Kibata", "url": "https://www.3sixteen.com/products/cs-100xk-classic-straight-rinsed-indigo-kibata", "affiliate": false, "retailer": "3sixteen (manufacturer)", "verified": true },
-    { "id": "3sixteen-faq", "label": "care and sizing FAQ", "url": "https://www.3sixteen.com/pages/faq", "affiliate": false, "retailer": "3sixteen (manufacturer)", "verified": true },
-    { "id": "leftfield-smokestack-18oz", "label": "Smokestack 18 oz Kibata denim", "url": "https://leftfieldnyc.com/products/smokestack-18-oz-sulphur-black-black-japanese-kibataloomstate-denim", "affiliate": false, "retailer": "Left Field NYC (manufacturer)", "verified": true },
-    { "id": "leftfield-repairs", "label": "repairs and alterations menu", "url": "https://leftfieldnyc.com/collections/repairs-alterations", "affiliate": false, "retailer": "Left Field NYC (manufacturer)", "verified": true },
-    { "id": "leftfield-chainstitch-hem", "label": "chainstitch hemming, sold as a service", "url": "https://leftfieldnyc.com/products/chainstich-hem", "affiliate": false, "retailer": "Left Field NYC (manufacturer)", "verified": true },
-    { "id": "leftfield-darning", "label": "darning and denim repair, sold as a service", "url": "https://leftfieldnyc.com/products/darning-denim-repair", "affiliate": false, "retailer": "Left Field NYC (manufacturer)", "verified": true },
-    { "id": "msr-whisperlite", "label": "WhisperLite stove", "url": "https://www.msrgear.com/products/whisperlite-stove", "affiliate": false, "retailer": "MSR (manufacturer)", "verified": true },
-    { "id": "msr-pocketrocket-2", "label": "PocketRocket 2 stove", "url": "https://www.msrgear.com/products/pocketrocket-2-stove", "affiliate": false, "retailer": "MSR (manufacturer)", "verified": true },
-    { "id": "msr-service-kit", "label": "Expedition Service Kit, sold as a part", "url": "https://www.msrgear.com/products/expedition-service-kit", "affiliate": false, "retailer": "MSR (manufacturer)", "verified": true },
-    { "id": "msr-fuel-pump", "label": "Standard Fuel Pump, sold as a part", "url": "https://www.msrgear.com/products/standard-msr-fuel-pump", "affiliate": false, "retailer": "MSR (manufacturer)", "verified": true },
-    { "id": "saddleback-old-bull-belt", "label": "Old Bull Leather Belt", "url": "https://saddlebackleather.com/products/old-bull-leather-belt", "affiliate": false, "retailer": "Saddleback Leather (manufacturer)", "verified": true },
-    { "id": "saddleback-warranty", "label": "100 Year Warranty", "url": "https://saddlebackleather.com/pages/warranty", "affiliate": false, "retailer": "Saddleback Leather (manufacturer)", "verified": true },
-    { "id": "hanks-montana-belt", "label": "The Montana Bison Double Layer", "url": "https://www.hanksbelts.com/products/montana-double-bison-leather-belt", "affiliate": false, "retailer": "Hanks Belts (manufacturer)", "verified": true },
-    { "id": "hanks-warranty", "label": "100 Year Warranty", "url": "https://www.hanksbelts.com/pages/100-year-warranty", "affiliate": false, "retailer": "Hanks Belts (manufacturer)", "verified": true },
-    { "id": "grayl-geopress", "label": "GeoPress purifier", "url": "https://www.grayl.com/products/24oz-geopress-purifier-oasis-green", "affiliate": false, "retailer": "Grayl (manufacturer)", "verified": true },
-    { "id": "grayl-guarantee", "label": "10 year guarantee", "url": "https://www.grayl.com/pages/guarantee", "affiliate": false, "retailer": "Grayl (manufacturer)", "verified": true },
-    { "id": "grayl-geopress-cartridge", "label": "GeoPress replacement cartridge", "url": "https://www.grayl.com/products/geopress-purifier-cartridge", "affiliate": false, "retailer": "Grayl (manufacturer)", "verified": true },
-    { "id": "lifestraw-peak-gravity-8l", "label": "Peak Series Gravity Filter System, 8 L", "url": "https://www.lifestraw.com/products/lifestraw-peak-series-gravity-filter-system-8l", "affiliate": false, "retailer": "LifeStraw (manufacturer)", "verified": true },
-    { "id": "lifestraw-warranty", "label": "3-year warranty", "url": "https://www.lifestraw.com/pages/warranty", "affiliate": false, "retailer": "LifeStraw (manufacturer)", "verified": true },
-    { "id": "lodge-blacklock-12", "label": "Blacklock lightweight skillet (12 in)", "url": "https://www.lodgecastiron.com/products/blacklock-skillet", "affiliate": false, "retailer": "Lodge (manufacturer)", "verified": true },
-    { "id": "msr-pocketrocket-deluxe", "label": "PocketRocket Deluxe stove", "url": "https://www.msrgear.com/products/pocketrocket-deluxe-stove", "affiliate": false, "retailer": "MSR (manufacturer)", "verified": true },
-    { "id": "fenix-hl18r-t-v2", "label": "HL18R-T V2.0 headlamp", "url": "https://www.fenixlighting.com/products/fenix-hl18r-t-v2-rechargeable-headlamp", "affiliate": false, "retailer": "Fenix Lighting (US distributor)", "verified": true },
-    { "id": "hanks-everyday-belt", "label": "The Everyday Work Belt", "url": "https://www.hanksbelts.com/products/the-everyday-work-usa-made-solid-full-grain-leather-belt", "affiliate": false, "retailer": "Hanks Belts (manufacturer)", "verified": true },
-    { "id": "nanuk-903", "label": "NANUK 903 empty case", "url": "https://nanuk.com/products/nanuk-903-empty", "affiliate": false, "retailer": "NANUK (manufacturer)", "verified": true },
-    { "id": "nanuk-warranty", "label": "limited lifetime warranty", "url": "https://nanuk.com/pages/warranty", "affiliate": false, "retailer": "NANUK (manufacturer)", "verified": true },
-    { "id": "sawyer-squeeze", "label": "Squeeze water filtration system", "url": "https://sawyer.com/products/sawyer-squeeze-filter/", "affiliate": false, "retailer": "Sawyer (manufacturer)", "verified": true },
-    { "id": "sawyer-lifetime-warranty", "label": "lifetime warranty terms", "url": "https://www.sawyer.com/legal/lifetime-warranty", "affiliate": false, "retailer": "Sawyer (manufacturer)", "verified": true },
-    { "id": "vortex-crossfire-hd-10x42", "label": "Crossfire HD 10x42 page", "url": "https://vortexoptics.com/vortex-crossfire-hd-10x42-binoculars.html", "affiliate": false, "retailer": "Vortex Optics (manufacturer)", "verified": true },
-    { "id": "llbean-guarantee", "label": "L.L.Bean Our Guarantee (current)", "url": "https://www.llbean.com/llb/shop/513705?page=our-guarantee", "affiliate": false, "retailer": "L.L.Bean", "verified": true },
-    { "id": "npr-llbean-policy", "label": "NPR: L.L.Bean scraps lifetime return policy (9 Feb 2018)", "url": "https://www.npr.org/sections/thetwo-way/2018/02/09/584493046/l-l-bean-scraps-legendary-lifetime-return-policy", "affiliate": false, "retailer": "NPR", "verified": true },
-    { "id": "pyrex-faq", "label": "Pyrex FAQ: soda-lime against borosilicate", "url": "https://pyrexhome.com/pages/frequently-asked-questions", "affiliate": false, "retailer": "Pyrex (Corelle Brands)", "verified": true },
-    { "id": "wikipedia-pyrex", "label": "Encyclopedia record: Pyrex composition and the 1998 change", "url": "https://en.wikipedia.org/wiki/Pyrex", "affiliate": false, "retailer": "Wikipedia", "verified": true },
-    { "id": "craftsman-warranty", "label": "Craftsman warranty information", "url": "https://www.craftsman.com/en-us/support/customer-support-manuals-and-warranty-help-craftsman/warranty-information-and-product", "affiliate": false, "retailer": "Craftsman (manufacturer)", "verified": true },
-    { "id": "wikipedia-craftsman", "label": "Encyclopedia record: Craftsman, Sears and the offshore move", "url": "https://en.wikipedia.org/wiki/Craftsman_(tools)", "affiliate": false, "retailer": "Wikipedia", "verified": true },
-    { "id": "sbd-craftsman-release", "label": "Stanley Black & Decker completes the Craftsman purchase (9 Mar 2017)", "url": "https://s29.q4cdn.com/245094436/files/doc_news/2017/03/09/stanley-black-decker-completes-purchase-craftsman-brand-sears.pdf", "affiliate": false, "retailer": "Stanley Black & Decker", "verified": true }
+    {
+      "id": "esee-knife-list",
+      "label": "ESEE knife list",
+      "url": "https://eseeknives.com/product-category/esee-knives-0",
+      "affiliate": false,
+      "retailer": "ESEE (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "esee-warranty",
+      "label": "ESEE warranty",
+      "url": "https://www.eseeknives.com/warranty",
+      "affiliate": false,
+      "retailer": "ESEE (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "esee-notices",
+      "label": "ESEE notices and warnings",
+      "url": "https://www.eseeknives.com/notices-warnings",
+      "affiliate": false,
+      "retailer": "ESEE (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "buck-110-product",
+      "label": "Buck 110 product page",
+      "url": "https://www.buckknives.com/product/110-folding-hunter-knife/",
+      "affiliate": false,
+      "retailer": "Buck Knives (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "buck-forever-warranty",
+      "label": "Buck Forever Warranty",
+      "url": "https://www.buckknives.com/about/behind-the-blade/bucks-forever-warranty/",
+      "affiliate": false,
+      "retailer": "Buck Knives (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "victorinox-huntsman",
+      "label": "Huntsman 1.3713 store page",
+      "url": "https://www.swissarmy.com/us/en/Products/Swiss-Army-Knives/Medium-Pocket-Knives/Huntsman/p/1.3713",
+      "affiliate": false,
+      "retailer": "Victorinox (US store)",
+      "verified": true
+    },
+    {
+      "id": "victorinox-global-warranty",
+      "label": "Victorinox global warranties",
+      "url": "https://www.victorinox.com/en-US/Our-Global-Warranties/cms/warranties/",
+      "affiliate": false,
+      "retailer": "Victorinox (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "victorinox-sak-service",
+      "label": "Swiss Army Knife service page",
+      "url": "https://www.victorinox.com/en/Swiss-Army-Knives/Swiss-Army-Knives-Product-Support/cms/service-swiss-army-knife/",
+      "affiliate": false,
+      "retailer": "Victorinox (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "knipex-cobra-xs-dealer",
+      "label": "Cobra XS at KC Tool",
+      "url": "https://www.kctool.com/products/knipex-cobra-xs-pliers",
+      "affiliate": false,
+      "retailer": "KC Tool (authorized dealer)",
+      "verified": true
+    },
+    {
+      "id": "knipex-pliers-category",
+      "label": "Knipex water pump pliers range",
+      "url": "https://www.knipex.com/products/pipe-wrenches-and-water-pump-pliers",
+      "affiliate": false,
+      "retailer": "KNIPEX (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "knipex-dealer-warranty",
+      "label": "lifetime warranty terms (dealer copy)",
+      "url": "https://kctool.com/pages/lifetime-warranties",
+      "affiliate": false,
+      "retailer": "KC Tool (authorized dealer)",
+      "verified": false
+    },
+    {
+      "id": "nalgene-32oz",
+      "label": "32oz Wide Mouth page",
+      "url": "https://nalgene.com/product/32oz-wide-mouth-bottle/",
+      "affiliate": false,
+      "retailer": "Nalgene (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "stanley-classic-1qt",
+      "label": "Classic Legendary Bottle 1.0 qt",
+      "url": "https://www.stanley1913.com/products/classic-legendary-bottle-1-0-qt",
+      "affiliate": false,
+      "retailer": "Stanley (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "darntough-1466",
+      "label": "1466 Hiker Micro Crew page",
+      "url": "https://darntough.com/products/mens-merino-wool-hiker-micro-crew-cushioned-midweight-hiking-socks",
+      "affiliate": false,
+      "retailer": "Darn Tough (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "darntough-guarantee",
+      "label": "Unconditional Lifetime Guarantee",
+      "url": "https://darntough.com/pages/our-unconditional-lifetime-guarantee",
+      "affiliate": false,
+      "retailer": "Darn Tough (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "goruck-gr1",
+      "label": "GR1 USA product page",
+      "url": "https://www.goruck.com/products/gr1-usa",
+      "affiliate": false,
+      "retailer": "GORUCK (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "goruck-scars",
+      "label": "SCARS lifetime guarantee",
+      "url": "https://www.goruck.com/pages/scars-lifetime-guarantee",
+      "affiliate": false,
+      "retailer": "GORUCK (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "redoxx-air-boss",
+      "label": "Air Boss product page",
+      "url": "https://www.redoxx.com/products/air-boss",
+      "affiliate": false,
+      "retailer": "Red Oxx (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "redoxx-no-bull",
+      "label": "No Bull lifetime warranty",
+      "url": "https://www.redoxx.com/pages/red-oxx-no-bull-warranty",
+      "affiliate": false,
+      "retailer": "Red Oxx (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "redoxx-repair-form",
+      "label": "warranty and repair form",
+      "url": "https://www.redoxx.com/pages/warranty-and-repair-form",
+      "affiliate": false,
+      "retailer": "Red Oxx (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "malkoff-mdx2",
+      "label": "MDX2 M61 product page",
+      "url": "https://malkoffdevices.com/products/mdx2-m61-high-low-switch-flashlight",
+      "affiliate": false,
+      "retailer": "Malkoff Devices (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "malkoff-shipping-returns",
+      "label": "shipping and return policy",
+      "url": "https://malkoffdevices.com/pages/shipping-and-return",
+      "affiliate": false,
+      "retailer": "Malkoff Devices (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "malkoff-company",
+      "label": "company page (lifetime support claim)",
+      "url": "https://malkoffdevices.com/pages/our-company",
+      "affiliate": false,
+      "retailer": "Malkoff Devices (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "vortex-diamondback-hd-10x42",
+      "label": "Diamondback HD 10x42 page",
+      "url": "https://vortexoptics.com/vortex-diamondback-hd-10x42-binocular.html",
+      "affiliate": false,
+      "retailer": "Vortex Optics (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "vortex-vip-warranty",
+      "label": "VIP warranty",
+      "url": "https://vortexoptics.com/vip-warranty",
+      "affiliate": false,
+      "retailer": "Vortex Optics (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "zippo-armor-brushed-brass",
+      "label": "Armor Brushed Brass page",
+      "url": "https://zippo.com/products/armor-brushed-brass",
+      "affiliate": false,
+      "retailer": "Zippo (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "exotac-titanlight",
+      "label": "titanLIGHT product page",
+      "url": "https://www.exotac.com/products/titanlight",
+      "affiliate": false,
+      "retailer": "Exotac (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "pelican-1200",
+      "label": "1200 Protector Case",
+      "url": "https://www.pelican.com/us/en/product/cases/protector/1200",
+      "affiliate": false,
+      "retailer": "Pelican (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "pelican-warranty",
+      "label": "warranty claim portal",
+      "url": "https://www.pelican.com/us/en/support/warranty",
+      "affiliate": false,
+      "retailer": "Pelican (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "osprey-daylite-plus",
+      "label": "Daylite Plus product page",
+      "url": "https://www.osprey.com/daylitetm-plus-driftshade-backpack",
+      "affiliate": false,
+      "retailer": "Osprey (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "osprey-all-mighty",
+      "label": "All Mighty Guarantee (US)",
+      "url": "https://www.osprey.com/customer-support/all-mighty-guarantee",
+      "affiliate": false,
+      "retailer": "Osprey (manufacturer)",
+      "verified": false
+    },
+    {
+      "id": "kleankanteen-27oz",
+      "label": "27oz Wide with Loop Cap",
+      "url": "https://www.kleankanteen.com/products/water-bottle-wide-mouth-27-oz",
+      "affiliate": false,
+      "retailer": "Klean Kanteen (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "kleankanteen-warranty",
+      "label": "Strong as Steel lifetime warranty",
+      "url": "https://www.kleankanteen.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "Klean Kanteen (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "point6-essential-crew",
+      "label": "Essential Medium Crew",
+      "url": "https://point6.com/products/essential-medium-crew",
+      "affiliate": false,
+      "retailer": "Point6 (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "point6-faq",
+      "label": "lifetime guarantee FAQ",
+      "url": "https://point6.com/pages/faq",
+      "affiliate": false,
+      "retailer": "Point6 (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "zojirushi-sjtg10",
+      "label": "SJ-TG10 34 oz Stainless Bottle",
+      "url": "https://www.zojirushi.com/products/sjtg10",
+      "affiliate": false,
+      "retailer": "Zojirushi (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "gerber-strongarm",
+      "label": "StrongArm, plain edge",
+      "url": "https://www.gerbergear.com/products/strongarm-black-plain-edge-30-001038n",
+      "affiliate": false,
+      "retailer": "Gerber (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "gerber-warranty",
+      "label": "Gerber Guarantee",
+      "url": "https://www.gerbergear.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "Gerber (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "leatherman-wingman",
+      "label": "Wingman multi-tool",
+      "url": "https://www.leatherman.com/products/wingman",
+      "affiliate": false,
+      "retailer": "Leatherman (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "leatherman-warranty",
+      "label": "25-year limited warranty",
+      "url": "https://www.leatherman.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "Leatherman (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "knipex-cobra-125-dealer",
+      "label": "Cobra 5 in at KC Tool",
+      "url": "https://www.kctool.com/products/knipex-5-cobra-pliers-plastic-grip",
+      "affiliate": false,
+      "retailer": "KC Tool (authorized dealer)",
+      "verified": true
+    },
+    {
+      "id": "victorinox-fibrox-chef",
+      "label": "Fibrox 8 in chef's knife",
+      "url": "https://www.swissarmy.com/us/en//Cutlery/Chefs-Knives/Fibrox-Pro-8-Inch-Chefs-Knife/p/5.2063.20",
+      "affiliate": false,
+      "retailer": "Victorinox (US store)",
+      "verified": true
+    },
+    {
+      "id": "wusthof-classic-chef",
+      "label": "Classic 8 in chef's knife",
+      "url": "https://www.wusthof.com/products/wusthof-classic-8-cooks-knife-1040100120",
+      "affiliate": false,
+      "retailer": "WÜSTHOF (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "wusthof-warranty",
+      "label": "limited lifetime warranty",
+      "url": "https://www.wusthof.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "WÜSTHOF (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "lodge-12-skillet",
+      "label": "12 in skillet with handle holder",
+      "url": "https://www.lodgecastiron.com/products/12-inch-cast-iron-skillet-with-handle-holder",
+      "affiliate": false,
+      "retailer": "Lodge (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "stargazer-12-skillet",
+      "label": "12 in cast iron skillet",
+      "url": "https://www.stargazercastiron.com/products/12-inch-cast-iron-skillet",
+      "affiliate": false,
+      "retailer": "Stargazer (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "stargazer-warranty",
+      "label": "lifetime warranty and returns",
+      "url": "https://stargazercastiron.com/pages/warranty-returns",
+      "affiliate": false,
+      "retailer": "Stargazer (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "fenix-pd36r",
+      "label": "PD36R V2.0 rechargeable flashlight",
+      "url": "https://www.fenixlighting.com/products/fenix-pd36r-rechargeable-flashlight",
+      "affiliate": false,
+      "retailer": "Fenix Lighting (US distributor)",
+      "verified": true
+    },
+    {
+      "id": "fenix-warranty",
+      "label": "warranty and repairs",
+      "url": "https://www.fenixlighting.com/pages/warranty-repairs",
+      "affiliate": false,
+      "retailer": "Fenix Lighting (US distributor)",
+      "verified": true
+    },
+    {
+      "id": "mystery-ranch-2dap",
+      "label": "2 Day Assault pack",
+      "url": "https://www.mysteryranch.com/2-day-assault-pack",
+      "affiliate": false,
+      "retailer": "Mystery Ranch (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "aff-rei-nalgene-32oz",
+      "label": "Check price at REI",
+      "url": "https://www.rei.com/search?q=nalgene%2032oz%20wide%20mouth&aff_id=REPLACE_ME",
+      "affiliate": true,
+      "retailer": "REI",
+      "verified": false
+    },
+    {
+      "id": "aff-rei-stanley-1qt",
+      "label": "Check price at REI",
+      "url": "https://www.rei.com/search?q=stanley%20classic%20legendary%201%20qt&aff_id=REPLACE_ME",
+      "affiliate": true,
+      "retailer": "REI",
+      "verified": false
+    },
+    {
+      "id": "aff-rei-darntough-1466",
+      "label": "Check price at REI",
+      "url": "https://www.rei.com/search?q=darn%20tough%20hiker%20micro%20crew%20cushion&aff_id=REPLACE_ME",
+      "affiliate": true,
+      "retailer": "REI",
+      "verified": false
+    },
+    {
+      "id": "aff-rei-osprey-daylite-plus",
+      "label": "Check price at REI",
+      "url": "https://www.rei.com/search?q=osprey%20daylite%20plus&aff_id=REPLACE_ME",
+      "affiliate": true,
+      "retailer": "REI",
+      "verified": false
+    },
+    {
+      "id": "aff-amazon-buck-110",
+      "label": "Check price at Amazon",
+      "url": "https://www.amazon.com/s?k=buck%20110%20folding%20hunter&aff_id=REPLACE_ME",
+      "affiliate": true,
+      "retailer": "Amazon",
+      "verified": false
+    },
+    {
+      "id": "fenix-e12-v3",
+      "label": "E12 V3.0 AA flashlight page",
+      "url": "https://www.fenixlighting.com/products/fenix-e12-v3-aa-powered-edc-flashlight",
+      "affiliate": false,
+      "retailer": "Fenix Lighting (US distributor)",
+      "verified": true
+    },
+    {
+      "id": "gerber-lmf-ii",
+      "label": "LMF II Infantry, black",
+      "url": "https://www.gerbergear.com/products/lmf-ii-infantry-black-22-01629n",
+      "affiliate": false,
+      "retailer": "Gerber (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "leatherman-skeletool",
+      "label": "Skeletool multi-tool",
+      "url": "https://www.leatherman.com/products/skeletool",
+      "affiliate": false,
+      "retailer": "Leatherman (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "kleankanteen-40oz",
+      "label": "40oz Wide with Loop Cap",
+      "url": "https://www.kleankanteen.com/products/water-bottle-wide-mouth-40-oz",
+      "affiliate": false,
+      "retailer": "Klean Kanteen (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "darntough-hiker-boot-full-cushion",
+      "label": "Hiker Boot Full Cushion Midweight",
+      "url": "https://darntough.com/products/mens-merino-wool-hiker-boot-full-cushion-midweight-hiking-socks",
+      "affiliate": false,
+      "retailer": "Darn Tough (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "knipex-cobra-150-dealer",
+      "label": "Knipex 6 in Cobra at KC Tool",
+      "url": "https://www.kctool.com/products/knipex-6-cobra-pliers-plastic-grip",
+      "affiliate": false,
+      "retailer": "KC Tool (authorized dealer)",
+      "verified": true
+    },
+    {
+      "id": "wusthof-classic-half-bolster",
+      "label": "Classic 8 in half bolster chef's knife",
+      "url": "https://www.wusthof.com/products/classic-8-inch-half-bolster-chefs-knife",
+      "affiliate": false,
+      "retailer": "WÜSTHOF (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "goruck-gr2-waxed",
+      "label": "GR2, waxed canvas",
+      "url": "https://www.goruck.com/products/gr2-waxed-canvas",
+      "affiliate": false,
+      "retailer": "GORUCK (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "zippo-classic-chrome",
+      "label": "Classic Brushed Chrome",
+      "url": "https://zippo.com/products/classic-brushed-chrome",
+      "affiliate": false,
+      "retailer": "Zippo (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "pelican-1120",
+      "label": "1120 Protector Case",
+      "url": "https://www.pelican.com/us/en/product/cases/protector/1120",
+      "affiliate": false,
+      "retailer": "Pelican (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "bushnell-r3-10x42",
+      "label": "R3 10x42 binoculars",
+      "url": "https://www.bushnell.com/products/r3-binoculars-10x42",
+      "affiliate": false,
+      "retailer": "Bushnell (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "kelty-asher-24",
+      "label": "Asher 24 product page",
+      "url": "https://kelty.com/products/asher-24",
+      "affiliate": false,
+      "retailer": "Kelty (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "kelty-warranty",
+      "label": "Kelty warranty",
+      "url": "https://kelty.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "Kelty (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "eaglecreek-cargo-hauler-40l",
+      "label": "Cargo Hauler 40L duffel",
+      "url": "https://www.eaglecreek.com/products/cargo-hauler-40l-duffel-bag",
+      "affiliate": false,
+      "retailer": "Eagle Creek (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "eaglecreek-warranty",
+      "label": "No Matter What warranty",
+      "url": "https://www.eaglecreek.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "Eagle Creek (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "case-folding-hunter",
+      "label": "Folding Hunter, Dark Red Burlap Micarta",
+      "url": "https://caseknives.com/products/smooth-dark-red-murlap-micarta-cs-folding-hunter-with-sheath",
+      "affiliate": false,
+      "retailer": "Case (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "case-limited-lifetime-warranty",
+      "label": "Case Limited Lifetime Warranty",
+      "url": "https://kb.caseknives.com/warranty",
+      "affiliate": false,
+      "retailer": "Case (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "case-repair-request",
+      "label": "repair process and request form",
+      "url": "https://kb.caseknives.com/repairs",
+      "affiliate": false,
+      "retailer": "Case (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "blackdiamond-spot",
+      "label": "Spot headlamp",
+      "url": "https://www.blackdiamondequipment.com/products/spot-headlamp",
+      "affiliate": false,
+      "retailer": "Black Diamond (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "blackdiamond-warranty",
+      "label": "warranty and repairs",
+      "url": "https://www.blackdiamondequipment.com/pages/warranty-repairs",
+      "affiliate": false,
+      "retailer": "Black Diamond (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "fenix-hm50r-v2",
+      "label": "HM50R V2.0 headlamp",
+      "url": "https://www.fenixlighting.com/products/fenix-hm50r-v2-rechargeable-headlamp",
+      "affiliate": false,
+      "retailer": "Fenix Lighting (US distributor)",
+      "verified": true
+    },
+    {
+      "id": "fenix-battery-l16-800up",
+      "label": "ARB-L16-800UP 16340 cell",
+      "url": "https://www.fenixlighting.com/products/fenix-arb-l16-800up-built-in-usb-c-rechargeable-battery",
+      "affiliate": false,
+      "retailer": "Fenix Lighting (US distributor)",
+      "verified": true
+    },
+    {
+      "id": "fellow-opus-2",
+      "label": "Opus 2 conical burr grinder",
+      "url": "https://fellowproducts.com/products/opus-2-conical-burr-grinder",
+      "affiliate": false,
+      "retailer": "Fellow (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "fellow-warranty",
+      "label": "warranty terms",
+      "url": "https://fellowproducts.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "Fellow (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "fellow-opus-inner-burr",
+      "label": "Opus Gen 2 inner burr, sold as a part",
+      "url": "https://fellowproducts.com/products/opus-gen-2-standard-inner-burr",
+      "affiliate": false,
+      "retailer": "Fellow (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "fellow-opus-hopper",
+      "label": "Opus Gen 2 hopper, sold as a part",
+      "url": "https://fellowproducts.com/products/opus-gen-2-hopper",
+      "affiliate": false,
+      "retailer": "Fellow (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "timemore-bricks-01s",
+      "label": "Bricks 01s electric grinder",
+      "url": "https://www.timemore.com/products/timemore-bricks-01s-electric-coffee-grinder",
+      "affiliate": false,
+      "retailer": "Timemore (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "nicks-builderpro",
+      "label": "BuilderPro, Legacy Quick Ship",
+      "url": "https://nicksboots.com/products/builderpro%C2%AE-legacy-quick-ship-new",
+      "affiliate": false,
+      "retailer": "Nicks Handmade Boots (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "nicks-repairs",
+      "label": "repairs, resoles and rebuilds",
+      "url": "https://nicksboots.com/pages/repairs",
+      "affiliate": false,
+      "retailer": "Nicks Handmade Boots (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "nicks-standard-rebuild",
+      "label": "Nicks Standard Rebuild, sold as a service",
+      "url": "https://nicksboots.com/products/nicks-standard-rebuild",
+      "affiliate": false,
+      "retailer": "Nicks Handmade Boots (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "whites-smokejumper",
+      "label": "The Original Smokejumper",
+      "url": "https://www.whitesboots.com/products/the-original-smokejumper",
+      "affiliate": false,
+      "retailer": "White's Boots (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "whites-rebuilds",
+      "label": "rebuild service",
+      "url": "https://www.whitesboots.com/pages/rebuilds",
+      "affiliate": false,
+      "retailer": "White's Boots (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "whites-warranty",
+      "label": "limited warranty",
+      "url": "https://www.whitesboots.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "White's Boots (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "3sixteen-cs-100xk",
+      "label": "CS-100xk Classic Straight, rinsed Kibata",
+      "url": "https://www.3sixteen.com/products/cs-100xk-classic-straight-rinsed-indigo-kibata",
+      "affiliate": false,
+      "retailer": "3sixteen (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "3sixteen-faq",
+      "label": "care and sizing FAQ",
+      "url": "https://www.3sixteen.com/pages/faq",
+      "affiliate": false,
+      "retailer": "3sixteen (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "leftfield-smokestack-18oz",
+      "label": "Smokestack 18 oz Kibata denim",
+      "url": "https://leftfieldnyc.com/products/smokestack-18-oz-sulphur-black-black-japanese-kibataloomstate-denim",
+      "affiliate": false,
+      "retailer": "Left Field NYC (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "leftfield-repairs",
+      "label": "repairs and alterations menu",
+      "url": "https://leftfieldnyc.com/collections/repairs-alterations",
+      "affiliate": false,
+      "retailer": "Left Field NYC (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "leftfield-chainstitch-hem",
+      "label": "chainstitch hemming, sold as a service",
+      "url": "https://leftfieldnyc.com/products/chainstich-hem",
+      "affiliate": false,
+      "retailer": "Left Field NYC (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "leftfield-darning",
+      "label": "darning and denim repair, sold as a service",
+      "url": "https://leftfieldnyc.com/products/darning-denim-repair",
+      "affiliate": false,
+      "retailer": "Left Field NYC (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "msr-whisperlite",
+      "label": "WhisperLite stove",
+      "url": "https://www.msrgear.com/products/whisperlite-stove",
+      "affiliate": false,
+      "retailer": "MSR (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "msr-pocketrocket-2",
+      "label": "PocketRocket 2 stove",
+      "url": "https://www.msrgear.com/products/pocketrocket-2-stove",
+      "affiliate": false,
+      "retailer": "MSR (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "msr-service-kit",
+      "label": "Expedition Service Kit, sold as a part",
+      "url": "https://www.msrgear.com/products/expedition-service-kit",
+      "affiliate": false,
+      "retailer": "MSR (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "msr-fuel-pump",
+      "label": "Standard Fuel Pump, sold as a part",
+      "url": "https://www.msrgear.com/products/standard-msr-fuel-pump",
+      "affiliate": false,
+      "retailer": "MSR (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "saddleback-old-bull-belt",
+      "label": "Old Bull Leather Belt",
+      "url": "https://saddlebackleather.com/products/old-bull-leather-belt",
+      "affiliate": false,
+      "retailer": "Saddleback Leather (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "saddleback-warranty",
+      "label": "100 Year Warranty",
+      "url": "https://saddlebackleather.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "Saddleback Leather (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "hanks-montana-belt",
+      "label": "The Montana Bison Double Layer",
+      "url": "https://www.hanksbelts.com/products/montana-double-bison-leather-belt",
+      "affiliate": false,
+      "retailer": "Hanks Belts (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "hanks-warranty",
+      "label": "100 Year Warranty",
+      "url": "https://www.hanksbelts.com/pages/100-year-warranty",
+      "affiliate": false,
+      "retailer": "Hanks Belts (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "grayl-geopress",
+      "label": "GeoPress purifier",
+      "url": "https://www.grayl.com/products/24oz-geopress-purifier-oasis-green",
+      "affiliate": false,
+      "retailer": "Grayl (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "grayl-guarantee",
+      "label": "10 year guarantee",
+      "url": "https://www.grayl.com/pages/guarantee",
+      "affiliate": false,
+      "retailer": "Grayl (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "grayl-geopress-cartridge",
+      "label": "GeoPress replacement cartridge",
+      "url": "https://www.grayl.com/products/geopress-purifier-cartridge",
+      "affiliate": false,
+      "retailer": "Grayl (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "lifestraw-peak-gravity-8l",
+      "label": "Peak Series Gravity Filter System, 8 L",
+      "url": "https://www.lifestraw.com/products/lifestraw-peak-series-gravity-filter-system-8l",
+      "affiliate": false,
+      "retailer": "LifeStraw (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "lifestraw-warranty",
+      "label": "3-year warranty",
+      "url": "https://www.lifestraw.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "LifeStraw (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "lodge-blacklock-12",
+      "label": "Blacklock lightweight skillet (12 in)",
+      "url": "https://www.lodgecastiron.com/products/blacklock-skillet",
+      "affiliate": false,
+      "retailer": "Lodge (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "msr-pocketrocket-deluxe",
+      "label": "PocketRocket Deluxe stove",
+      "url": "https://www.msrgear.com/products/pocketrocket-deluxe-stove",
+      "affiliate": false,
+      "retailer": "MSR (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "fenix-hl18r-t-v2",
+      "label": "HL18R-T V2.0 headlamp",
+      "url": "https://www.fenixlighting.com/products/fenix-hl18r-t-v2-rechargeable-headlamp",
+      "affiliate": false,
+      "retailer": "Fenix Lighting (US distributor)",
+      "verified": true
+    },
+    {
+      "id": "hanks-everyday-belt",
+      "label": "The Everyday Work Belt",
+      "url": "https://www.hanksbelts.com/products/the-everyday-work-usa-made-solid-full-grain-leather-belt",
+      "affiliate": false,
+      "retailer": "Hanks Belts (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "nanuk-903",
+      "label": "NANUK 903 empty case",
+      "url": "https://nanuk.com/products/nanuk-903-empty",
+      "affiliate": false,
+      "retailer": "NANUK (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "nanuk-warranty",
+      "label": "limited lifetime warranty",
+      "url": "https://nanuk.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "NANUK (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "sawyer-squeeze",
+      "label": "Squeeze water filtration system",
+      "url": "https://sawyer.com/products/sawyer-squeeze-filter/",
+      "affiliate": false,
+      "retailer": "Sawyer (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "sawyer-lifetime-warranty",
+      "label": "lifetime warranty terms",
+      "url": "https://www.sawyer.com/legal/lifetime-warranty",
+      "affiliate": false,
+      "retailer": "Sawyer (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "vortex-crossfire-hd-10x42",
+      "label": "Crossfire HD 10x42 page",
+      "url": "https://vortexoptics.com/vortex-crossfire-hd-10x42-binoculars.html",
+      "affiliate": false,
+      "retailer": "Vortex Optics (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "llbean-guarantee",
+      "label": "L.L.Bean Our Guarantee (current)",
+      "url": "https://www.llbean.com/llb/shop/513705?page=our-guarantee",
+      "affiliate": false,
+      "retailer": "L.L.Bean",
+      "verified": true
+    },
+    {
+      "id": "npr-llbean-policy",
+      "label": "NPR: L.L.Bean scraps lifetime return policy (9 Feb 2018)",
+      "url": "https://www.npr.org/sections/thetwo-way/2018/02/09/584493046/l-l-bean-scraps-legendary-lifetime-return-policy",
+      "affiliate": false,
+      "retailer": "NPR",
+      "verified": true
+    },
+    {
+      "id": "pyrex-faq",
+      "label": "Pyrex FAQ: soda-lime against borosilicate",
+      "url": "https://pyrexhome.com/pages/frequently-asked-questions",
+      "affiliate": false,
+      "retailer": "Pyrex (Corelle Brands)",
+      "verified": true
+    },
+    {
+      "id": "wikipedia-pyrex",
+      "label": "Encyclopedia record: Pyrex composition and the 1998 change",
+      "url": "https://en.wikipedia.org/wiki/Pyrex",
+      "affiliate": false,
+      "retailer": "Wikipedia",
+      "verified": true
+    },
+    {
+      "id": "craftsman-warranty",
+      "label": "Craftsman warranty information",
+      "url": "https://www.craftsman.com/en-us/support/customer-support-manuals-and-warranty-help-craftsman/warranty-information-and-product",
+      "affiliate": false,
+      "retailer": "Craftsman (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "wikipedia-craftsman",
+      "label": "Encyclopedia record: Craftsman, Sears and the offshore move",
+      "url": "https://en.wikipedia.org/wiki/Craftsman_(tools)",
+      "affiliate": false,
+      "retailer": "Wikipedia",
+      "verified": true
+    },
+    {
+      "id": "sbd-craftsman-release",
+      "label": "Stanley Black & Decker completes the Craftsman purchase (9 Mar 2017)",
+      "url": "https://s29.q4cdn.com/245094436/files/doc_news/2017/03/09/stanley-black-decker-completes-purchase-craftsman-brand-sears.pdf",
+      "affiliate": false,
+      "retailer": "Stanley Black & Decker",
+      "verified": true
+    },
+    {
+      "id": "thermarest-xlite-nxt",
+      "label": "NeoAir XLite NXT sleeping pad",
+      "url": "https://cascadedesigns.com/products/neoair-xlite-nxt-sleeping-pad",
+      "affiliate": false,
+      "retailer": "Therm-a-Rest (Cascade Designs store)",
+      "verified": true
+    },
+    {
+      "id": "thermarest-warranty",
+      "label": "Limited Lifetime Warranty and repair FAQ",
+      "url": "https://cascadedesigns.com/pages/thermarest-warranty",
+      "affiliate": false,
+      "retailer": "Therm-a-Rest (Cascade Designs)",
+      "verified": true
+    },
+    {
+      "id": "thermarest-winglock-valve-kit",
+      "label": "WingLock Valve Repair Kit, sold as a part",
+      "url": "https://cascadedesigns.com/products/winglock-valve-repair-kit",
+      "affiliate": false,
+      "retailer": "Therm-a-Rest (Cascade Designs store)",
+      "verified": true
+    },
+    {
+      "id": "thermarest-field-repair-kit",
+      "label": "Instant Field Repair Kit, sold as a part",
+      "url": "https://cascadedesigns.com/products/instant-field-repair-kit",
+      "affiliate": false,
+      "retailer": "Therm-a-Rest (Cascade Designs store)",
+      "verified": true
+    },
+    {
+      "id": "thermarest-home-repair-kit",
+      "label": "Permanent Home Repair Kit, sold as a part",
+      "url": "https://cascadedesigns.com/products/permanent-home-repair-kit",
+      "affiliate": false,
+      "retailer": "Therm-a-Rest (Cascade Designs store)",
+      "verified": true
+    },
+    {
+      "id": "nemo-tensor-all-season",
+      "label": "Tensor All-Season sleeping pad",
+      "url": "https://www.nemoequipment.com/products/tensor-all-season-insulated-sleeping-pad",
+      "affiliate": false,
+      "retailer": "NEMO Equipment (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "nemo-guarantee",
+      "label": "The Adventure Forever Guarantee",
+      "url": "https://www.nemoequipment.com/pages/adventure-forever-guarantee",
+      "affiliate": false,
+      "retailer": "NEMO Equipment (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "nemo-repairs",
+      "label": "repairs and spare-part requests",
+      "url": "https://www.nemoequipment.com/pages/repairs",
+      "affiliate": false,
+      "retailer": "NEMO Equipment (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "bd-alpine-carbon-cork",
+      "label": "Alpine Carbon Cork Trekking Poles",
+      "url": "https://blackdiamondequipment.com/products/alpine-carbon-cork-trekking-poles",
+      "affiliate": false,
+      "retailer": "Black Diamond (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "bd-flicklock-pro-part",
+      "label": "FlickLock Pro 16 mm, sold as a part",
+      "url": "https://blackdiamondequipment.com/products/flicklock-pro-16-mm",
+      "affiliate": false,
+      "retailer": "Black Diamond (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "bd-middle-shaft-flicklock",
+      "label": "Carbon Middle Shaft with FlickLock, sold as a part",
+      "url": "https://blackdiamondequipment.com/products/carbon-middle-shaft-with-flicklock",
+      "affiliate": false,
+      "retailer": "Black Diamond (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "bd-carbide-tech-tips",
+      "label": "Carbide Tech Tips, sold as a part",
+      "url": "https://blackdiamondequipment.com/products/carbide-tech-tips",
+      "affiliate": false,
+      "retailer": "Black Diamond (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "ms-andesite-neo",
+      "label": "Andesite NEO carbon trekking poles",
+      "url": "https://mountainsmith.com/products/andesite-neo",
+      "affiliate": false,
+      "retailer": "Mountainsmith (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "ms-faq",
+      "label": "FAQ, including warranty and spare parts",
+      "url": "https://mountainsmith.com/pages/faq",
+      "affiliate": false,
+      "retailer": "Mountainsmith (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "ms-carbide-tips",
+      "label": "Carbide Tips, sold as a part",
+      "url": "https://mountainsmith.com/products/carbine-tips",
+      "affiliate": false,
+      "retailer": "Mountainsmith (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "ms-hiking-baskets",
+      "label": "2024 Hiking Baskets, sold as a part",
+      "url": "https://mountainsmith.com/products/2024-hiking-baskets",
+      "affiliate": false,
+      "retailer": "Mountainsmith (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "lodge-enamel-7-5qt",
+      "label": "7.5 Quart Essential Enamel Dutch Oven",
+      "url": "https://www.lodgecastiron.com/products/7-5-quart-enamel-dutch-oven",
+      "affiliate": false,
+      "retailer": "Lodge (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "lodge-warranty",
+      "label": "Made Right limited lifetime warranty",
+      "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+      "affiliate": false,
+      "retailer": "Lodge (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "tramontina-enamel-7qt",
+      "label": "7 Quart Enameled Cast Iron Dutch Oven",
+      "url": "https://www.tramontina.com/products/7-quart-cast-iron-dutch-oven",
+      "affiliate": false,
+      "retailer": "Tramontina (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "tramontina-warranty",
+      "label": "warranty questions",
+      "url": "https://www.tramontina.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "Tramontina (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "ws-precision-adjust-elite",
+      "label": "Precision Adjust ELITE knife sharpener",
+      "url": "https://www.worksharptools.com/products/precision-adjust-elite",
+      "affiliate": false,
+      "retailer": "Work Sharp (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "ws-replacement-plate",
+      "label": "Replacement 320 grit plate for the Precision Adjust",
+      "url": "https://www.worksharptools.com/products/replacement-320-grit-plate-for-the-precision-adjust",
+      "affiliate": false,
+      "retailer": "Work Sharp (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "ws-warranty-registration",
+      "label": "warranty registration",
+      "url": "https://www.worksharptools.com/pages/warranty-registration",
+      "affiliate": false,
+      "retailer": "Work Sharp (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "spyderco-sharpmaker",
+      "label": "Tri-Angle Sharpmaker",
+      "url": "https://www.spyderco.com/products/tri-angle-sharpmaker%C2%AE",
+      "affiliate": false,
+      "retailer": "Spyderco (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "spyderco-sharpmaker-stones",
+      "label": "Tri-Angle Sharpmaker stones, sold as a part",
+      "url": "https://www.spyderco.com/products/204-tri-angle-sharpmaker%C2%AE-stones",
+      "affiliate": false,
+      "retailer": "Spyderco (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "spyderco-warranty",
+      "label": "warranty",
+      "url": "https://www.spyderco.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "Spyderco (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "popov-traditional-bifold",
+      "label": "Traditional Bifold Leather Wallet",
+      "url": "https://popovleather.com/products/traditional-bifold-leather-wallet",
+      "affiliate": false,
+      "retailer": "Popov Leather (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "saddleback-medium-bifold",
+      "label": "Medium Bifold Wallet",
+      "url": "https://saddlebackleather.com/products/medium-bifold-wallet",
+      "affiliate": false,
+      "retailer": "Saddleback Leather (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "bigidea-bolt-action",
+      "label": "Bolt Action Pen",
+      "url": "https://bigidesign.com/products/bolt-action-pen",
+      "affiliate": false,
+      "retailer": "Big Idea Design (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "bigidea-warranty",
+      "label": "lifetime warranty and service",
+      "url": "https://bigidesign.com/pages/service-warranty",
+      "affiliate": false,
+      "retailer": "Big Idea Design (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "tactileturn-bolt-action",
+      "label": "Titanium Bolt Action Pen",
+      "url": "https://www.tactileturn.com/products/bolt-action-pen",
+      "affiliate": false,
+      "retailer": "Tactile Turn (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "tactileturn-warranty",
+      "label": "lifetime warranty",
+      "url": "https://www.tactileturn.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "Tactile Turn (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "rockwell-6s",
+      "label": "6S Adjustable Stainless Steel Razor",
+      "url": "https://rockwellrazors.com/products/rockwell-6s-adjustable-safety-razor",
+      "affiliate": false,
+      "retailer": "Rockwell Razors (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "henson-al13",
+      "label": "AL13 in aircraft aluminium",
+      "url": "https://hensonshaving.com/products/henson-al13-in-aircraft-aluminum",
+      "affiliate": false,
+      "retailer": "Henson Shaving (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "henson-warranty",
+      "label": "lifetime warranty and return policy",
+      "url": "https://hensonshaving.com/policies/refund-policy",
+      "affiliate": false,
+      "retailer": "Henson Shaving (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "davek-solo",
+      "label": "The Davek Solo umbrella",
+      "url": "https://davekny.com/products/the-davek-solo-2",
+      "affiliate": false,
+      "retailer": "Davek (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "davek-mini",
+      "label": "The Davek Mini umbrella",
+      "url": "https://davekny.com/products/the-davek-mini",
+      "affiliate": false,
+      "retailer": "Davek (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "davek-guarantee",
+      "label": "Forever Guarantee",
+      "url": "https://davekny.com/pages/lifetime-guarantee",
+      "affiliate": false,
+      "retailer": "Davek (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "davek-loss-protection",
+      "label": "Loss Protection",
+      "url": "https://davekny.com/pages/loss-protection",
+      "affiliate": false,
+      "retailer": "Davek (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "blunt-metro",
+      "label": "Blunt Metro umbrella",
+      "url": "https://www.bluntumbrellas.com/products/blunt-metro",
+      "affiliate": false,
+      "retailer": "Blunt Umbrellas (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "blunt-warranty",
+      "label": "two-year warranty",
+      "url": "https://www.bluntumbrellas.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "Blunt Umbrellas (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "felco-2",
+      "label": "FELCO 2 pruning shears",
+      "url": "https://www.felco.com/products/felco-2",
+      "affiliate": false,
+      "retailer": "Felco (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "felco-warranty",
+      "label": "warranty and repairs",
+      "url": "https://www.felco.com/pages/warranty-repairs",
+      "affiliate": false,
+      "retailer": "Felco (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "felco-blade",
+      "label": "2/3 replacement blade, sold as a part",
+      "url": "https://www.felco.com/products/2-3-blade",
+      "affiliate": false,
+      "retailer": "Felco (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "corona-bp-6250",
+      "label": "Aluminum Bypass Pruner, 1 in cut capacity",
+      "url": "https://www.coronatoolsusa.com/products/bp-6250",
+      "affiliate": false,
+      "retailer": "Corona Tools (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "corona-warranty",
+      "label": "warranty request and registration",
+      "url": "https://www.coronatoolsusa.com/pages/warranty",
+      "affiliate": false,
+      "retailer": "Corona Tools (manufacturer)",
+      "verified": true
+    }
   ]
 }
-
