@@ -103,14 +103,18 @@ single-product pages: each cycle adds one new niche **and** lifts one thin niche
 
 ## Lifetime cost
 
-A niche that has both a best pick and a cheaper pick prints one table: the best pick paid for once
-and replaced on its warranty, against the cheaper pick bought again at full price each time it
-fails. There is no slider and no script — the only input is how many cheaper units get used up, so
-that number is the row label and every row is printed.
+A niche that has a best pick, a cheaper pick **and warranty as one of its axes** prints one table: the best pick
+paid for once and replaced on its warranty, against the cheaper pick bought again at full price each time it fails.
+There is no slider and no script — the only input is how many cheaper units get used up, so that number is the row
+label and every row is printed.
 
 ```astro
 <LifetimeCost best={costSideOf(best)} cheaper={costSideOf(cheaper)} />
 ```
+
+The warranty condition is part of the rule, not a detail: the table's premise is a policy that pays for replacements,
+so a page that prints "no warranty is published" must not then price one. Where the axis is absent the section is
+simply not rendered.
 
 The arithmetic uses the two dated prices already on the page and nothing else. The rows are
 "cheaper units used up", not years: a lifespan is a prediction, and this site does not publish
