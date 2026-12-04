@@ -121,9 +121,9 @@ const hasRange = [bestNow, cheapNow].some((o) => o?.amountHigh && o.amountHigh >
       </table>
 
       <p class="callout">
-        <strong>The totals cross at {crossing.k}.</strong> {crossing.k} cheaper units cost{' '}
-        {money(crossing.spent, currency)} against {money(bestPrice, currency)} for one best pick — so
-        from that row down, the warranty is the cheaper way to keep the job done.
+        <strong>Totals cross at {crossing.k} cheaper units</strong> — {money(crossing.spent, currency)}{' '}
+        against {money(bestPrice, currency)} for one best pick. From that row down, the warranty is the
+        cheaper way to keep the job done.
       </p>
 
       <p class="note">
