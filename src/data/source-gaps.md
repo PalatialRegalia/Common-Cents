@@ -66,6 +66,11 @@ re-fetched since the research was written; an entry that is missing entirely app
 | Impact rating and weight | Black Diamond Spot | IPX7 is published; no drop figure and no weight appear on the page read |
 | Cell replacement procedure | Fenix HM50R V2.0 | replacement 16340 cells are sold, but whether they swap without tools is not stated |
 | Which term is authoritative | Fenix Lighting | the warranty page says limited lifetime while the PD36R page and earlier copy said five years; both are recorded on the brand page as a conflict |
+| Any warranty text at all | Nicks Handmade Boots | no warranty page exists, the product page prints no term, and the terms of service disclaim warranties of quality, so the warranty row is `n/a` rather than low |
+| Rebuild price and turnaround | White's Boots | the rebuild is quoted after an in-person assessment in Spokane; no figure or lead time is published |
+| Rebuild turnaround | Nicks Handmade Boots | the repairs page defines what a rebuild and a resole include but says nothing about how long either takes |
+| Leather weight and tannage | both resolable work boots | durability is judged on construction and on what the maker will rebuild, not on a published hide specification |
+| Last, height and sole of the pre-set boot | Nicks BuilderPro | those values are chosen in a configurator that does not surface them as text, so only the price and the construction claims are recorded |
 
 
 - **Klean Kanteen has no 32 oz hot-capable bottle.** Their Chug and Twist caps are specified for cold

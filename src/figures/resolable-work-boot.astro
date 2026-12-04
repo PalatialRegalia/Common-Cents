@@ -1,0 +1,55 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- the boot in section: upper left, sole stack running right -->
+  <line class="bp-centre" x1="40" y1="296" x2="740" y2="296" />
+
+  <!-- upper: shaft, vamp and toe, drawn as one outline -->
+  <path
+    class="bp-solid"
+    d="M92 96 L186 96 L186 168 C186 196 206 210 244 214 L404 226 C452 230 486 244 496 268 L500 292 L92 292 Z"
+  />
+
+  <!-- shaft top opening -->
+  <path class="bp-edge" d="M92 96 C124 84 154 84 186 96" />
+
+  <!-- lace line with hooks and eyelets -->
+  <path class="bp-edge" d="M212 108 L470 250" />
+  <circle class="bp-edge" cx="238" cy="128" r="5" />
+  <circle class="bp-edge" cx="268" cy="148" r="5" />
+  <circle class="bp-edge" cx="298" cy="168" r="5" />
+  <circle class="bp-edge" cx="328" cy="188" r="5" />
+  <circle class="bp-edge" cx="358" cy="208" r="5" />
+
+  <!-- welt: the stitched seam that makes the boot rebuildable -->
+  <path class="bp-solid" d="M92 292 L500 292 L500 306 L92 306 Z" />
+  <path
+    class="bp-hidden"
+    d="M104 299 L124 299 M136 299 L156 299 M168 299 L188 299 M200 299 L220 299 M232 299 L252 299 M264 299 L284 299 M296 299 L316 299 M328 299 L348 299 M360 299 L380 299 M392 299 L412 299 M424 299 L444 299 M456 299 L476 299"
+  />
+
+  <!-- leather midsole -->
+  <path class="bp-solid" d="M88 306 L504 306 L504 324 L88 324 Z" />
+
+  <!-- outsole with lug teeth -->
+  <path class="bp-solid" d="M84 324 L508 324 L508 348 L84 348 Z" />
+  <path
+    class="bp-edge"
+    d="M96 348 L96 360 L112 360 L112 348 M132 348 L132 360 L148 360 L148 348 M168 348 L168 360 L184 360 L184 348 M204 348 L204 360 L220 360 L220 348 M240 348 L240 360 L256 360 L256 348 M276 348 L276 360 L292 360 L292 348 M312 348 L312 360 L328 360 L328 348 M348 348 L348 360 L364 360 L364 348 M384 348 L384 360 L400 360 L400 348 M420 348 L420 360 L436 360 L436 348 M456 348 L456 360 L472 360 L472 348"
+  />
+
+  <!-- heel block -->
+  <path class="bp-solid" d="M84 324 L84 372 L188 372 L188 348" />
+  <path class="bp-edge" d="M96 356 L176 356" />
+
+  <!-- heel counter seam -->
+  <path class="bp-edge" d="M120 110 C112 168 122 220 150 258" />
+
+  <!-- pull loop at the back -->
+  <path class="bp-edge" d="M92 96 C76 84 74 66 92 58" />
+
+  <!-- stitching run along the vamp -->
+  <path class="bp-hidden" d="M212 214 C268 216 330 222 400 232" />
+</Wireframe>

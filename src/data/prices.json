@@ -897,6 +897,44 @@
           "note": "Black and White are both $279.00 and both in stock. The store presents prices in USD, which was checked at the cart endpoint rather than assumed from a .com address."
         }
       ]
+    },
+    "nicks-builderpro": {
+      "currency": "USD",
+      "variant": "BuilderPro, Legacy Quick Ship preset (one configuration)",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://nicksboots.com/products/builderpro%C2%AE-legacy-quick-ship-new",
+        "linkId": "nicks-builderpro"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 634,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "One purchasable variant at $634.00: the pre-set Legacy Quick Ship configuration. A built-to-order boot with a different last, height or leather is a different product on this store and is not this price."
+        }
+      ]
+    },
+    "whites-original-smokejumper": {
+      "currency": "USD",
+      "variant": "The Original Smokejumper, 10-inch, single configuration",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.whitesboots.com/products/the-original-smokejumper",
+        "linkId": "whites-smokejumper"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 775,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "One variant, in stock, $775.00. The lace-to-toe Smokejumper is a separate listing at the same price, and the electrical-hazard C409 is $675."
+        }
+      ]
     }
   }
 }

@@ -47,7 +47,7 @@ Each cycle therefore does one of two things:
 | --- | --- | --- | --- |
 | Chef's knife (8 in) | the single most-researched kitchen purchase; enormous candidate set | **done** | blade alloy is unpublished by both brands; weight unverified |
 | Cast iron skillet | the archetypal buy-once object; strong BIFL signal | **done** | Stargazer publishes no weight; Lodge publishes no warranty |
-| Work boots (resolable) | highest-value durable purchase in the list | queued | welt type, resole service and price, leather tannage |
+| Work boots (resolable) | highest-value durable purchase in the list | **done** | Nick's, White's and Frank's all readable; Red Wing, Danner, Thorogood still are not |
 | Headlamp | high volume, high failure rates, battery standards | **done** | Black Diamond and Fenix both readable; Petzl still is not needed |
 | Rain shell | high price, high disappointment rate | queued | hydrostatic head, membrane, DWR, repair service |
 | Coffee grinder (burr) | expensive, repairable, strong enthusiast demand | **done** | Fellow and Timemore readable, Baratza not; no maker publishes burr life in kilograms |
@@ -74,7 +74,13 @@ Eighteen of eighteen niches carry at least two products, and seventeen rank at l
 exception is the liquid-fuel lighter, where the third lighter is listed unranked because its price and documentation
 do not support an order.
 
-Built on 2026-12-04, both from Tier A:
+Built on 2026-12-04:
+
+- **Resolable work boot** — the queue's highest-value Tier A item, and its recorded blocker was wrong: Red Wing and
+  Danner still do not answer, but Nick's, White's and Frank's all expose readable feeds. The comparison is Nick's
+  BuilderPro against White's Original Smokejumper. The finding is a clean split in what the two makers publish: Nick's
+  prints the rebuild price ($339) and no warranty at all, White's prints a one-year warranty and quotes rebuilds only
+  after an assessment. Neither page lets a buyer cost ten years before spending ten years' money.
 
 - **Headlamp** — the queue said this niche needed Black Diamond plus a second brand reached another way, because Petzl
   is not a Shopify storefront. Both Black Diamond and Fenix expose readable feeds, so the comparison is the Spot

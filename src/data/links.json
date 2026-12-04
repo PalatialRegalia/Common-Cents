@@ -83,7 +83,13 @@
     { "id": "fellow-warranty", "label": "warranty terms", "url": "https://fellowproducts.com/pages/warranty", "affiliate": false, "retailer": "Fellow (manufacturer)", "verified": true },
     { "id": "fellow-opus-inner-burr", "label": "Opus Gen 2 inner burr, sold as a part", "url": "https://fellowproducts.com/products/opus-gen-2-standard-inner-burr", "affiliate": false, "retailer": "Fellow (manufacturer)", "verified": true },
     { "id": "fellow-opus-hopper", "label": "Opus Gen 2 hopper, sold as a part", "url": "https://fellowproducts.com/products/opus-gen-2-hopper", "affiliate": false, "retailer": "Fellow (manufacturer)", "verified": true },
-    { "id": "timemore-bricks-01s", "label": "Bricks 01s electric grinder", "url": "https://www.timemore.com/products/timemore-bricks-01s-electric-coffee-grinder", "affiliate": false, "retailer": "Timemore (manufacturer)", "verified": true }
+    { "id": "timemore-bricks-01s", "label": "Bricks 01s electric grinder", "url": "https://www.timemore.com/products/timemore-bricks-01s-electric-coffee-grinder", "affiliate": false, "retailer": "Timemore (manufacturer)", "verified": true },
+    { "id": "nicks-builderpro", "label": "BuilderPro, Legacy Quick Ship", "url": "https://nicksboots.com/products/builderpro%C2%AE-legacy-quick-ship-new", "affiliate": false, "retailer": "Nicks Handmade Boots (manufacturer)", "verified": true },
+    { "id": "nicks-repairs", "label": "repairs, resoles and rebuilds", "url": "https://nicksboots.com/pages/repairs", "affiliate": false, "retailer": "Nicks Handmade Boots (manufacturer)", "verified": true },
+    { "id": "nicks-standard-rebuild", "label": "Nicks Standard Rebuild, sold as a service", "url": "https://nicksboots.com/products/nicks-standard-rebuild", "affiliate": false, "retailer": "Nicks Handmade Boots (manufacturer)", "verified": true },
+    { "id": "whites-smokejumper", "label": "The Original Smokejumper", "url": "https://www.whitesboots.com/products/the-original-smokejumper", "affiliate": false, "retailer": "White's Boots (manufacturer)", "verified": true },
+    { "id": "whites-rebuilds", "label": "rebuild service", "url": "https://www.whitesboots.com/pages/rebuilds", "affiliate": false, "retailer": "White's Boots (manufacturer)", "verified": true },
+    { "id": "whites-warranty", "label": "limited warranty", "url": "https://www.whitesboots.com/pages/warranty", "affiliate": false, "retailer": "White's Boots (manufacturer)", "verified": true }
   ]
 }
 
