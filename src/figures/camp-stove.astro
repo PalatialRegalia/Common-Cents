@@ -1,0 +1,51 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- fuel bottle at the left, pump inside its neck -->
+  <rect class="bp-solid" x="60" y="196" width="86" height="130" rx="10" />
+  <rect class="bp-solid" x="88" y="170" width="30" height="30" rx="4" />
+  <path class="bp-edge" d="M74 214 L132 214 M74 236 L132 236 M74 258 L132 258 M74 280 L132 280" />
+
+  <!-- pump plunger and valve -->
+  <rect class="bp-solid" x="92" y="140" width="22" height="32" rx="3" />
+  <path class="bp-solid" d="M103 140 L103 118" />
+  <circle class="bp-solid" cx="103" cy="112" r="9" />
+
+  <!-- fuel line to the burner -->
+  <path class="bp-edge" d="M118 156 C176 156 196 176 210 200" />
+
+  <!-- burner: stem, head, flame ports -->
+  <rect class="bp-solid" x="204" y="196" width="16" height="96" rx="3" />
+  <path class="bp-solid" d="M186 178 L238 178 L246 196 L178 196 Z" />
+  <path class="bp-edge" d="M190 184 L194 192 M202 183 L206 192 M214 183 L218 192 M226 183 L230 192" />
+
+  <!-- pot supports, splayed -->
+  <path class="bp-solid" d="M178 196 L142 168" />
+  <path class="bp-solid" d="M246 196 L282 168" />
+  <path class="bp-solid" d="M212 196 L212 158" />
+
+  <!-- the pot, resting on the supports -->
+  <path class="bp-solid" d="M126 158 L298 158 L298 104 L126 104 Z" />
+  <path class="bp-edge" d="M126 120 L298 120" />
+  <path class="bp-solid" d="M298 108 C316 108 316 130 298 130" />
+
+  <!-- valve knob -->
+  <circle class="bp-solid" cx="252" cy="216" r="12" />
+  <path class="bp-edge" d="M252 204 L252 228 M240 216 L264 216" />
+
+  <!-- the flame, drawn as the cone it is -->
+  <path class="bp-edge" d="M212 176 C204 160 212 146 212 138 C212 146 220 160 212 176" />
+
+  <!-- ground line -->
+  <path class="bp-hidden" d="M60 330 L700 330" />
+
+  <!-- a second head, the canister type, drawn beside for scale -->
+  <rect class="bp-solid" x="430" y="252" width="76" height="78" rx="8" />
+  <path class="bp-solid" d="M446 252 L446 214 L490 214 L490 252" />
+  <path class="bp-solid" d="M442 214 L434 178" />
+  <path class="bp-solid" d="M494 214 L502 178" />
+  <path class="bp-solid" d="M446 214 L446 178" />
+  <circle class="bp-solid" cx="468" cy="222" r="10" />
+</Wireframe>

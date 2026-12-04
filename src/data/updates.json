@@ -5,6 +5,20 @@
       "date": "2026-12-04",
       "kind": "note",
       "targetType": "niche",
+      "targetId": "camp-stove",
+      "summary": "New niche: camp stoves, compared inside one maker so the fuel system is the only variable. MSR's WhisperLite at $139.95 ranks first over the PocketRocket 2 at $49.95 because the maker sells its pump at $56.95, its plunger at $6.95 and a service kit at $51.95, while the canister stove has no parts listing and burns a canister that cannot be refilled."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "leather-belt",
+      "summary": "New niche: leather belts, where both candidates promise a hundred years. Hanks' Montana Bison Double Layer at $159.00 ranks above Saddleback's Old Bull at $99.00 because its warranty answers what the other leaves open — it transfers to an heir, covers buckle failure, and states its rules on punching holes — and because Chicago screws make the buckle a part the owner can change."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
       "targetId": "raw-denim-jeans",
       "summary": "New niche: raw denim jeans. Left Field's Smokestack 18 oz at $325.00 ranks first over 3sixteen's CS-100xk at $290.00, on the one thing either brand publishes about the years after the sale: Left Field sells chainstitch hemming at $10 and darning at $0.00 as products, while 3sixteen offers no repair channel and its FAQ tells owners to repair holes early and themselves."
     },

@@ -55,26 +55,33 @@ Each cycle therefore does one of two things:
 
 ## Tier B — after Tier A
 
-| Niche | Note |
-| --- | --- |
-| Axe / hatchet | head steel, handle replacement |
-| Camp stove | repairable liquid-fuel vs canister |
-| Sleeping pad | valve and baffle failures |
-| Trekking poles | lock mechanism failure modes |
-| Water filter | cartridge life, flow rate |
-| Dutch oven (enamelled) | enamel chipping vs bare iron |
-| Kitchen knife sharpener | system vs stone |
-| Leather belt | tannage, stitching, hardware |
-| Wallet (bifold) | already researched in the source notes (Saddleback) |
-| EDC pen | already researched in the source notes (Fisher Space Pen) |
+| Niche | Note | Status |
+| --- | --- | --- |
+| Axe / hatchet | head steel, handle replacement | **blocked** — Gränsfors, Council Tool and Helko return 404; Hults Bruk and Fiskars return 429 |
+| Camp stove | repairable liquid-fuel vs canister | **done** — MSR readable in USD; Primus prices in SEK, so the comparison stays inside MSR |
+| Sleeping pad | valve and baffle failures | queued — Therm-a-Rest, NEMO, Big Agnes, Sea to Summit and Klymit all readable |
+| Trekking poles | lock mechanism failure modes | queued — Leki blocked; Gossamer Gear, Mountainsmith, Helinox and Black Diamond readable |
+| Water filter | cartridge life, flow rate | queued — Katadyn prices in EUR; LifeStraw, Grayl and Platypus are USD |
+| Dutch oven (enamelled) | enamel chipping vs bare iron | queued — Le Creuset and Staub blocked; Lodge and Tramontina readable |
+| Kitchen knife sharpener | system vs stone | queued — Work Sharp, Spyderco, Chef's Choice and Wicked Edge readable |
+| Leather belt | tannage, stitching, hardware | **done** — Saddleback and Hanks both readable in USD, both with 100-year warranties |
+| Wallet (bifold) | already researched in the source notes (Saddleback) | queued — Saddleback, Popov and Tanner readable; Bellroy is not |
+| EDC pen | already researched in the source notes (Fisher Space Pen) | queued — Space Pen rate-limits; Big Idea Design, Tactile Turn and Zebra readable |
 
 ## Coverage — where each niche stands
 
-Twenty of twenty niches carry at least two products, and nineteen rank at least two against each other. The one
-exception is the liquid-fuel lighter, where the third lighter is listed unranked because its price and documentation
-do not support an order.
+Twenty-two of twenty-two niches carry at least two products, and twenty-one rank at least two against each other. The
+one exception is the liquid-fuel lighter, where the third lighter is listed unranked because its price and
+documentation do not support an order.
 
-Built on 2026-12-04:
+Built on 2026-12-04 (Tier B, first batch):
+
+- **Camp stove** — Primus is priced in SEK, so the liquid-fuel-versus-canister question is answered inside one maker
+  instead of across two: the MSR WhisperLite against the MSR PocketRocket 2. The finding is the parts counter — a pump
+  at $56.95, a plunger at $6.95 and a service kit at $51.95 against a stove with no parts listing at all.
+- **Leather belt** — Saddleback and Hanks both sell a belt with a 100-year warranty, at $99 and $159. The order turns on
+  what each warranty answers: Hanks' FAQ covers inheritance, buckle failure, self-punched holes and weight change;
+  Saddleback's page leaves "misuse" to photographs.
 
 - **Raw denim jeans** — Naked & Famous, Left Field and 3sixteen all expose readable feeds. The pair is Left Field's
   18 oz Kibata against 3sixteen's rinsed Kuroki 14 oz, and the order turns on the only after-sales fact either brand

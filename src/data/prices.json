@@ -973,6 +973,82 @@
           "note": "Twelve waist sizes, all $325.00 and all in stock at check. The 21 oz Kibata version is a separate listing at $350.00."
         }
       ]
+    },
+    "msr-whisperlite": {
+      "currency": "USD",
+      "variant": "WhisperLite stove, single configuration",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.msrgear.com/products/whisperlite-stove",
+        "linkId": "msr-whisperlite"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 139.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Stove only: no fuel bottle and no white gas are included at this price. The store's prices were confirmed in USD at the cart endpoint."
+        }
+      ]
+    },
+    "msr-pocketrocket-2": {
+      "currency": "USD",
+      "variant": "PocketRocket 2 stove, single configuration",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.msrgear.com/products/pocketrocket-2-stove",
+        "linkId": "msr-pocketrocket-2"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 49.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Stove only: the canister is bought separately and is not refillable, which the maker states on the product page."
+        }
+      ]
+    },
+    "saddleback-old-bull-belt": {
+      "currency": "USD",
+      "variant": "Old Bull Leather Belt, 36 waist sizes",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://saddlebackleather.com/products/old-bull-leather-belt",
+        "linkId": "saddleback-old-bull-belt"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 99,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Thirty-six waist sizes, all $99.00 and all in stock at check. The Italian Casual and Italian Dress belts are separate products at $129.00."
+        }
+      ]
+    },
+    "hanks-montana-bison-belt": {
+      "currency": "USD",
+      "variant": "The Montana Bison Double Layer, 1.5 in, 48 sizes",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.hanksbelts.com/products/montana-double-bison-leather-belt",
+        "linkId": "hanks-montana-belt"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 159,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Forty-eight size and colour combinations, all $159.00; three were sold out at check, so this is the in-stock price for the rest."
+        }
+      ]
     }
   }
 }

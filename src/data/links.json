@@ -95,7 +95,15 @@
     { "id": "leftfield-smokestack-18oz", "label": "Smokestack 18 oz Kibata denim", "url": "https://leftfieldnyc.com/products/smokestack-18-oz-sulphur-black-black-japanese-kibataloomstate-denim", "affiliate": false, "retailer": "Left Field NYC (manufacturer)", "verified": true },
     { "id": "leftfield-repairs", "label": "repairs and alterations menu", "url": "https://leftfieldnyc.com/collections/repairs-alterations", "affiliate": false, "retailer": "Left Field NYC (manufacturer)", "verified": true },
     { "id": "leftfield-chainstitch-hem", "label": "chainstitch hemming, sold as a service", "url": "https://leftfieldnyc.com/products/chainstich-hem", "affiliate": false, "retailer": "Left Field NYC (manufacturer)", "verified": true },
-    { "id": "leftfield-darning", "label": "darning and denim repair, sold as a service", "url": "https://leftfieldnyc.com/products/darning-denim-repair", "affiliate": false, "retailer": "Left Field NYC (manufacturer)", "verified": true }
+    { "id": "leftfield-darning", "label": "darning and denim repair, sold as a service", "url": "https://leftfieldnyc.com/products/darning-denim-repair", "affiliate": false, "retailer": "Left Field NYC (manufacturer)", "verified": true },
+    { "id": "msr-whisperlite", "label": "WhisperLite stove", "url": "https://www.msrgear.com/products/whisperlite-stove", "affiliate": false, "retailer": "MSR (manufacturer)", "verified": true },
+    { "id": "msr-pocketrocket-2", "label": "PocketRocket 2 stove", "url": "https://www.msrgear.com/products/pocketrocket-2-stove", "affiliate": false, "retailer": "MSR (manufacturer)", "verified": true },
+    { "id": "msr-service-kit", "label": "Expedition Service Kit, sold as a part", "url": "https://www.msrgear.com/products/expedition-service-kit", "affiliate": false, "retailer": "MSR (manufacturer)", "verified": true },
+    { "id": "msr-fuel-pump", "label": "Standard Fuel Pump, sold as a part", "url": "https://www.msrgear.com/products/standard-msr-fuel-pump", "affiliate": false, "retailer": "MSR (manufacturer)", "verified": true },
+    { "id": "saddleback-old-bull-belt", "label": "Old Bull Leather Belt", "url": "https://saddlebackleather.com/products/old-bull-leather-belt", "affiliate": false, "retailer": "Saddleback Leather (manufacturer)", "verified": true },
+    { "id": "saddleback-warranty", "label": "100 Year Warranty", "url": "https://saddlebackleather.com/pages/warranty", "affiliate": false, "retailer": "Saddleback Leather (manufacturer)", "verified": true },
+    { "id": "hanks-montana-belt", "label": "The Montana Bison Double Layer", "url": "https://www.hanksbelts.com/products/montana-double-bison-leather-belt", "affiliate": false, "retailer": "Hanks Belts (manufacturer)", "verified": true },
+    { "id": "hanks-warranty", "label": "100 Year Warranty", "url": "https://www.hanksbelts.com/pages/100-year-warranty", "affiliate": false, "retailer": "Hanks Belts (manufacturer)", "verified": true }
   ]
 }
 

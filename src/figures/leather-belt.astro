@@ -1,0 +1,45 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- the strap, laid flat and running right: two parallel edges -->
+  <path class="bp-solid" d="M188 176 L724 176 L724 252 L188 252 Z" />
+  <path class="bp-hidden" d="M200 184 L712 184 M200 244 L712 244" />
+
+  <!-- buckle at the left: frame, prong, bar -->
+  <rect class="bp-solid" x="88" y="160" width="104" height="108" rx="10" />
+  <path class="bp-solid" d="M192 214 L262 214" />
+  <path class="bp-edge" d="M104 176 L104 252 M112 176 L112 252" />
+  <circle class="bp-solid" cx="214" cy="214" r="7" />
+
+  <!-- keeper loop -->
+  <path class="bp-solid" d="M300 168 L324 168 L324 260 L300 260 Z" />
+
+  <!-- punched holes, spaced along the tail -->
+  <circle class="bp-edge" cx="470" cy="214" r="9" />
+  <circle class="bp-edge" cx="530" cy="214" r="9" />
+  <circle class="bp-edge" cx="590" cy="214" r="9" />
+  <circle class="bp-edge" cx="650" cy="214" r="9" />
+  <circle class="bp-edge" cx="710" cy="214" r="9" />
+
+  <!-- Chicago screws on the screwed construction -->
+  <circle class="bp-solid" cx="352" cy="196" r="9" />
+  <circle class="bp-solid" cx="352" cy="232" r="9" />
+  <path class="bp-edge" d="M348 196 L356 196 M348 232 L356 232" />
+
+  <!-- section through the strap, below: single hide against two layers -->
+  <path class="bp-solid" d="M300 300 L470 300 L470 336 L300 336 Z" />
+  <path class="bp-edge" d="M300 318 L470 318" />
+
+  <path class="bp-solid" d="M520 300 L700 300 L700 318 L520 318 Z" />
+  <path class="bp-solid" d="M520 318 L700 318 L700 336 L520 336 Z" />
+  <path class="bp-edge" d="M520 318 L700 318" />
+
+  <!-- stitch line across the double layer -->
+  <path class="bp-hidden" d="M528 308 L692 308 M528 328 L692 328" />
+
+  <!-- grain, drawn as the top edge of the hide -->
+  <path class="bp-hidden" d="M300 296 C330 288 350 304 380 296 C410 288 440 304 470 296" />
+  <path class="bp-hidden" d="M520 296 C550 288 570 304 610 296 C650 288 670 304 700 296" />
+</Wireframe>

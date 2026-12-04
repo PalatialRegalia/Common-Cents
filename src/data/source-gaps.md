@@ -75,6 +75,10 @@ re-fetched since the research was written; an entry that is missing entirely app
 | Denim mill | Left Field Smokestack | described only as Japanese Kibata; the 3sixteen names Kuroki Mills, so the mills cannot be compared |
 | Wear life in wears or washes | both raw denim jeans | neither maker publishes a service life, and darning has no published interval |
 | Fit measurements | Left Field Smokestack | 3sixteen publishes a full twelve-size measurement chart on the product page; Left Field's table did not surface as text, so fit is not scored |
+| Which MSR warranty term applies | MSR WhisperLite and PocketRocket 2 | the range is described as "Limited Lifetime or 3-Year" depending on product, and the warranty page renders by script with no recoverable terms |
+| Postage on a 100-year claim | Saddleback and Hanks | neither page states who pays carriage on a warranty repair |
+| Hide weight and tannery | both leather belts | thickness and ounce figures are published, but no tannery and no square-foot weight, so durability is a recorded flat row |
+| Fuel and bottle cost | MSR WhisperLite | the stove needs a fuel bottle and white gas, neither included at $139.95 and neither priced here |
 
 
 - **Klean Kanteen has no 32 oz hot-capable bottle.** Their Chug and Twist caps are specified for cold
