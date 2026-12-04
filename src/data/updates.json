@@ -5,6 +5,13 @@
       "date": "2026-12-04",
       "kind": "note",
       "targetType": "niche",
+      "targetId": "water-filter",
+      "summary": "New niche: water filters. LifeStraw's Peak Series gravity system at $95.95 ranks first over Grayl's GeoPress at $99.95 because its membrane is rated at 2,000 litres and the GeoPress cartridge has no published volume at all. The purifier keeps the best warranty on the site at ten years, but the part that wears has no published life and its $29.95 replacement was out of stock in every colourway."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
       "targetId": "camp-stove",
       "summary": "New niche: camp stoves, compared inside one maker so the fuel system is the only variable. MSR's WhisperLite at $139.95 ranks first over the PocketRocket 2 at $49.95 because the maker sells its pump at $56.95, its plunger at $6.95 and a service kit at $51.95, while the canister stove has no parts listing and burns a canister that cannot be refilled."
     },

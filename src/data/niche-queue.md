@@ -61,7 +61,7 @@ Each cycle therefore does one of two things:
 | Camp stove | repairable liquid-fuel vs canister | **done** — MSR readable in USD; Primus prices in SEK, so the comparison stays inside MSR |
 | Sleeping pad | valve and baffle failures | queued — Therm-a-Rest, NEMO, Big Agnes, Sea to Summit and Klymit all readable |
 | Trekking poles | lock mechanism failure modes | queued — Leki blocked; Gossamer Gear, Mountainsmith, Helinox and Black Diamond readable |
-| Water filter | cartridge life, flow rate | queued — Katadyn prices in EUR; LifeStraw, Grayl and Platypus are USD |
+| Water filter | cartridge life, flow rate | **done** — Katadyn prices in EUR and was dropped; LifeStraw against Grayl, both USD |
 | Dutch oven (enamelled) | enamel chipping vs bare iron | queued — Le Creuset and Staub blocked; Lodge and Tramontina readable |
 | Kitchen knife sharpener | system vs stone | queued — Work Sharp, Spyderco, Chef's Choice and Wicked Edge readable |
 | Leather belt | tannage, stitching, hardware | **done** — Saddleback and Hanks both readable in USD, both with 100-year warranties |
@@ -70,11 +70,17 @@ Each cycle therefore does one of two things:
 
 ## Coverage — where each niche stands
 
-Twenty-two of twenty-two niches carry at least two products, and twenty-one rank at least two against each other. The
-one exception is the liquid-fuel lighter, where the third lighter is listed unranked because its price and
+Twenty-three of twenty-three niches carry at least two products, and twenty-two rank at least two against each other.
+The one exception is the liquid-fuel lighter, where the third lighter is listed unranked because its price and
 documentation do not support an order.
 
-Built on 2026-12-04 (Tier B, first batch):
+Built on 2026-12-04 (Tier B, second batch):
+
+- **Water filter** — LifeStraw's gravity system at $95.95 against Grayl's GeoPress at $99.95. The order turns on one
+  figure: the LifeStraw membrane is rated at 2,000 litres and the GeoPress cartridge has no published volume. The
+  purifier keeps the longest warranty on the site, ten years, over a part whose life nobody states.
+- Katadyn was dropped for pricing in EUR, which is the second brand lost to currency after Primus. Any future niche
+  built from a European storefront needs the cart-endpoint check before anything else.
 
 - **Camp stove** — Primus is priced in SEK, so the liquid-fuel-versus-canister question is answered inside one maker
   instead of across two: the MSR WhisperLite against the MSR PocketRocket 2. The finding is the parts counter — a pump

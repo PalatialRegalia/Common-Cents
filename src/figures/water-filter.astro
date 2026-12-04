@@ -1,0 +1,41 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- gravity bag, hanging: bag outline with a hang loop at the top -->
+  <path class="bp-solid" d="M96 88 C96 70 116 62 140 62 L268 62 C292 62 312 70 312 88 L312 268 C312 292 292 306 268 306 L140 306 C116 306 96 292 96 268 Z" />
+  <path class="bp-edge" d="M140 62 C140 44 268 44 268 62" />
+
+  <!-- water line inside the bag -->
+  <path class="bp-hidden" d="M104 168 C160 156 248 180 304 168" />
+
+  <!-- the outlet and the filter housing at the bottom -->
+  <path class="bp-solid" d="M184 306 L184 330 L224 330 L224 306" />
+  <rect class="bp-solid" x="172" y="330" width="64" height="46" rx="8" />
+  <path class="bp-edge" d="M180 342 L228 342 M180 356 L228 356" />
+
+  <!-- the hose leaving the filter -->
+  <path class="bp-edge" d="M204 376 C204 400 236 402 236 424" />
+
+  <!-- a second element: the press purifier, drawn as a cylinder with a plunger -->
+  <rect class="bp-solid" x="404" y="150" width="104" height="186" rx="12" />
+  <rect class="bp-solid" x="420" y="118" width="72" height="34" rx="8" />
+  <path class="bp-edge" d="M456 118 L456 96" />
+  <rect class="bp-solid" x="424" y="84" width="64" height="16" rx="8" />
+
+  <!-- inner cartridge, drawn inside the shell -->
+  <rect class="bp-solid" x="420" y="176" width="72" height="132" rx="8" />
+  <path class="bp-edge" d="M430 190 L482 190 M430 210 L482 210 M430 230 L482 230 M430 250 L482 250 M430 270 L482 270" />
+
+  <!-- the pour spout -->
+  <path class="bp-solid" d="M508 172 L548 158 L548 182 L508 196 Z" />
+
+  <!-- base ring -->
+  <path class="bp-solid" d="M392 336 L520 336 L520 356 L392 356 Z" />
+
+  <!-- membrane cross-section: mesh between two screens, at the right -->
+  <rect class="bp-solid" x="596" y="196" width="112" height="70" rx="6" />
+  <path class="bp-edge" d="M596 214 L708 214 M596 246 L708 246" />
+  <path class="bp-hidden" d="M604 220 L604 240 M614 220 L614 240 M624 220 L624 240 M634 220 L634 240 M644 220 L644 240 M654 220 L654 240 M664 220 L664 240 M674 220 L674 240 M684 220 L684 240 M694 220 L694 240" />
+</Wireframe>

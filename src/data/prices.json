@@ -1049,6 +1049,44 @@
           "note": "Forty-eight size and colour combinations, all $159.00; three were sold out at check, so this is the in-stock price for the rest."
         }
       ]
+    },
+    "grayl-geopress": {
+      "currency": "USD",
+      "variant": "GeoPress 24 oz purifier, Oasis Green (colourways priced alike)",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.grayl.com/products/24oz-geopress-purifier-oasis-green",
+        "linkId": "grayl-geopress"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 99.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "One variant per colourway at $99.95; Oasis Green was in stock at check. The titanium GeoPress is a separate product at $219.95. Replacement cartridges are $29.95 and were sold out in every colourway."
+        }
+      ]
+    },
+    "lifestraw-peak-gravity-8l": {
+      "currency": "USD",
+      "variant": "Peak Series Gravity Filter System, 8 L, Dark Mountain Gray",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.lifestraw.com/products/lifestraw-peak-series-gravity-filter-system-8l",
+        "linkId": "lifestraw-peak-gravity-8l"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 95.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Two colourways at $95.95; Mountain Blue was sold out and Dark Mountain Gray was in stock at check, so this is the price of the one you could actually buy."
+        }
+      ]
     }
   }
 }

@@ -79,6 +79,10 @@ re-fetched since the research was written; an entry that is missing entirely app
 | Postage on a 100-year claim | Saddleback and Hanks | neither page states who pays carriage on a warranty repair |
 | Hide weight and tannery | both leather belts | thickness and ounce figures are published, but no tannery and no square-foot weight, so durability is a recorded flat row |
 | Fuel and bottle cost | MSR WhisperLite | the stove needs a fuel bottle and white gas, neither included at $139.95 and neither priced here |
+| Rated volume of the cartridge | Grayl GeoPress | the maker publishes what it removes and how fast, not how many litres it lasts, so durability cannot be scored higher |
+| Flow rate | LifeStraw Peak gravity 8 L | no litres-per-minute figure is published on the page read |
+| Replacement stock | both water filters | the LifeStraw membrane at $17.95 and every GeoPress cartridge at $29.95 were out of stock at check, so the replacement path is priced but unverified |
+| Exclusions beside the term | Grayl | the ten year guarantee is one sentence with no exclusion list, procedure or postage terms |
 
 
 - **Klean Kanteen has no 32 oz hot-capable bottle.** Their Chug and Twist caps are specified for cold

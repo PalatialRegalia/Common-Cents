@@ -103,7 +103,12 @@
     { "id": "saddleback-old-bull-belt", "label": "Old Bull Leather Belt", "url": "https://saddlebackleather.com/products/old-bull-leather-belt", "affiliate": false, "retailer": "Saddleback Leather (manufacturer)", "verified": true },
     { "id": "saddleback-warranty", "label": "100 Year Warranty", "url": "https://saddlebackleather.com/pages/warranty", "affiliate": false, "retailer": "Saddleback Leather (manufacturer)", "verified": true },
     { "id": "hanks-montana-belt", "label": "The Montana Bison Double Layer", "url": "https://www.hanksbelts.com/products/montana-double-bison-leather-belt", "affiliate": false, "retailer": "Hanks Belts (manufacturer)", "verified": true },
-    { "id": "hanks-warranty", "label": "100 Year Warranty", "url": "https://www.hanksbelts.com/pages/100-year-warranty", "affiliate": false, "retailer": "Hanks Belts (manufacturer)", "verified": true }
+    { "id": "hanks-warranty", "label": "100 Year Warranty", "url": "https://www.hanksbelts.com/pages/100-year-warranty", "affiliate": false, "retailer": "Hanks Belts (manufacturer)", "verified": true },
+    { "id": "grayl-geopress", "label": "GeoPress purifier", "url": "https://www.grayl.com/products/24oz-geopress-purifier-oasis-green", "affiliate": false, "retailer": "Grayl (manufacturer)", "verified": true },
+    { "id": "grayl-guarantee", "label": "10 year guarantee", "url": "https://www.grayl.com/pages/guarantee", "affiliate": false, "retailer": "Grayl (manufacturer)", "verified": true },
+    { "id": "grayl-geopress-cartridge", "label": "GeoPress replacement cartridge", "url": "https://www.grayl.com/products/geopress-purifier-cartridge", "affiliate": false, "retailer": "Grayl (manufacturer)", "verified": true },
+    { "id": "lifestraw-peak-gravity-8l", "label": "Peak Series Gravity Filter System, 8 L", "url": "https://www.lifestraw.com/products/lifestraw-peak-series-gravity-filter-system-8l", "affiliate": false, "retailer": "LifeStraw (manufacturer)", "verified": true },
+    { "id": "lifestraw-warranty", "label": "3-year warranty", "url": "https://www.lifestraw.com/pages/warranty", "affiliate": false, "retailer": "LifeStraw (manufacturer)", "verified": true }
   ]
 }
 
