@@ -8,7 +8,11 @@ import { defineConfig } from 'astro/config';
 //
 // BASE_PATH exists for hosts that serve the site from a subdirectory — GitHub
 // Pages project sites do. It is '/' by default, so a normal build is unchanged.
-const BASE_PATH = process.env.BASE_PATH || '/';
+// The trailing slash is forced here because every link is built as
+// `${import.meta.env.BASE_URL}path`, and a base without one produces
+// "/Common-Centsniches" — which 404s. Normalising once beats remembering in 60 places.
+const rawBase = process.env.BASE_PATH || '/';
+const BASE_PATH = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
 
 export default defineConfig({
   site: process.env.SITE_URL || 'https://commoncents.example',
