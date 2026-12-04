@@ -1353,6 +1353,22 @@
       "affiliate": false,
       "retailer": "Corona Tools (manufacturer)",
       "verified": true
+    },
+    {
+      "id": "bbc-drmartens-move",
+      "label": "BBC: Dr Martens moves to China",
+      "url": "http://news.bbc.co.uk/2/hi/uk_news/england/2356519.stm",
+      "affiliate": false,
+      "retailer": "BBC News",
+      "verified": true
+    },
+    {
+      "id": "bbc-drmartens-close",
+      "label": "BBC: Dr Martens factories close",
+      "url": "http://news.bbc.co.uk/2/hi/uk_news/england/2896307.stm",
+      "affiliate": false,
+      "retailer": "BBC News",
+      "verified": true
     }
   ]
 }
