@@ -58,6 +58,14 @@ const pickOf = (p: (typeof inNiche)[number]) => ({
 const bestPick = best ? pickOf(best) : undefined;
 const cheaperPick = cheaper ? pickOf(cheaper) : undefined;
 
+// Why there is no cheaper pick is not always "only one product". With two products
+// at the same price, or with the second dearer, saying "one product is sourced"
+// would be a false statement about the page it sits on.
+const cheaperEmpty =
+  inNiche.length > 1
+    ? 'None recorded. The other product in this niche is not cheaper than the pick at the dated prices, so there is no cheaper alternative to name.'
+    : undefined;
+
 // If the pick cannot be bought, the reader needs somewhere to go from the same
 // box. Only a product with no recorded stock-out is offered, so the box never
 // implies availability that was not observed.
@@ -119,6 +127,7 @@ const Figure = figureFor(niche.id);
     best={bestPick}
     alternative={alternative}
     cheaper={cheaperPick}
+    cheaperEmpty={cheaperEmpty}
     skipIf={d.verdict.skipIf}
     orderSentence={d.orderSentence}
   />

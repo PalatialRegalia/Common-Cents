@@ -3,6 +3,20 @@
   "updates": [
     {
       "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "headlamp",
+      "summary": "New niche: headlamps, compared at the same $59.95 — the Fenix HM50R V2.0 at 700 lumens with a published runtime at every level, IP68 and a cell sold separately for $10.95 to $12.95, against the Black Diamond Spot at 450 lumens, IPX7 and dual-fuel AAA. The Fenix ranks first on runtimes, ingress rating and warranty; the Spot wins the power supply, because AAA cells are sold everywhere."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "burr-coffee-grinder",
+      "summary": "New niche: electric burr grinders. The Fellow Opus 2 at $199.95 ranks first over the Timemore Bricks 01s at $279.00, and it is the cheaper machine: Fellow publishes the 48 mm burr and sells inner and outer burrs at $20 each, while Timemore publishes neither the burr diameter nor the motor power and sells no part for this model."
+    },
+    {
+      "date": "2026-12-04",
       "kind": "score",
       "targetType": "niche",
       "targetId": "daypacks",

@@ -1,0 +1,51 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- the burr axis every vertical part is threaded on -->
+  <line class="bp-centre" x1="380" y1="18" x2="380" y2="392" />
+
+  <!-- hopper: a cone narrowing to the feed throat, with its lid -->
+  <path class="bp-solid" d="M292 44 L468 44 L436 128 L324 128 Z" />
+  <line class="bp-edge" x1="290" y1="44" x2="470" y2="44" />
+
+  <!-- the dial that is also the hopper lid, with its index marks -->
+  <rect class="bp-solid" x="316" y="128" width="128" height="18" rx="3" />
+  <path class="bp-edge" d="M330 130 L330 144 M344 130 L344 144 M358 130 L358 144 M372 130 L372 144 M386 130 L386 144 M400 130 L400 144 M414 130 L414 144 M428 130 L428 144" />
+
+  <!-- burr chamber -->
+  <rect class="bp-solid" x="320" y="146" width="120" height="112" rx="4" />
+
+  <!-- outer burr: two toothed columns -->
+  <path class="bp-solid" d="M336 156 L348 156 L348 248 L336 248 Z" />
+  <path class="bp-edge" d="M336 164 L348 164 M336 176 L348 176 M336 188 L348 188 M336 200 L348 200 M336 212 L348 212 M336 224 L348 224 M336 236 L348 236" />
+  <path class="bp-solid" d="M412 156 L424 156 L424 248 L412 248 Z" />
+  <path class="bp-edge" d="M412 164 L424 164 M412 176 L424 176 M412 188 L424 188 M412 200 L424 200 M412 212 L424 212 M412 224 L424 224 M412 236 L424 236" />
+
+  <!-- inner burr: a cone on the shaft, tapering as it descends -->
+  <path class="bp-solid" d="M356 158 L404 158 L392 246 L368 246 Z" />
+  <path class="bp-edge" d="M360 174 L400 174 M363 190 L397 190 M366 206 L394 206 M369 222 L391 222" />
+
+  <!-- shaft down through the burr into the motor -->
+  <line class="bp-edge" x1="380" y1="146" x2="380" y2="268" />
+
+  <!-- grind exit chute, angling away from the chamber -->
+  <path class="bp-solid" d="M440 196 L500 196 L500 214 L440 214 Z" />
+  <path class="bp-edge" d="M452 214 L452 244 M488 214 L488 244" />
+
+  <!-- catch cup under the chute -->
+  <path class="bp-solid" d="M444 262 L496 262 L490 322 L450 322 Z" />
+
+  <!-- motor under the burr plate -->
+  <rect class="bp-solid" x="330" y="272" width="100" height="72" rx="6" />
+  <path class="bp-edge" d="M342 284 L342 332 M354 284 L354 332 M366 284 L366 332 M418 284 L418 332 M406 284 L406 332 M394 284 L394 332" />
+
+  <!-- base plate and feet -->
+  <rect class="bp-solid" x="304" y="344" width="152" height="14" rx="3" />
+  <path class="bp-solid" d="M316 358 L336 358 L336 372 L316 372 Z" />
+  <path class="bp-solid" d="M424 358 L444 358 L444 372 L424 372 Z" />
+
+  <!-- mains lead leaving the base -->
+  <path class="bp-edge" d="M456 351 C500 351 508 378 548 378" />
+</Wireframe>

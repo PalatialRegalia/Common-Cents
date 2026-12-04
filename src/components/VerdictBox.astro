@@ -24,11 +24,13 @@ interface Props {
   /** The next ranked product, used only when the best pick was out of stock. */
   alternative?: Pick;
   cheaper?: Pick;
+  /** Why there is no cheaper pick — differs between a one-product niche and a tie. */
+  cheaperEmpty?: string;
   skipIf: string;
   orderSentence: string;
 }
 
-const { best, alternative, cheaper, skipIf, orderSentence } = Astro.props;
+const { best, alternative, cheaper, cheaperEmpty, skipIf, orderSentence } = Astro.props;
 
 const rows: Array<{ label: string; pick?: Pick; empty?: string }> = [
   {
@@ -49,6 +51,7 @@ const rows: Array<{ label: string; pick?: Pick; empty?: string }> = [
     label: 'Cheaper pick',
     pick: cheaper,
     empty:
+      cheaperEmpty ??
       'None published. One product is sourced for this job, so a cheaper comparison would be invented rather than found.',
   },
 ];

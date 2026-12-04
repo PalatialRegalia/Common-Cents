@@ -48,9 +48,9 @@ Each cycle therefore does one of two things:
 | Chef's knife (8 in) | the single most-researched kitchen purchase; enormous candidate set | **done** | blade alloy is unpublished by both brands; weight unverified |
 | Cast iron skillet | the archetypal buy-once object; strong BIFL signal | **done** | Stargazer publishes no weight; Lodge publishes no warranty |
 | Work boots (resolable) | highest-value durable purchase in the list | queued | welt type, resole service and price, leather tannage |
-| Headlamp | high volume, high failure rates, battery standards | queued | lumen/runtime measurement source, IP rating, battery type |
+| Headlamp | high volume, high failure rates, battery standards | **done** | Black Diamond and Fenix both readable; Petzl still is not needed |
 | Rain shell | high price, high disappointment rate | queued | hydrostatic head, membrane, DWR, repair service |
-| Coffee grinder (burr) | expensive, repairable, strong enthusiast demand | queued | burr size/material, parts availability, motor spec |
+| Coffee grinder (burr) | expensive, repairable, strong enthusiast demand | **done** | Fellow and Timemore readable, Baratza not; no maker publishes burr life in kilograms |
 | Raw denim jeans | classic BIFL category with repair culture | queued | fabric weight, sanforised vs raw, repair service |
 
 ## Tier B — after Tier A
@@ -70,11 +70,22 @@ Each cycle therefore does one of two things:
 
 ## Coverage — where each niche stands
 
-Sixteen of sixteen niches carry at least two products, and fifteen rank at least two against each other. The one
+Eighteen of eighteen niches carry at least two products, and seventeen rank at least two against each other. The one
 exception is the liquid-fuel lighter, where the third lighter is listed unranked because its price and documentation
 do not support an order.
 
-Lifted on 2026-12-04, each from a manufacturer store whose public product feed the price checker can read:
+Built on 2026-12-04, both from Tier A:
+
+- **Headlamp** — the queue said this niche needed Black Diamond plus a second brand reached another way, because Petzl
+  is not a Shopify storefront. Both Black Diamond and Fenix expose readable feeds, so the comparison is the Spot
+  against the Fenix HM50R V2.0 at the same $59.95. The order turns on published runtimes, IP68 against IPX7, and a
+  warranty with no term in years against three.
+- **Burr coffee grinder** — Fellow's and Timemore's storefronts are both readable; Baratza's is not, so this is a
+  comparison of two manufacturer stores rather than the specialist-retailer route the queue expected. The finding is
+  the one worth keeping: the cheaper machine is the repairable one, and the dearer machine publishes neither its burr
+  diameter nor a single part number.
+
+Lifted on 2026-12-04:
 
 - **Daypacks** — Kelty Asher 24 at $89.95 against the Osprey Daylite Plus at $85.00. The Asher is the organised pack:
   a frame sheet, a hip belt and seven exterior pockets, 100 g heavier, with a lifetime warranty that covers defects
@@ -151,6 +162,16 @@ Recorded so nobody re-walks them:
   all lock, and none of them is listed with a sheath: they are 3 to 4.25 in closed pocket knives. Case's belt-sheath
   hunter is the Folding Hunter, and that one does not lock, so the brand cannot supply both halves of this niche at
   once.
+- **Baratza storefront** — `products.json` returns 404, so the grinder most often recommended for repairability could
+  not be priced from the maker. The burr-grinder niche was built from Fellow and Timemore instead.
+- **Timemore's warranty pages** — `/pages/warranty`, `/pages/warranty-policy` and `/pages/after-sales-service` all
+  return 404. The whole published policy is one line on a product listing, which is why that brand page has an empty
+  claim section.
+- **Black Diamond's old locale URLs** — `/en_US/product/...` and `/en_US/warranty.html` now 404 and redirect to the
+  homepage. The live addresses are `/products/<handle>` and `/pages/warranty-repairs`. Worth recording because an
+  extraction tool handed the 404 page invented a spec sheet and a warranty term, both of which were discarded.
+- **Petzl, Coast and Princeton Tec** — Petzl is not a Shopify storefront and Coast rate-limits reads (429), so the
+  headlamp niche was built from the two brands that answer.
 - **Buck 119 steel** — specification table renders client-side.
 - **Hydro Flask, Smartwool, Yeti, Snow Peak, Osprey** — storefronts block automated price checks; these need manual verification or a Firecrawl pass.
 - **Red Wing and Danner** — `search/suggest.json` returns 404, so they are not Shopify storefronts. Work boots need a Firecrawl pass or manual price capture before that niche can be built.

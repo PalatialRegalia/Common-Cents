@@ -821,6 +821,82 @@
           "note": "One variant, in stock, $155.99 in the feed and on the product page. The series covers several handle materials at different prices; this is the Dark Red Burlap Micarta version, which is the one with carbon steel blades."
         }
       ]
+    },
+    "blackdiamond-spot": {
+      "currency": "USD",
+      "variant": "Spot headlamp, five colourways",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.blackdiamondequipment.com/products/spot-headlamp",
+        "linkId": "blackdiamond-spot"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 59.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Black, Tundra, Creek Blue, Octane and Pewter are all $59.95 and all in stock. The rechargeable BD 1500 cell is a separate purchase and is not included in this price."
+        }
+      ]
+    },
+    "fenix-hm50r-v2": {
+      "currency": "USD",
+      "variant": "HM50R V2.0, one configuration, 16340 cell included",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.fenixlighting.com/products/fenix-hm50r-v2-rechargeable-headlamp",
+        "linkId": "fenix-hm50r-v2"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 59.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "One variant, in stock. The cell is included here and is sold separately by the same store for $10.95 to $12.95, which matters for what the light costs in year five."
+        }
+      ]
+    },
+    "fellow-opus-2": {
+      "currency": "USD",
+      "variant": "Opus 2 Conical Burr Grinder, Black / White",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://fellowproducts.com/products/opus-2-conical-burr-grinder",
+        "linkId": "fellow-opus-2"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 199.95,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Black and White are $199.95. The wood-accent colourways — Malted Chocolate, Sesame, Woodland, Black + Walnut and two sold-out ones — are $249.95 and are a different finish, not a different machine."
+        }
+      ]
+    },
+    "timemore-bricks-01s": {
+      "currency": "USD",
+      "variant": "Bricks 01s electric grinder, Black / White",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.timemore.com/products/timemore-bricks-01s-electric-coffee-grinder",
+        "linkId": "timemore-bricks-01s"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 279,
+          "available": true,
+          "method": "shopify-json product feed (checked 2026-12-04)",
+          "note": "Black and White are both $279.00 and both in stock. The store presents prices in USD, which was checked at the cart endpoint rather than assumed from a .com address."
+        }
+      ]
     }
   }
 }

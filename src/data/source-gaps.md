@@ -59,6 +59,13 @@ re-fetched since the research was written; an entry that is missing entirely app
 | Steel grade behind "CS" | Case Folding Hunter | the page says high carbon and not stainless; it does not publish an alloy |
 | Definition of "end of life" | Eagle Creek Cargo Hauler 40L | the warranty's own ceiling, and a judgement the company makes rather than a published threshold |
 | Zipper hardware | Eagle Creek Cargo Hauler 40L | coverage names zippers; the product page does not name their make, size or coil type |
+| Burr life in kilograms | Fellow Opus 2 and Timemore Bricks 01s | neither maker publishes a replacement interval, so repairability is scored on parts availability rather than on a service life |
+| Burr diameter and motor power | Timemore Bricks 01s | performance is scored on what is printed; the burr is named by model number only |
+| Claim procedure, exclusions and postage | Timemore | the brand page carries no claim section because the site publishes none |
+| Per-level runtimes | Black Diamond Spot | the product page prints a maximum burn, so its brightness cannot be checked against a mode you would use |
+| Impact rating and weight | Black Diamond Spot | IPX7 is published; no drop figure and no weight appear on the page read |
+| Cell replacement procedure | Fenix HM50R V2.0 | replacement 16340 cells are sold, but whether they swap without tools is not stated |
+| Which term is authoritative | Fenix Lighting | the warranty page says limited lifetime while the PD36R page and earlier copy said five years; both are recorded on the brand page as a conflict |
 
 
 - **Klean Kanteen has no 32 oz hot-capable bottle.** Their Chug and Twist caps are specified for cold

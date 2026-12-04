@@ -74,7 +74,16 @@
     { "id": "eaglecreek-warranty", "label": "No Matter What warranty", "url": "https://www.eaglecreek.com/pages/warranty", "affiliate": false, "retailer": "Eagle Creek (manufacturer)", "verified": true },
     { "id": "case-folding-hunter", "label": "Folding Hunter, Dark Red Burlap Micarta", "url": "https://caseknives.com/products/smooth-dark-red-murlap-micarta-cs-folding-hunter-with-sheath", "affiliate": false, "retailer": "Case (manufacturer)", "verified": true },
     { "id": "case-limited-lifetime-warranty", "label": "Case Limited Lifetime Warranty", "url": "https://kb.caseknives.com/warranty", "affiliate": false, "retailer": "Case (manufacturer)", "verified": true },
-    { "id": "case-repair-request", "label": "repair process and request form", "url": "https://kb.caseknives.com/repairs", "affiliate": false, "retailer": "Case (manufacturer)", "verified": true }
+    { "id": "case-repair-request", "label": "repair process and request form", "url": "https://kb.caseknives.com/repairs", "affiliate": false, "retailer": "Case (manufacturer)", "verified": true },
+    { "id": "blackdiamond-spot", "label": "Spot headlamp", "url": "https://www.blackdiamondequipment.com/products/spot-headlamp", "affiliate": false, "retailer": "Black Diamond (manufacturer)", "verified": true },
+    { "id": "blackdiamond-warranty", "label": "warranty and repairs", "url": "https://www.blackdiamondequipment.com/pages/warranty-repairs", "affiliate": false, "retailer": "Black Diamond (manufacturer)", "verified": true },
+    { "id": "fenix-hm50r-v2", "label": "HM50R V2.0 headlamp", "url": "https://www.fenixlighting.com/products/fenix-hm50r-v2-rechargeable-headlamp", "affiliate": false, "retailer": "Fenix Lighting (US distributor)", "verified": true },
+    { "id": "fenix-battery-l16-800up", "label": "ARB-L16-800UP 16340 cell", "url": "https://www.fenixlighting.com/products/fenix-arb-l16-800up-built-in-usb-c-rechargeable-battery", "affiliate": false, "retailer": "Fenix Lighting (US distributor)", "verified": true },
+    { "id": "fellow-opus-2", "label": "Opus 2 conical burr grinder", "url": "https://fellowproducts.com/products/opus-2-conical-burr-grinder", "affiliate": false, "retailer": "Fellow (manufacturer)", "verified": true },
+    { "id": "fellow-warranty", "label": "warranty terms", "url": "https://fellowproducts.com/pages/warranty", "affiliate": false, "retailer": "Fellow (manufacturer)", "verified": true },
+    { "id": "fellow-opus-inner-burr", "label": "Opus Gen 2 inner burr, sold as a part", "url": "https://fellowproducts.com/products/opus-gen-2-standard-inner-burr", "affiliate": false, "retailer": "Fellow (manufacturer)", "verified": true },
+    { "id": "fellow-opus-hopper", "label": "Opus Gen 2 hopper, sold as a part", "url": "https://fellowproducts.com/products/opus-gen-2-hopper", "affiliate": false, "retailer": "Fellow (manufacturer)", "verified": true },
+    { "id": "timemore-bricks-01s", "label": "Bricks 01s electric grinder", "url": "https://www.timemore.com/products/timemore-bricks-01s-electric-coffee-grinder", "affiliate": false, "retailer": "Timemore (manufacturer)", "verified": true }
   ]
 }
 
