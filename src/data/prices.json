@@ -2,6 +2,186 @@
   "_readme": "Append-only price log. `observations` records only CHANGES (amount or availability); `lastChecked` records the most recent successful check, so 'Price observed' on a page always means 'checked on this date' rather than 'changed on this date'. Never hand-edit an amount without a check: run `npm run prices:check` first.",
   "_schemaVersion": 1,
   "products": {
+    "bear-grizzly": {
+      "currency": "USD",
+      "variant": "Bear Grizzly Recurve, 58 in AMO, brown hard-rock maple riser, 25-60 lb",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.beararchery.com/products/bear-archery-grizzly-recurve-bow",
+        "linkId": "bear-grizzly"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 499.99,
+          "method": "maker product page, product:price:amount (Shopify variant price at check)",
+          "note": "Displayed price at check; the listing offers a 25-60 lb draw ladder and both hands, so re-check the chosen variant before buying."
+        }
+      ]
+    },
+    "bear-wolverine-x": {
+      "currency": "USD",
+      "variant": "Bear Wolverine X Take-Down Recurve Kit, Tech Wood riser, 35/40/45 lb, right hand",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.beararchery.com/products/bear-archery-wolverine-x-traditional-bow",
+        "linkId": "bear-wolverine-x"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 179.99,
+          "method": "maker product page, product:price:amount (Shopify variant price at check)",
+          "note": "Kit price at check; the three draw weights (35/40/45 lb) are variants and may price differently."
+        }
+      ]
+    },
+    "bear-montana": {
+      "currency": "USD",
+      "variant": "Bear Montana Longbow, 64 in AMO, black hard-rock maple riser, one-piece",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://www.beararchery.com/products/bear-archery-montana-bow",
+        "linkId": "bear-montana"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 529.99,
+          "method": "maker product page, product:price:amount (Shopify variant price at check)",
+          "note": "Displayed price at check; draw-weight variants may differ, re-check the chosen weight."
+        }
+      ]
+    },
+    "colorado-glacier": {
+      "currency": "USD",
+      "variant": "Colorado Boomerangs Glacier, wooden, 6 x 14 in, beginner",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://boomerangs.com/products/glacier-wooden-boomerang",
+        "linkId": "colorado-glacier"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 29.95,
+          "method": "maker product page, og:price:amount (Shopify variant price at check)",
+          "note": "The page lists $29.95 as both regular and sale price at check."
+        }
+      ]
+    },
+    "colorado-abs-meteor": {
+      "currency": "USD",
+      "variant": "ABS Meteor boomerang, ABS plastic, right hand, ages 13+",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://boomerangs.com/products/abs-meteor-boomerang",
+        "linkId": "colorado-abs-meteor"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 19.95,
+          "method": "maker product page, og:price:amount (Shopify variant price at check)",
+          "note": "Displayed price at check."
+        }
+      ]
+    },
+    "colorado-delicate-arch": {
+      "currency": "USD",
+      "variant": "Delicate Arch boomerang, weighted long-distance, right hand",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://boomerangs.com/products/delicate-arch-boomerang",
+        "linkId": "colorado-delicate-arch"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 42.95,
+          "method": "maker product page, og:price:amount (Shopify variant price at check)",
+          "note": "Displayed price at check."
+        }
+      ]
+    },
+    "simpleshot-scout-lt2": {
+      "currency": "USD",
+      "variant": "Scout LT2, advanced thermoplastic frame, 47 mm inside fork, Integrated Clips, clay and steel band sets",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://simple-shot.com/products/scout-lt",
+        "linkId": "simpleshot-scout-lt2"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 38.24,
+          "method": "maker product page, og:price:amount (Shopify variant price at check)",
+          "note": "Sale price shown at check; the store lists $44.99 as the regular price."
+        }
+      ]
+    },
+    "simpleshot-scout-x": {
+      "currency": "USD",
+      "variant": "Scout X, thermoplastic frame with removable scales, 58 mm inside fork, Integrated Clips",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://simple-shot.com/products/scout-x-slingshot",
+        "linkId": "simpleshot-scout-x"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 38.24,
+          "method": "maker product page, og:price:amount (Shopify variant price at check)",
+          "note": "Sale price shown at check; the store lists $44.99 as the regular price."
+        }
+      ]
+    },
+    "simpleshot-axiom": {
+      "currency": "USD",
+      "variant": "Axiom, thermoplastic frame, 42 mm inside fork, Integrated Clips, clay and steel band sets",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://simple-shot.com/products/axiom",
+        "linkId": "simpleshot-axiom"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 25.49,
+          "method": "maker product page, og:price:amount (Shopify variant price at check)",
+          "note": "Sale price shown at check; the store lists $29.99 as the regular price."
+        }
+      ]
+    },
+    "simpleshot-cleaver-pro": {
+      "currency": "USD",
+      "variant": "Cleaver PRO, CNC-machined aluminium frame, 65 mm inside fork, TTF flatbands, Integrated Clips",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://simple-shot.com/products/cleaver-pro",
+        "linkId": "simpleshot-cleaver-pro"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 118.99,
+          "method": "maker product page, og:price:amount (Shopify variant price at check)",
+          "note": "Sale price shown at check; the store lists $139.99 as the regular price."
+        }
+      ]
+    },
     "esee-4": {
       "currency": "USD",
       "variant": "ESEE-4, 1095 carbon steel, standard handle and sheath",

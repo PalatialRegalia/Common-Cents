@@ -1,0 +1,47 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- the handle, a tapered post from the yoke to the butt -->
+  <path class="bp-solid" d="M356 258 L360 392 L400 392 L404 258 Z" />
+
+  <!-- the yoke the two forks rise from -->
+  <path class="bp-solid" d="M344 262 L416 262 L410 236 L350 236 Z" />
+
+  <!-- left fork, rising up and out -->
+  <path class="bp-solid" d="M352 250 L296 118 L312 112 L362 244 Z" />
+
+  <!-- right fork -->
+  <path class="bp-solid" d="M408 250 L464 118 L448 112 L398 244 Z" />
+
+  <!-- the inner shoulders either side of the fork gap -->
+  <path class="bp-edge" d="M362 244 L380 236 L398 244" />
+
+  <!-- band anchors, with their clip screws, at each tip -->
+  <rect class="bp-line" x="292" y="104" width="22" height="14" rx="3" />
+  <rect class="bp-line" x="446" y="104" width="22" height="14" rx="3" />
+  <circle class="bp-edge" cx="303" cy="111" r="3" />
+  <circle class="bp-edge" cx="457" cy="111" r="3" />
+
+  <!-- fiber-optic sight references down the left fork -->
+  <circle class="bp-edge" cx="318" cy="150" r="2.5" />
+  <circle class="bp-edge" cx="330" cy="178" r="2.5" />
+  <circle class="bp-edge" cx="342" cy="206" r="2.5" />
+
+  <!-- bands, from the tips down to the pouch, two edges each -->
+  <path class="bp-edge" d="M303 118 C320 170 352 214 372 238" />
+  <path class="bp-edge" d="M303 125 C322 176 354 218 374 242" />
+  <path class="bp-edge" d="M457 118 C440 170 408 214 388 238" />
+  <path class="bp-edge" d="M457 125 C438 176 406 218 386 242" />
+
+  <!-- the leather pouch at the draw point, with its fold -->
+  <path class="bp-solid" d="M370 236 L390 236 L386 262 L374 262 Z" />
+  <line class="bp-edge" x1="374" y1="244" x2="386" y2="244" />
+
+  <!-- a lanyard hole through the butt -->
+  <circle class="bp-edge" cx="380" cy="376" r="6" />
+
+  <!-- grip wrapping, short strokes across the handle -->
+  <path class="bp-edge" d="M358 330 L402 330 M358 344 L402 344 M358 358 L402 358" />
+</Wireframe>

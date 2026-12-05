@@ -4,6 +4,27 @@
     {
       "date": "2026-12-04",
       "kind": "note",
+      "targetType": "niche",
+      "targetId": "traditional-bow",
+      "summary": "New niche: traditional recurve and longbow, three Bear bows read from the maker's own store — the one-piece Grizzly recurve at $499.99, the one-piece Montana longbow at $529.99, and the take-down Wolverine X kit at $179.99. The finding is the trade the site exists to print: the take-down is the most repairable and cheapest, but the one-piece staves with a named maple-and-fiberglass limb stack are the ones that last, so the Grizzly takes both the top place and the lifetime pick. Bear's traditional bows carry only a one-year warranty — the limited-lifetime term belongs to its compound line — so warranty is not an axis here."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "boomerang",
+      "summary": "New niche: boomerangs. Three rangs from Boomerangs.com between $19.95 and $42.95 — the ABS Meteor (short 20-25 metre flight, toughest body), the wooden Glacier (30 yards, the forgiving beginner) and the weighted Delicate Arch (50 yards, wants a precise wind angle). The finding is that the 30-day warranty ends the moment a rang is thrown, so this niche names no lifetime pick; the defensible durability line is the body material, and the maker states it for two of the three, not the Delicate Arch."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
+      "targetType": "niche",
+      "targetId": "slingshot",
+      "summary": "New niche: slingshots, the first of the primitive-weaponry set. Four SimpleShot frames from $25.49 to $118.99 share one maker and one 30-day money-back policy, so the durability line is the frame material rather than the warranty: the Axiom and the two Scouts are thermoplastic, the Cleaver PRO is CNC aluminium and takes the lifetime pick. Every frame takes the maker's Integrated Clips and replacement bands, which is the part that actually wears. Band life and velocity are unpublished, so neither is scored."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "note",
       "targetType": "site",
       "targetId": "niches",
       "summary": "Every niche with a best pick and a cheaper pick now prints a lifetime-cost table: the best pick paid for once and replaced on its warranty, against the cheaper pick bought again at full price. It runs on the dated prices already on the page, and the rows are cheaper units used up rather than years, so no lifespan is predicted."

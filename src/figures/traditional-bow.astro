@@ -1,0 +1,28 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- the string, the reference line between the two nocks -->
+  <line class="bp-edge" x1="366" y1="70" x2="366" y2="352" />
+  <circle class="bp-edge" cx="366" cy="70" r="4" />
+  <circle class="bp-edge" cx="366" cy="352" r="4" />
+
+  <!-- upper limb, curving out from the string and back to the riser -->
+  <path class="bp-solid" d="M366 70 C420 96 430 152 396 198" />
+  <path class="bp-edge" d="M374 74 C424 100 432 150 402 194" />
+
+  <!-- lower limb, the mirror of the upper -->
+  <path class="bp-solid" d="M396 224 C430 270 420 326 366 352" />
+  <path class="bp-edge" d="M402 228 C432 272 424 322 374 348" />
+
+  <!-- the riser: a central block with a sight window cut into it -->
+  <path class="bp-solid" d="M384 198 L410 198 L410 224 L384 224 Z" />
+  <path class="bp-edge" d="M384 206 L400 206 L400 216 L384 216" />
+
+  <!-- arrow shelf and side plate below the window -->
+  <path class="bp-edge" d="M384 210 L372 210 L372 216" />
+
+  <!-- grip wrap across the riser -->
+  <path class="bp-edge" d="M386 201 L408 201 M386 211 L408 211 M386 220 L408 220" />
+</Wireframe>

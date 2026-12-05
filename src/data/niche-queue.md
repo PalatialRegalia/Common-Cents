@@ -71,9 +71,28 @@ Each cycle therefore does one of two things:
 | Wallet (bifold) | already researched in the source notes (Saddleback) | queued — Saddleback, Popov and Tanner readable; Bellroy is not |
 | EDC pen | already researched in the source notes (Fisher Space Pen) | queued — Space Pen rate-limits; Big Idea Design, Tactile Turn and Zebra readable |
 
+## Primitive weaponry — the expansion
+
+The primitive-weaponry set adds hand-powered throwers to the catalogue. Slingshot, bow and boomerang are built; the staff-sling is blocked, because no US maker publishes a cart price and after-sales terms readable enough to source a page honestly. Every build needs that evidence before a page can rank a product.
+
+| Niche | Why here | Status | Verification needed |
+| --- | --- | --- | --- |
+| Slingshot | cheap to shoot, and the repairability story is real because the band is a consumable | **done 2026-12-04** | SimpleShot is readable and priced from its own product pages; Montie Gear runs a WordPress store with no product feed and promo-only pricing, so it is recorded below rather than ranked |
+| Sling (shepherd's / staff) | the simplest of the throwers; leather-and-cord construction is a genuine BIFL question | **blocked 2026-12-04** | no US maker with a published cart price and after-sales terms was found; pouch leather, cord life and any warranty are unpublished, so it is kept blocked rather than padded with a single thin product |
+| Bow (recurve / longbow) | the highest value and highest research pain in the set; the limb stack is the durability question | **done 2026-12-04** | built from Bear's own store: Grizzly, Wolverine X take-down and Montana, all readable in USD; Bear's one-year traditional-bow warranty is the notable short term |
+| Boomerang | a return thrower with a small, specialist maker base | **done 2026-12-04** | built from Boomerangs.com: Glacier, ABS Meteor and Delicate Arch, all priced in USD; the 30-day warranty voids once a rang is thrown, so no lifetime pick is named |
+
+Built on 2026-12-04 (primitive weaponry):
+
+- **Slingshot** — four SimpleShot frames from $25.49 to $118.99, all read from the maker's own product pages. The finding is that the frame is the durable part and the band is the consumable: every frame takes the maker's Integrated Clips and replacement bands, so the durability line is the frame material — thermoplastic on the Axiom and the two Scouts, CNC aluminium on the Cleaver PRO, which takes the lifetime pick. One 30-day money-back guarantee covers all four, with bands excluded and fork hits refused; there is no defect warranty in years, which is why warranty is not an axis here.
+
+- **Traditional bow** — three Bear bows from the maker's own store: the one-piece Grizzly recurve at $499.99, the one-piece Montana longbow at $529.99, and the take-down Wolverine X kit at $179.99. The finding is the trade the site exists to print — the take-down is the most repairable and cheapest, but the one-piece staves with a named maple-and-fiberglass limb stack are the ones that last, so the Grizzly takes both the top place and the lifetime pick. Bear's traditional bows carry only a one-year warranty (the limited-lifetime term belongs to the compound line), so warranty is not an axis here.
+
+- **Boomerang** — three rangs from Boomerangs.com at $19.95 to $42.95: the ABS Meteor (short 20-25 m flight), the wooden Glacier (30 yards, the forgiving beginner) and the weighted Delicate Arch (50 yards, needs a precise wind angle). The finding is that the 30-day warranty ends the moment a rang is thrown, so the page names no lifetime pick; the durability line is the body material, and the maker states it for two of the three, not the Delicate Arch.
+
 ## Coverage — where each niche stands
 
-Sixteen of thirty-two niches rank three or more products; sixteen rank two. All thirty-two now carry a `verdict.lifetime` pick. The nine imported from the parallel drafts on 2026-12-04 (bifold wallet, double-edge razor, EDC pen, enamelled Dutch oven, garden pruners, knife sharpener, sleeping pad, trekking poles, umbrella) each got theirs at import time from the evidence already on their pages, and each still sits at two ranked products — a third needs a verifiable price and a different construction, not padding.
+Nineteen of thirty-five niches rank three or more products; sixteen rank two. Thirty-four of thirty-five carry a `verdict.lifetime` pick; the boomerang has none, and the reason is recorded here. The nine imported from the parallel drafts on 2026-12-04 (bifold wallet, double-edge razor, EDC pen, enamelled Dutch oven, garden pruners, knife sharpener, sleeping pad, trekking poles, umbrella) each got theirs at import time from the evidence already on their pages, and each still sits at two ranked products — a third needs a verifiable price and a different construction, not padding.
 
 No product in the catalogue is discontinued as of 2026-12-04. That was checked two ways: every Shopify feed title was
 read for a discontinued marker, and the three bot-protected stores were loaded in a browser. The one "(Discontinued)"

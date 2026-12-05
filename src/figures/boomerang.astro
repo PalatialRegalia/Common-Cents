@@ -1,0 +1,25 @@
+---
+import Wireframe from '../components/Wireframe.astro';
+---
+
+<Wireframe>
+  <!-- one arm of the rang, from the elbow up to the upper tip -->
+  <path class="bp-solid" d="M332 300 L300 118 L322 112 L356 294 Z" />
+
+  <!-- the other arm, from the elbow out to the right tip -->
+  <path class="bp-solid" d="M332 300 L588 322 L586 346 L324 324 Z" />
+
+  <!-- the elbow where the two arms meet -->
+  <path class="bp-solid" d="M322 302 L332 286 L354 300 L344 318 Z" />
+
+  <!-- airfoil centre-lines down each arm -->
+  <path class="bp-edge" d="M316 130 L344 296" />
+  <path class="bp-edge" d="M348 312 L570 334" />
+
+  <!-- tip facets: the bevelled ends the hand releases from -->
+  <path class="bp-edge" d="M300 118 L312 120 L312 138" />
+  <path class="bp-edge" d="M588 322 L576 322 L580 340" />
+
+  <!-- the returning flight, a dashed arc back to the thrower -->
+  <path class="bp-hidden" d="M470 120 C650 150 690 280 560 360 C470 410 360 360 330 300" />
+</Wireframe>

@@ -3,6 +3,110 @@
   "_lastUrlCheck": "2026-11-30",
   "links": [
     {
+      "id": "simpleshot-scout-lt2",
+      "label": "SimpleShot Scout LT2 product page",
+      "url": "https://simple-shot.com/products/scout-lt",
+      "affiliate": false,
+      "retailer": "SimpleShot (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "simpleshot-scout-x",
+      "label": "SimpleShot Scout X product page",
+      "url": "https://simple-shot.com/products/scout-x-slingshot",
+      "affiliate": false,
+      "retailer": "SimpleShot (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "simpleshot-axiom",
+      "label": "SimpleShot Axiom product page",
+      "url": "https://simple-shot.com/products/axiom",
+      "affiliate": false,
+      "retailer": "SimpleShot (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "simpleshot-cleaver-pro",
+      "label": "SimpleShot Cleaver PRO product page",
+      "url": "https://simple-shot.com/products/cleaver-pro",
+      "affiliate": false,
+      "retailer": "SimpleShot (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "simpleshot-refund-policy",
+      "label": "SimpleShot refund policy",
+      "url": "https://simple-shot.com/policies/refund-policy",
+      "affiliate": false,
+      "retailer": "SimpleShot (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "bear-wolverine-x",
+      "label": "Bear Wolverine X take-down recurve",
+      "url": "https://www.beararchery.com/products/bear-archery-wolverine-x-traditional-bow",
+      "affiliate": false,
+      "retailer": "Bear Archery (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "bear-grizzly",
+      "label": "Bear Grizzly recurve",
+      "url": "https://www.beararchery.com/products/bear-archery-grizzly-recurve-bow",
+      "affiliate": false,
+      "retailer": "Bear Archery (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "bear-montana",
+      "label": "Bear Montana longbow",
+      "url": "https://www.beararchery.com/products/bear-archery-montana-bow",
+      "affiliate": false,
+      "retailer": "Bear Archery (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "bear-warranty",
+      "label": "Bear Archery warranty statement",
+      "url": "https://www.beararchery.com/pages/bear-archery-warranty",
+      "affiliate": false,
+      "retailer": "Bear Archery (manufacturer)",
+      "verified": true
+    },
+    {
+      "id": "colorado-glacier",
+      "label": "Colorado Boomerangs Glacier",
+      "url": "https://boomerangs.com/products/glacier-wooden-boomerang",
+      "affiliate": false,
+      "retailer": "Boomerangs.com (Colorado Boomerangs)",
+      "verified": true
+    },
+    {
+      "id": "colorado-abs-meteor",
+      "label": "ABS Meteor boomerang",
+      "url": "https://boomerangs.com/products/abs-meteor-boomerang",
+      "affiliate": false,
+      "retailer": "Boomerangs.com (Colorado Boomerangs)",
+      "verified": true
+    },
+    {
+      "id": "colorado-delicate-arch",
+      "label": "Delicate Arch boomerang",
+      "url": "https://boomerangs.com/products/delicate-arch-boomerang",
+      "affiliate": false,
+      "retailer": "Boomerangs.com (Colorado Boomerangs)",
+      "verified": true
+    },
+    {
+      "id": "boomerangs-return-policy",
+      "label": "Boomerangs.com return policy",
+      "url": "https://boomerangs.com/pages/return-policy",
+      "affiliate": false,
+      "retailer": "Boomerangs.com (Colorado Boomerangs)",
+      "verified": true
+    },
+    {
       "id": "esee-knife-list",
       "label": "ESEE knife list",
       "url": "https://eseeknives.com/product-category/esee-knives-0",
