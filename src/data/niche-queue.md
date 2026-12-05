@@ -80,7 +80,7 @@ The primitive-weaponry set adds hand-powered throwers to the catalogue. Slingsho
 | Slingshot | cheap to shoot, and the repairability story is real because the band is a consumable | **done 2026-12-04** | SimpleShot is readable and priced from its own product pages; Montie Gear runs a WordPress store with no product feed and promo-only pricing, so it is recorded below rather than ranked |
 | Sling (shepherd's / staff) | the simplest of the throwers; leather-and-cord construction is a genuine BIFL question | **blocked 2026-12-04** | no US maker with a published cart price and after-sales terms was found; pouch leather, cord life and any warranty are unpublished, so it is kept blocked rather than padded with a single thin product |
 | Bow (recurve / longbow) | the highest value and highest research pain in the set; the limb stack is the durability question | **done 2026-12-04** | built from Bear's own store: Grizzly, Wolverine X take-down and Montana, all readable in USD; Bear's one-year traditional-bow warranty is the notable short term |
-| Boomerang | a return thrower with a small, specialist maker base | **done 2026-12-04** | built from Boomerangs.com: Glacier, ABS Meteor and Delicate Arch, all priced in USD; the 30-day warranty voids once a rang is thrown, so no lifetime pick is named |
+| Boomerang | a return thrower with a small, specialist maker base | **done 2026-12-04** | five rangs from Boomerangs.com across wood, ABS plastic, carbon composite and foam, all priced in USD; flight and durability track the material, and the 30-day warranty voids once a rang is thrown, so no lifetime pick is named |
 
 Built on 2026-12-04 (primitive weaponry):
 
@@ -88,7 +88,7 @@ Built on 2026-12-04 (primitive weaponry):
 
 - **Traditional bow** — three Bear bows from the maker's own store: the one-piece Grizzly recurve at $499.99, the one-piece Montana longbow at $529.99, and the take-down Wolverine X kit at $179.99. The finding is the trade the site exists to print — the take-down is the most repairable and cheapest, but the one-piece staves with a named maple-and-fiberglass limb stack are the ones that last, so the Grizzly takes both the top place and the lifetime pick. Bear's traditional bows carry only a one-year warranty (the limited-lifetime term belongs to the compound line), so warranty is not an axis here.
 
-- **Boomerang** — three rangs from Boomerangs.com at $19.95 to $42.95: the ABS Meteor (short 20-25 m flight), the wooden Glacier (30 yards, the forgiving beginner) and the weighted Delicate Arch (50 yards, needs a precise wind angle). The finding is that the 30-day warranty ends the moment a rang is thrown, so the page names no lifetime pick; the durability line is the body material, and the maker states it for two of the three, not the Delicate Arch.
+- **Boomerang** — five rangs from Boomerangs.com across the maker's four material families, from the $16.95 foam Shark Rang to the $42.95 weighted Delicate Arch: foam (safe, short, tears), moulded ABS (tough, short), hand-crafted wood (the forgiving beginner that delaminates), a carbon/plastic composite (the most durable, adds about 5 m and handles wind, a little heavier) and a tip-weighted wood 50-yard rang. The finding is that flight and durability track the material rather than the price, and that the 30-day warranty ends the moment a rang is thrown, so the page names no lifetime pick. The Delicate Arch still scores no durability — its body material is unpublished.
 
 ## Coverage — where each niche stands
 

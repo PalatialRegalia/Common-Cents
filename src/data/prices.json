@@ -110,6 +110,42 @@
         }
       ]
     },
+    "zebra-carbon-fiber": {
+      "currency": "USD",
+      "variant": "Zebra Carbon Fiber, carbon-fibre/plastic composite, right hand",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://boomerangs.com/products/zebra-carbon-fiber-boomerang",
+        "linkId": "zebra-carbon-fiber"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 26.95,
+          "method": "maker product page, og:price:amount (Shopify variant price at check)",
+          "note": "Displayed price at check; right-handed only, two in stock."
+        }
+      ]
+    },
+    "colorado-shark-rang": {
+      "currency": "USD",
+      "variant": "Shark Rang, soft foam, right or left hand",
+      "target": {
+        "adapter": "shopify-json",
+        "url": "https://boomerangs.com/products/shark-rang-boomerangs-retail-boomerang-pack",
+        "linkId": "colorado-shark-rang"
+      },
+      "lastChecked": "2026-12-04",
+      "observations": [
+        {
+          "on": "2026-12-04",
+          "amount": 16.95,
+          "method": "maker product page, og:price:amount (Shopify variant price at check)",
+          "note": "Entry price for the pack at check; right- and left-hand variants listed."
+        }
+      ]
+    },
     "simpleshot-scout-lt2": {
       "currency": "USD",
       "variant": "Scout LT2, advanced thermoplastic frame, 47 mm inside fork, Integrated Clips, clay and steel band sets",

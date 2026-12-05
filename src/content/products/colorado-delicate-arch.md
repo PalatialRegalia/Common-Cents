@@ -18,7 +18,7 @@ scores:
     score: 3
     basis: "The maker tells you to throw it about 80 degrees to the right of the wind to bring it back — a precise angle is required, so it is less forgiving than the Glacier."
 rankStatus: ranked
-rank: 3
+rank: 4
 warrantySummary: "A 30-day product warranty from the order date, and the seller states it cannot warranty a boomerang further once it has been thrown."
 warrantyLinkId: boomerangs-return-policy
 warrantyChecked: 2026-12-04
@@ -29,6 +29,7 @@ unknowns:
 sourceIds:
   - colorado-delicate-arch
   - boomerangs-return-policy
+  - boomerangs-materials
 buyIf: "You want maximum distance and a long, low elliptical flight, and will learn the wind angle it needs."
 skipIf: "You are learning, or you want a forgiving rang that comes back on a simple soft toss."
 lastReviewed: 2026-12-04
@@ -40,4 +41,4 @@ The Delicate Arch is the one to buy when you want to throw far: a 50-yard ellipt
 
 ## Its one real cost
 
-It is not forgiving. The maker tells you to aim it about 80 degrees to the right of the wind to get it back, so a novice who has not learned the angle will spend a lot of time walking. That precision, and the highest price here, is why it ranks below the easy-catching Glacier.
+It is not forgiving. The maker tells you to aim it about 80 degrees to the right of the wind to get it back, so a novice who has not learned the angle will spend a lot of time walking. That precision, the highest price here, and an unpublished body material are why it ranks below the easy-catching Glacier.

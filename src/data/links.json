@@ -107,6 +107,30 @@
       "verified": true
     },
     {
+      "id": "zebra-carbon-fiber",
+      "label": "Zebra carbon-fibre boomerang",
+      "url": "https://boomerangs.com/products/zebra-carbon-fiber-boomerang",
+      "affiliate": false,
+      "retailer": "Boomerangs.com (Colorado Boomerangs)",
+      "verified": true
+    },
+    {
+      "id": "colorado-shark-rang",
+      "label": "Shark Rang foam boomerang",
+      "url": "https://boomerangs.com/products/shark-rang-boomerangs-retail-boomerang-pack",
+      "affiliate": false,
+      "retailer": "Boomerangs.com (Colorado Boomerangs)",
+      "verified": true
+    },
+    {
+      "id": "boomerangs-materials",
+      "label": "Boomerangs.com material collections",
+      "url": "https://boomerangs.com/pages/material-collections",
+      "affiliate": false,
+      "retailer": "Boomerangs.com (Colorado Boomerangs)",
+      "verified": true
+    },
+    {
       "id": "esee-knife-list",
       "label": "ESEE knife list",
       "url": "https://eseeknives.com/product-category/esee-knives-0",

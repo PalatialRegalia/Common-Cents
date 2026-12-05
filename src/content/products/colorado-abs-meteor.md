@@ -7,18 +7,18 @@ priceId: colorado-abs-meteor
 scores:
   performance:
     score: 2
-    basis: "The maker states a short 20 to 25 metre flight with an easy catch drop — the least distance here, and plastic rather than wood."
+    basis: "The maker states a short 20 to 25 metre flight with an easy catch drop — the least distance of the non-foam rangs."
   durability:
     score: 4
-    basis: "ABS plastic is the most impact-tolerant body here; it shrugs off grass and pavement landings that would crack a wooden rang, though the maker names no UV or temperature limits."
+    basis: "Moulded ABS: the maker says plastic rangs are 'often more durable and fun for kids' than wooden ones; ABS shrugs off grass and pavement landings that split wood, though it yellows and embrittles under sun."
   value:
     score: 5
-    basis: "$19.95 is the cheapest boomerang here — a throw in the park rather than an heirloom."
+    basis: "$19.95 for a tough moulded plastic rang is the cheapest adult-sized boomerang here."
   reliability:
     score: 4
-    basis: "An 'easy catch drop at the end' and a short flight make it the easiest to catch, though it comes right-handed only."
+    basis: "An 'easy catch drop at the end' and a short flight make it easy to catch; it is right-handed only."
 rankStatus: ranked
-rank: 2
+rank: 3
 warrantySummary: "A 30-day product warranty from the order date, and the seller states it cannot warranty a boomerang further once it has been thrown."
 warrantyLinkId: boomerangs-return-policy
 warrantyChecked: 2026-12-04
@@ -29,15 +29,16 @@ unknowns:
 sourceIds:
   - colorado-abs-meteor
   - boomerangs-return-policy
-buyIf: "You want the cheapest, toughest boomerang for a teen or a first throw on hard ground."
-skipIf: "You throw left-handed, or you want a wooden rang that flies further."
+  - boomerangs-materials
+buyIf: "You want the cheapest plastic rang that survives hard ground, for a teen or a first throw on pavement."
+skipIf: "You throw left-handed, or you want distance or a wooden feel."
 lastReviewed: 2026-12-04
 ---
 
-## The cheap plastic one that survives
+## The cheap plastic that survives
 
-At $19.95 the ABS Meteor is the cheapest rang here and the one most likely to survive a beginner's bad landings: ABS plastic takes pavement hits that would crack wood, and the short 20 to 25 metre flight with an easy catch drop makes it the gentlest to catch.
+At $19.95 the ABS Meteor is the cheapest adult-sized rang here and the toughest of the cheap ones: ABS takes pavement hits that would split wood, and the short 20 to 25 metre flight with an easy catch drop makes it gentle to learn on.
 
 ## The limits
 
-It comes right-handed only, it flies the shortest distance of the three, and plastic will not spin and float like wood. For a teen's first boomerang or a knockabout one on a hard field, that is a fair trade.
+It comes right-handed only, flies the shortest distance of the non-foam rangs, and plastic goes brittle with sun and cold. For a first throw on a hard field, that is a fair trade against a wooden rang.

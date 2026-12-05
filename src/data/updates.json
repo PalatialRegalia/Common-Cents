@@ -3,6 +3,13 @@
   "updates": [
     {
       "date": "2026-12-04",
+      "kind": "score",
+      "targetType": "niche",
+      "targetId": "boomerang",
+      "summary": "Boomerangs re-scored around material, and two rangs added to span the maker's four material families: the ABS Meteor and Zebra Carbon Fiber join the wooden Glacier, the sharp-edged Delicate Arch and the foam Shark Rang. The finding is that flight and durability track the body rather than the price — foam hops and tears, moulded plastic lands short but survives, hand-crafted wood is the forgiving flier that delaminates, and the carbon composite adds about five metres and shrugs at wind while being a little heavier. Delicate Arch still scores no durability, because its body material is unpublished. New material explainers: boomerang wood, ABS plastic and soft foam; carbon fibre updated."
+    },
+    {
+      "date": "2026-12-04",
       "kind": "note",
       "targetType": "niche",
       "targetId": "traditional-bow",
